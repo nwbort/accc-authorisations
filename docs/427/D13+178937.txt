@@ -1,0 +1,1289 @@
+ 
+ 
+ 
+Determination 
+Applications for authorisation 
+ 
+lodged by 
+ 
+Visa Worldwide Pte Limited  
+Visa AP (Australia) Pty Ltd  
+MasterCard Asia/Pacific Pte Ltd 
+ 
+in respect of 
+ 
+coordination relating to the  
+mandatory use of PINs for point of sale  
+credit card transactions 
+ 
+Date: 18 December 2013 
+ 
+Authorisation numbers: A91379 & A91380 
+ 
+ 
+ 
+ 
+Commissioners: Sims 
+Schaper 
+Rickard 
+Cifuentes 
+Court 
+Walker 
+ 
+ 
+
+
+Determination A91379 & A91380 
+ ii 
+Summary 
+The ACCC has decided to grant authorisation to Visa and MasterCard to allow 
+them, together with American Express and Participating Financial Institutions, to 
+coordinate in relation to the removal of signatures as a method of authentication 
+for most credit card transactions that are completed in person. The ACCC grants 
+authorisation until 30 October 2015 (which is the timeframe requested) to allow 
+the applicants to delay the current expected dates for implementation (mid 2014) 
+if they consider it necessary.  
+Visa independently implemented changes to the rules governing its card scheme to 
+provide that signatures will no longer be an acceptable form of customer verification 
+from early 2014. Visa and MasterCard applied for authorisation to allow them to work 
+co-operatively with each other, American Express and Participating Financial 
+Institutions (as named in the Determination) to coordinate in relation to the 
+implementation of mandatory use of PINs for credit card transactions that are 
+conducted at points of sale (mandatory PIN@POS).  
+The ACCC grants authorisation to the parties for this conduct as it considers that the 
+likely public benefits will outweigh the likely public detriments. In reaching this 
+conclusion, the ACCC considers that without the coordinated conduct, Visa and 
+MasterCard would independently implement mandatory PIN@POS and American 
+Express would also make similar arrangements, although potentially at a later date than 
+proposed by Visa. 
+The ACCC considers that the most significant public benefits and public detriments 
+relate to the coordination between the relevant parties rather than the benefits and 
+detriments of mandatory PIN@POS. However, to the extent that the Proposed 
+Arrangements also lead to the earlier implementation of mandatory PIN@POS, the 
+ACCC considers that some regard may be had to the public benefits and public 
+detriments that may arise from the earlier removal of signatures as a method of 
+authentication. 
+The ACCC considers that the coordination between the card schemes and financial 
+institutions to implement mandatory PIN@POS, including a coordinated public 
+communications campaign, is likely to give rise to some public benefits. These public 
+benefits include efficiencies for financial institutions and some merchants. The 
+magnitude of these benefits cannot be estimated with any certainty but they are likely to 
+be modest in comparison to similar costs regularly borne in the relevant industries 
+affected.  
+The ACCC also considers that a coordinated approach to the implementation of 
+mandatory PIN@POS is likely to reduce confusion for merchants and cardholders 
+regarding the changes that will be required to implement mandatory PIN@POS.  
+The ACCC considers that the coordination to implement mandatory PIN@POS may 
+potentially reduce competition between the card schemes on one aspect of card 
+security measures. However, it does not appear that this would result in substantial 
+public detriments as the card schemes will continue to compete in relation to fees and 
+all other aspects of their product and service offerings to cardholders and merchants. 
+The ACCC notes that following the draft determination, it received a number of 
+submissions from those who are concerned that the removal of signatures may have a 
+
+
+Determination A91379 & A91380 
+ iii 
+negative effect on particular groups of customers. Both Visa and MasterCard have 
+advised that their scheme rules will continue to allow banks to issue credit cards which 
+will allow signatures, for those individuals who are unable to use PINs. Whilst there is 
+no requirement for banks to issue credit cards that allow signatures, some banks have 
+advised that they will continue to offer signature based credit cards for cardholders who 
+meet specific requirements and who are unable to use a PIN.  
+Other than authorising the scope of coordination between the card schemes and 
+financial institutions, the ACCC does not have a role in determining how the card 
+schemes or financial institutions implement PIN@POS. Nevertheless, the ACCC 
+encourages the card schemes and financial institutions to ensure that they consider the 
+needs of all consumers prior to implementing any changes. In this regard, the ACCC 
+welcomes the submissions from Visa, MasterCard and the relevant financial institutions 
+that provide assurance that customers with special needs will continue to be 
+accommodated.
+
+
+Determination A91379 & A91380 
+ iv 
+Contents 
+Summary ........................................................................................................ii 
+The applications for authorisation ..............................................................1 
+The conduct ...............................................................................................................2 
+The Applicants ...........................................................................................................4 
+Background ...................................................................................................4 
+Visa and MasterCard card schemes ...........................................................................4 
+American Express card scheme .................................................................................5 
+Comparative size of card schemes .............................................................................5 
+Submissions received by the ACCC ...........................................................6 
+Prior to the draft determination ...................................................................................6 
+Following the draft determination ................................................................................7 
+ACCC evaluation ...........................................................................................9 
+The relevant area of competition ................................................................................9 
+The future with and without ...................................................................................... 10 
+Future with the conduct .................................................................................... 10 
+Future without the conduct................................................................................ 11 
+Public benefit ............................................................................................................ 13 
+Coordination will provide efficiencies ................................................................ 13 
+Coordination will reduce cardholder and merchant confusion ........................... 15 
+Benefits from the removal of signatures ............................................................ 16 
+Public detriment ....................................................................................................... 17 
+Reduced competition between the card schemes and other payment methods 17 
+Costs or detriments associated with removing signature .................................. 19 
+Balance of public benefit and detriment .................................................................... 21 
+Length of authorisation ............................................................................................. 21 
+Determination ..............................................................................................22 
+The application ......................................................................................................... 22 
+The net public benefit tests ....................................................................................... 22 
+Conduct for which the ACCC proposes to grant authorisation .................................. 22 
+Interim authorisation ..................................................................................23 
+Date authorisation comes into effect ........................................................................ 24 
+Attachment A - Summary of relevant statutory tests ..............................25 
+ 
+
+
+Determination A91379 & A91380 
+ 1 
+The applications for authorisation 
+1. 
+On 4 July 2013, Visa Worldwide Pte Limited, Visa AP (Australia) Pty Ltd 
+(collectively, Visa) and MasterCard Asia/Pacific Pte Ltd (MasterCard) 
+(collectively, the Applicants) lodged applications for authorisation (A91379 & 
+A91380) with the ACCC. The applications for authorisation were varied on 
+2 September 2013 to permit the Applicants to also coordinate with American 
+Express Australia Limited (American Express).1 
+2. 
+The applications for authorisation were further varied on 10 October 2013 to 
+clarify the conduct for which authorisation is sought and to extend the period 
+for which authorisation is requested.  
+3. 
+Visa and MasterCard are seeking authorisation to allow them to work 
+cooperatively with each other, American Express and Participating Financial 
+Institutions2 to remove signature as a method of authentication for credit card 
+transactions that are completed in person at a point of sale (also known as 
+“mandatory PIN@POS”). The Applicants have now sought authorisation until 
+31 October 2015. 
+4. 
+Authorisation is a transparent process where the ACCC may grant protection 
+from legal action for conduct that might otherwise breach the Competition and 
+Consumer Act 2010 (the Act). The ACCC may ‘authorise’ businesses to 
+engage in anti-competitive conduct where it is satisfied that the public benefit 
+from the conduct outweighs any public detriment. The ACCC conducts a public 
+consultation process when it receives an application for authorisation, inviting 
+interested parties to lodge submissions outlining whether they support the 
+application or not.3 
+5. 
+On 11 October 2013, the ACCC issued a draft determination4 proposing to 
+grant authorisation to Visa and MasterCard to allow them, together with 
+American Express and Participating Financial Institutions, to coordinate in 
+relation to the removal of signatures as a method of authentication for most 
+credit card transactions that are completed in person, until 30 October 2015. A 
+conference was not requested in relation to the draft determination.  
+6. 
+The Applicants also made two separate requests for interim authorisation to 
+enable them to engage in conduct related to the application while the ACCC 
+was considering the substantive applications. 
+                                               
+1  
+Applicants, Letter to the ACCC, 24 September 2013. 
+2    
+Participating Financial Institutions are defined in the Applicant’s supporting submission as 
+the financial institutions which are participants in the Steering Committee and listed at 
+section 4.4 of the Applicant’s Supporting Submission. These are: Australia and New 
+Zealand Banking Group Limited, Bank of Western Australia Ltd, Citigroup Pty Limited, 
+Commonwealth Bank of Australia, Cuscal Limited, GE Capital Finance Australia, HSBC 
+Bank Australia Limited, Indue Ltd, National Australia Bank Limited, Westpac Banking 
+Corporation. 
+3 
+Detailed information about the authorisation process is contained in the ACCC’s Guide to 
+Authorisation available on the ACCC’s website www.accc.gov.au. 
+4  
+Subsection 90A(1) requires that before determining an application for authorisation the 
+ACCC shall prepare a draft determination. 
+
+
+Determination A91379 & A91380 
+ 2 
+7. 
+At the same time as the draft determination, the ACCC granted interim 
+authorisation to allow Visa, MasterCard and the Participating Financial 
+Institutions to reach agreement with American Express regarding its 
+involvement in the coordinated implementation of mandatory PIN@POS and 
+the public communications strategy relating to the adoption of PIN@POS in 
+Australia.  
+8. 
+The ACCC also granted interim authorisation on 18 September 2013 to permit 
+Visa, MasterCard and one or more of the Participating Financial Institutions to 
+make arrangements and/or arrive at understandings and give effect to those 
+arrangements and/or understandings relating to the public communications 
+strategy regarding the voluntary adoption of PINs at point of sale in Australia. 
+The conduct 
+9. 
+The Applicants seek authorisation for the following conduct from the date of 
+authorisation: 
+a. The Applicants and American Express and/or Participating Financial 
+Institutions (together, Participating Third Parties) making and giving 
+effect to arrangements and/or arriving at and giving effect to 
+understandings containing provisions that: 
+i. 
+MasterCard and/or if it chooses to do so, American Express, will 
+implement changes to their respective scheme rules and 
+arrangements to:  
+a. require merchants and acquirers to ensure that for Nominated 
+Transactions after a nominated date, the chip-reading device 
+(including mobile point-of-sale devices) does not allow PIN-
+entry to be bypassed; 
+b. where there is a third party issuer, require the issuer (or its 
+processor) to decline Nominated Transactions after a 
+nominated date unless verified by PIN; and 
+c. specify that: 
+ Nominated Transactions means all card-present 
+credit debit and charge card transactions completed in 
+Australia using an Australian issued chip card other 
+than transactions initiated with Excluded Card Types 
+and transactions that do not require verification by a 
+cardholder (such as transactions below a particular 
+value threshold); and 
+ Excluded Card Types means cards that may be 
+issued to agreed categories of cardholders to 
+accommodate specific individual cardholder needs. 
+(Proposed PIN@POS mandate), noting that, in the case of 
+American Express, the terms of its PIN@POS mandate may be 
+
+
+Determination A91379 & A91380 
+ 3 
+different to take account of the differences in the American 
+Express card scheme (Amex PIN@POS mandate); 
+ii. Visa may implement changes to its scheme rules and arrangements 
+to provide that they have the same or substantially similar effect as 
+the Proposed PIN@POS mandate; and 
+iii. the dates on which: 
+a. Visa and MasterCard will implement the Proposed PIN@POS 
+mandate (which dates will be the same or substantially similar 
+for both Visa and MasterCard); and 
+b. American Express will, if it chooses to do so, implement the 
+Proposed PIN@POS mandate or the Amex PIN@POS 
+mandate (which dates may be the same or substantially 
+similar to Visa and MasterCard’s dates); 
+b. the Applicants (or one of them) and Participating Third Parties, making 
+arrangements and/or arriving at understandings and giving effect to 
+arrangements and understandings which contain provisions that they, or 
+some of them, will jointly fund the preparation, modification and 
+implementation of a public communications strategy encouraging the use 
+of PIN@POS and concerning the implementation of mandatory PIN@POS 
+in Australia;  
+c. the Applicants (or one of them) and Participating Third Parties, making 
+arrangements and/or arriving at understandings and giving effect to 
+arrangements and understandings which contain provisions that they, or 
+some of them, will jointly agree upon the terms on which the public 
+communications strategy encouraging the use of PIN@POS and 
+concerning the implementation of mandatory PIN@POS in Australia will be 
+implemented [sic]; and  
+d. the Applicants (or one of them) and Participating Third Parties, making 
+arrangements and/or arriving at understandings and giving effect to 
+arrangements and understandings which contain provisions that they or 
+some of them will adopt and adhere to the public communications strategy.  
+(collectively referred to throughout this determination as the “Proposed 
+Arrangements”) 
+10. Visa has already amended its scheme rules to provide for the introduction of 
+mandatory PIN@POS.  These rules are summarised in more detail at section 
+4.8 of the Applicants’ supporting submission5 and essentially provide that: 
+a. Merchant terminals will be required from 17 March 2014 to force the use of 
+PINs on eligible transactions. 
+b. Issuers (e.g. financial institutions) will be required to decline any eligible 
+transactions that are completed without a PIN from 30 June 2014. 
+                                               
+5  
+Applicants, Submission to the ACCC, 4 July 2013. 
+
+
+Determination A91379 & A91380 
+ 4 
+c. The requirement to use a PIN will apply to all domestic chip initiated 
+transactions (e.g. it will not apply to foreign cards or magnetic stripe 
+transactions) in Australia with the exception of: 
+i. 
+transactions initiated with non-PIN-preferring cards to accommodate 
+specific individual cardholder needs (e.g. cardholders who are unable 
+to use a PIN due to disability or other special circumstances will be 
+able to use a signature); 
+ii. unattended transactions; 
+iii. Visa Easy Payment Service transactions;6 and 
+iv. Visa payWave transactions7 that do not require a customer 
+verification method. 
+The Applicants 
+11. Visa and MasterCard are global payments technology companies. They 
+provide payment processing services to financial institutions including 
+transaction processing, risk management and information services.  
+12. Most relevantly to the Proposed Arrangements, both Visa and MasterCard 
+operate card payment schemes to which financial institutions can become 
+members in order to issue cards and acquire transactions. Visa and 
+MasterCard both own and administer electronic card payment networks. This is 
+explained in further detail in paragraphs 13 – 16.  
+Background 
+Visa and MasterCard card schemes 
+13. Visa and MasterCard both operate a “four party” or “open loop” model for their 
+card schemes which include the following parties: 
+a. the payer (the cardholder); 
+b. the payer’s financial institution (the issuer); 
+c. the recipient (the merchant); and 
+d. the recipient’s financial institution (the acquirer). 
+14. In this model, the card schemes rely upon banks and other financial institutions 
+to issue cards to cardholders and acquire transactions from merchants. 
+                                               
+6  
+These are transactions made at participating retailers where cardholders do not need to 
+enter a PIN or sign a receipt for purchases below a specified value. 
+7  
+Visa payWave is a form of contactless payment technology. 
+
+
+Determination A91379 & A91380 
+ 5 
+15. Cardholders are issued Visa or MasterCard branded credit cards by financial 
+institutions. Most major financial institutions are members of both schemes, but 
+not all financial institutions offer new cardholders a choice between a Visa or a 
+MasterCard credit card (for example, the Commonwealth Bank of Australia 
+does not offer new customers the choice of a Visa card). 
+16. Visa, MasterCard and American Express do not supply or own point of sale 
+terminals or hardware. These terminals are often supplied by the merchant’s 
+financial institution, however independent providers also supply these 
+terminals. Some major retailers own and operate their own point of sale 
+terminals and systems, including switching networks to transmit transactions. 
+American Express card scheme 
+17. In contrast to the Applicants, American Express operates a “three party”  or 
+“closed loop” model which includes the following parties: 
+a. the cardholder; 
+b. the merchant; and 
+c. American Express – who, in addition to operating the card scheme, is an 
+issuer and an acquirer. 
+18. Unlike Visa and MasterCard, American Express directly issues cards to 
+cardholders. The major banks who are licensed to issue American Express 
+cards will often issue them as a “companion” or “dual” card where the card is 
+issued with either a Visa or a MasterCard and both cards are linked to the one 
+credit card account. 
+19. Under this model, American Express issues its proprietary cards to cardholders 
+and is a merchant acquirer. As a merchant acquirer, American Express directly 
+contracts with merchants to allow them to accept transactions on its network. 
+Merchants who have not entered into a merchant agreement with American 
+Express may not accept and process American Express card transactions. 
+20. In Australia, American Express has granted a licence to the four major banks 
+to permit them to issue American Express branded credit cards on the 
+American Express network.  
+Comparative size of card schemes 
+21. According to statistics published by the Reserve Bank of Australia, the Visa 
+and MasterCard card schemes combined attract more than 80% of the total 
+credit card transactions in Australia (85.8% by transaction number, 81.2% by 
+transaction value). The American Express and Diners Club card schemes 
+
+
+Determination A91379 & A91380 
+ 6 
+attract less than 20% of total credit card transactions (14.2% by transaction 
+number, 18.8% by transaction value).8  
+22. American Express submits Diners Club has less than a 1% share of total credit 
+card transactions.9 
+Submissions received by the ACCC 
+23. The ACCC tests the claims made by the Applicants in support of an application 
+for authorisation through an open and transparent public consultation process.  
+24. The ACCC sought submissions from 110 interested parties potentially affected 
+by these applications. A summary of the public submissions received from 
+interested parties follows. The Applicants’ submissions are discussed 
+throughout the relevant section of the determination.  
+Prior to the draft determination 
+25. Submissions in support of the application were received prior to the draft 
+determination from: 
+a. representatives of merchants (the Australian Retailers Association, Master 
+Grocers of Australia) and merchants (Woolworths); 
+b. financial institutions, many of whom are also Participating Financial 
+Institutions and will therefore benefit from the authorisation (National 
+Australia Bank, Commonwealth Bank of Australia, Cuscal, Indue and GE 
+Capital), Bendigo and Adelaide Bank, Diners Club and American Express; 
+c. providers of payment processing solutions (Tyro and National Billing Group 
+(CabFare)); and 
+d. a consumer representative body, the National Seniors Association. 
+26. Interested parties made a number of arguments in support of the Proposed 
+Arrangements, including noting the efficiencies for financial institutions and 
+merchants that will arise through a coordinated approach, the benefits that 
+mandatory use of PINs may have in reducing the incidence of fraud and the 
+benefits that may be experienced through more efficient transactions at point of 
+sale. 
+27. The Reserve Bank of Australia supports the authorisation, based on the 
+assumption that the counterfactual is that both Visa and MasterCard would 
+both implement PIN@POS but on different timetables.10  
+                                               
+8  
+Reserve Bank of Australia, Market Shares of Credit and Charge Card Schemes, July 2013 
+(available from 
+http://www.rba.gov.au/statistics/tables/xls/c02hist.xls?accessed=2013-09-17-18-19-
+26).  
+9  
+American Express, Submission to ACCC, 19 July 2013, p. 3. 
+10  
+Reserve Bank of Australia, Submission to ACCC, 9 August 2013, p.2. 
+
+
+Determination A91379 & A91380 
+ 7 
+28. The Australian Small Business Commissioner notes that the implementation of 
+mandatory PIN@POS would be unlikely to lessen competition or result in 
+public detriment and may have positive benefits for small business. However, 
+the Australian Small Business Commissioner also outlined potential issues that 
+may negatively affect small businesses and consumers, such as additional 
+costs to small business (needing to change the way in which credit card 
+transactions are processed), concerns relating to the collection of tips and the 
+clarity of amounts charged to customers in the absence of paper slips.  
+29. The NSW Small Business Commissioner also made submissions, after 
+consultation with Restaurant and Catering NSW and the Australian Hotels 
+Association (NSW).11 Restaurant and Catering Australia also made a separate 
+submission. These parties submit that whilst they were broadly supportive of 
+the initiative there are some concerns, specific to small business, that could be 
+addressed by the ACCC imposing conditions on the grant of authorisation to 
+provide that: 
+a. The Applicants and financial institutions should not unreasonably profit 
+from the implementation - including reducing fees and charges to small 
+business merchants to reflect the reduced costs from removing paper 
+based transactions. 
+b. The Applicants must establish a formal working group to work through the 
+concerns and views of small business merchants, and the Steering 
+Committee must have regard to any recommendations from the working 
+group. 
+30. These parties also note that for the implementation of PIN@POS to be 
+successful, the coordinated campaign must effectively engage with the wide 
+range of small business merchants that will be impacted. 
+31. PayPal submits that whilst it supports initiatives such as PIN@POS, it has 
+concerns that the PIN@POS initiative could create a barrier to entry or 
+discourage the development of new payment methods. PayPal also notes a 
+concern that the relevant advertising materials should not suggest that 
+transactions using other methods are less secure.  
+32. Submissions from an individual12 and the Welfare Department of St Joseph's 
+Hospital raise some concerns about the potential harm to consumers through 
+either a shift in liability in relation to fraudulent transactions or the difficulties 
+that some groups of consumers may incur in trying to memorise PINs. 
+ 
+Following the draft determination 
+33. Following the draft determination, submissions were received from the 
+following groups of interested parties: 
+a. Organisations who represent groups of consumers (Alzheimer’s Australia 
+and Northern Suburbs Stroke Support Group Inc (WA)) and individuals; 
+                                               
+11  
+NSW Small Business Commissioner, Submissions to ACCC, 19 July 2013 and 13 
+September 2013. 
+12  
+Raky Pathak, Merchant Warrior, Submission to ACCC, 25 July 2013. 
+
+
+Determination A91379 & A91380 
+ 8 
+b. Participating financial institutions; and 
+c. the Australian Small Business Commissioner. 
+34. The Australian Small Business Commissioner submits that the inclusion of 
+American Express will further strengthen the benefits of the initiative and the 
+participation of the Restaurant and Catering Industry Association would provide 
+a valuable opportunity for small business to be represented. 
+35. Five individuals, Alzheimer’s Australia and the Northern Suburbs Stroke 
+Support Group Inc (WA) raised concerns regarding the impact of the 
+PIN@POS initiative on particular groups of consumers, such as the elderly and 
+disabled who may not be able to use or remember a PIN. Alzheimer’s Australia 
+Victoria also advised the ACCC that it supports the submission made by 
+Alzheimer’s Australia. 
+36. These interested parties submit that: 
+a. PIN only authentication will negatively affect particular individuals, such as 
+those who suffer from:  
+i. 
+Alzheimer’s, Early Memory Recall Dementia and aphasia, which 
+affects their ability to remember a PIN,  
+ii. vision impairment, which affects their ability to see the PIN pad; and  
+iii. some physical disabilities  which limit how close some customers can 
+get to counters, which may affect their ability to access a PIN pad. 
+b. If no alternative is available for those who cannot use a PIN, this will 
+discriminate against these individuals and exclude them from participating 
+in important activities that facilitate their independence and active 
+participation in the community. 
+37. Commonwealth Bank of Australia, Westpac and GE Capital submit that: 
+a. PIN@POS should be the default position, and any exception to allow 
+signature preferring cards should be clearly defined and limited to only 
+permit these cards to be issued to cardholders who have conditions that 
+prevent them using PIN as an authentication method. 
+b. They propose to offer affected customers a range of options, including a 
+credit card that will allow cardholders with special needs to continue to sign 
+for credit card services. 
+38. One individual submits that he supports the PIN@POS initiative, provided that 
+all cards are required to accept a common pin number format. 
+39. The views of the Applicants and interested parties are considered in the 
+evaluation chapter of this determination. Copies of public submissions may be 
+obtained from the ACCC’s website www.accc.gov.au/authorisationsregister. 
+
+
+Determination A91379 & A91380 
+ 9 
+ACCC evaluation 
+40. The ACCC’s evaluation of the Proposed Arrangements is in accordance with 
+the relevant net public benefit tests13 contained in the Act. While there is some 
+variation in the language of the tests, in broad terms, the ACCC is required to 
+identify and assess the likely public benefits and detriments, including those 
+constituted by any lessening of competition and weigh the two. In broad terms, 
+the ACCC may grant authorisation if it is satisfied that the benefit to the public 
+would outweigh the public detriments. 
+41. In order to assess the effect of the Proposed Arrangements and the public 
+benefits and detriments likely to result the ACCC identifies the relevant areas 
+of competition and the likely future should authorisation not be granted. 
+The relevant area of competition 
+42. The Applicants submit that it is not essential to precisely define the markets 
+likely to be affected by the Proposed Arrangements, as this is a matter where a 
+net public benefit would (or would not) arise regardless of the scope of the 
+market. 
+43. The Applicants submit that the areas of competition that may be affected are 
+the various national markets in which services associated with payment cards 
+are supplied to financial institutions by payment card scheme operators and by 
+financial institutions to merchants and cardholders. 
+44. The ACCC agrees that for the purpose of assessing the Proposed 
+Arrangements, a precise market definition is not necessary. The ACCC 
+considered the Proposed Arrangements in terms of the competition between 
+Visa, MasterCard and American Express in relation to the provision of products 
+and services to: 
+a. financial institutions; 
+b. merchants; and 
+c. cardholders. 
+45. Although Visa and MasterCard do not directly supply cards to cardholders or 
+services to merchants, they directly compete to attract, retain and encourage 
+more transactions on their networks which includes encouraging more 
+consumers to become cardholders (e.g. through methods of authentication, 
+loyalty programs) and more merchants to accept their cards and process 
+transactions.  
+                                               
+13  
+Subsections 90(5A) and 90(5B), 90(6), 90(7) and 90(8). The relevant tests are set out in 
+Attachment A. 
+
+
+Determination A91379 & A91380 
+ 10 
+46. American Express submits that it competes “directly and vigorously” with Visa 
+and MasterCard, including in relation to the acceptance of their respective 
+cards by merchants at points of sale.14 
+47. Financial institutions, including the Participating Financial Institutions, supply 
+complementary services to those provided by the card schemes in competition 
+with each other for cardholders (e.g. terms of credit, fees and other loyalty 
+programs) and for merchants (e.g. the supply of terminals and transactions 
+acquisition services).  
+48. Most major banks issue a mix of Visa, MasterCard and American Express 
+credit cards and provide or support merchant terminals that accept all credit 
+card types.  
+The future with and without 
+49. To assist in its assessment of the proposed conduct against the authorisation 
+tests the ACCC compares the likely future with the conduct that is the subject 
+of the authorisation to the likely future without the conduct that is the subject of 
+the authorisation. The ACCC compared the public benefits and detriments 
+likely to arise in the future where the conduct occurs against the future in which 
+the conduct does not occur.  
+Future with the conduct 
+50. The Applicants submit that if the Proposed Arrangements are authorised, the 
+Applicants will: 
+a. implement their respective (and identical or similar) PIN@POS mandates; 
+and 
+b. jointly develop and implement the communications strategy in conjunction 
+with the Participating Financial Institutions. 
+51. American Express submits that if the Proposed Arrangements are authorised, 
+all three major card schemes will be able to have their views considered by the 
+Participating Financial Institutions.15 This will provide for reduced duplication 
+and increased consistency in implementation. In this regard, the ACCC notes 
+that in relation to the current dates proposed by Visa in relation to the rollout of 
+mandatory PIN@POS, American Express submits that it “does not necessarily 
+support the proposed timing”.16  
+52. It therefore may be that in the future with the Proposed Arrangements either 
+the timing for the implementation of mandatory PIN@POS as set out by the 
+Applicants may be amended or that American Express may implement 
+mandatory PIN@POS according to a different timeframe or schedule. 
+                                               
+14  
+American Express, Submission to ACCC, 19 July 2013. 
+15  
+American Express, Submission to the ACCC, 26 September 2013. 
+16  
+American Express, Submission to the ACCC, 3 September 2013. 
+
+
+Determination A91379 & A91380 
+ 11 
+Future without the conduct 
+53. The Applicants submit17 that in circumstances where the likely future without 
+the Proposed Arrangements arises: 
+a. Visa would still implement mandatory PIN@POS according to its current 
+timetable as this is consistent with its business driver to seek to reduce 
+card present fraud in Australia, following the successful implementation of 
+chip and PIN in Europe. 
+b. MasterCard would issue its own rules in relation to mandatory PIN@POS – 
+not necessarily on the same terms or on the same timeframe as Visa – as it 
+also wants to put this fraud prevention measure in place for cardholders as 
+a matter of best practice. 
+c. If Visa independently implements mandatory PIN@POS, MasterCard 
+would have additional incentives to also implement mandatory PIN@POS 
+in order to avoid MasterCard becoming the target of increased signature 
+card present fraud (as fraudsters would not be able to perpetrate this fraud 
+with Visa cards). 
+54. American Express submits that without the Proposed Arrangements, each of 
+Visa, MasterCard and American Express will need to separately introduce 
+rules to provide for PIN@POS, which may or may not be mandatory in all 
+cases.18 It further submits that, as a smaller participant, it may be particularly 
+disadvantaged in any implementation as merchants and consumers may find it 
+easier to use the cards of Visa and MasterCard.  
+55. The ACCC notes that the likely future without the Proposed Arrangements 
+could be one of the following scenarios: 
+a. “Uncoordinated PIN@POS” – where Visa would proceed with its existing 
+changes to its rules and MasterCard and/or American Express would 
+separately proceed with the implementation of mandatory PIN@POS within 
+a relatively short period of time. This is consistent with the submission by 
+the Applicants. 
+b. “Delayed PIN@POS” – one of the schemes (e.g. Visa) would proceed with 
+its existing plan to implement mandatory PIN@POS and the other (most 
+likely MasterCard, or American Express) would decide not to also 
+implement mandatory PIN@POS for a significant period of time; or 
+c. “No PIN@POS” – none of the card schemes would implement mandatory 
+PIN@POS at this time. 
+56. In relation to an assessment of the likely future without the Proposed 
+Arrangements, the ACCC notes the following history in relation to the 
+implementation of mandatory PIN@POS:  
+                                               
+17  
+Applicants, Response to ACCC request for further information, 13 August 2013. 
+18  
+American Express, Submission to the ACCC, 26 September 2013. 
+
+
+Determination A91379 & A91380 
+ 12 
+a. 2009 – Visa attempted to unilaterally introduce mandatory PIN@POS by 
+issuing a rule change that specified that from 1 April 2013 only PIN 
+transactions would be accepted at points of sale.   
+b. Early 2011– MasterCard issued updated advice to financial institutions on 
+card security measures which did not include a plan to implement 
+mandatory PIN@POS. The Applicants advise that at this time, 
+MasterCard’s member institutions were not in favour of mandatory 
+PIN@POS. 
+c. 2011 – The Applicants advise that at this time, financial institutions raised a 
+number of concerns regarding the different approaches by Visa and 
+MasterCard and Visa’s implementation plans were slowed, in part, due to 
+these concerns 
+57. Visa subsequently amended the timeframe for implementation of mandatory 
+PIN@POS and commenced working with MasterCard and Participating 
+Financial Institutions toward a collaborative approach to fraud mitigation 
+(including the Proposed Arrangements).  
+58. The Applicants submit that now the “appetite amongst MasterCard’s member 
+financial institutions to introduce PIN@POS has increased”.19  
+59. Interested parties made submissions that only Visa or MasterCard could 
+definitely advise whether they would proceed with the move to mandatory 
+PIN@POS in the future without,20 but that it was likely that each scheme would 
+separately move to mandatory PIN@POS but with differences, such as 
+different implementation dates.21  
+60. For the purposes of considering the potential effects of the Proposed 
+Arrangements, the ACCC considers that the “uncoordinated PIN@POS” 
+scenario (described in paragraph 55(a)) is the most likely future without as the 
+ACCC considers that it is likely that: 
+a. MasterCard would also independently implement mandatory PIN@POS 
+within a relatively short period of time following Visa’s implementation; and  
+b. American Express would independently proceed with implementing 
+PIN@POS arrangements, although it has not submitted that it would 
+implement mandatory PIN@POS. 
+61. The ACCC also considers that the Proposed Arrangements are likely to lead to 
+mandatory PIN@POS being implemented earlier by more card schemes. In 
+this regard, the ACCC considers that the “delayed PIN@POS” future without is 
+also relevant to its evaluation of the public benefits and public detriments. 
+                                               
+19  
+Applicants, Response to ACCC request for further information, 13 August 2013. 
+20  
+Tyro Payments, Submission to the ACCC, 10 July 2013; Commonwealth Bank of 
+Australia, Submission to ACCC, 17 July 2013; Woolworths, Submission to the ACCC, 19 
+July 2013; Reserve Bank of Australia, Submission to the ACCC, 9 August 2013. 
+21  
+National Australia Bank, Submission to the ACCC, 15 July 2013; Commonwealth Bank of 
+Australia, Submission to ACCC, 17 July 2013; Woolworths, Submission to the ACCC, 19 
+July 2013. 
+
+
+Determination A91379 & A91380 
+ 13 
+Public benefit 
+62. Public benefit is not defined in the Act. However, the Tribunal has stated that 
+the term should be given its widest possible meaning. In particular, it includes: 
+…anything of value to the community generally, any contribution to the aims pursued 
+by society including as one of its principle elements … the achievement of the 
+economic goals of efficiency and progress.22 
+63. The Applicants submit that the following public benefits will arise from the 
+conduct: 
+a. avoidance of duplicated costs (i.e. efficiencies); and 
+b. reduction in cardholder confusion. 
+64. In addition, interested parties submit that the coordinated introduction of 
+mandatory PIN@POS will result in operational efficiencies and a reduction in 
+fraud and fraud related disputes, which will be of benefit to consumers and 
+merchants.   
+65. The ACCC’s assessment of the likely public benefits from the Proposed 
+Arrangements follows. 
+Coordination will provide efficiencies 
+66. The Applicants submit that the coordination of their conduct would eliminate 
+inefficiencies, because should the parties move to implement mandatory 
+PIN@POS independently: 
+a. Visa and MasterCard would separately engage with Participating Financial 
+Institutions and have separate public communications documents and 
+strategies. 
+b. Merchant communications training would be carried out separately by each 
+of Visa and MasterCard. 
+c. Participating Financial Institutions would have to “do everything twice” – 
+mainly in relation to the updating of hardware and software. This would 
+include each financial institution updating its software to reject relevant 
+transactions that are not completed with a PIN and updating merchant 
+terminal software and hardware. 
+67. The Applicants estimate that the specific additional costs that would be 
+incurred if MasterCard were to proceed to mandatory PIN@POS significantly 
+after Visa are as follows: 
+a. Marketing costs (incurred by financial institutions, potentially supported by 
+MasterCard) – approximately $5 million. 
+                                               
+22  
+Re 7-Eleven Stores (1994) ATPR 41-357 at 42,677. See also Queensland Co-operative 
+Milling Association Ltd (1976) ATPR 40-012 at 17,242. 
+
+
+Determination A91379 & A91380 
+ 14 
+b. Technology upgrade costs (also to be incurred by financial institutions) – 
+approximately $10 million. 
+68. The Applicants submit that these additional costs would be passed through to 
+cardholders and merchants. The Applicants also note that the addition of 
+American Express further increases these benefits. As these costs will be 
+incurred by the financial institutions rather than the card schemes, the 
+Applicants were not able to provide a more accurate estimate or detailed 
+breakdown of their magnitude. 
+69. A reduction in implementation costs, if any, achieved by a coordinated 
+approach from Visa and MasterCard (and American Express) is likely to vary 
+between financial institutions and merchants but is likely to be predominately a 
+saving of operational expenditure such as project management overheads and 
+more efficient use of staffing resources.   
+70. Furthermore, the ACCC understands that for some interested parties many of 
+the potential efficiencies may only be achieved if each card scheme nominates 
+the same implementation dates for mandatory PIN@POS. In this regard, the 
+ACCC notes that the Proposed Arrangements provide that Visa and 
+MasterCard will implement mandatory PIN@POS on the same or substantially 
+similar dates as each other. Should American Express also choose to 
+participate, the Proposed Arrangements also provide that American Express 
+may also implement mandatory PIN@POS on the same or substantially similar 
+dates to Visa and MasterCard. 
+71. In relation to the technology upgrades incurred by financial institutions, the 
+complexity of the change to PIN@POS will depend upon the particular POS 
+terminals and software operated by the relevant terminal owner. Some 
+financial institutions and merchants already have point of sale terminals that 
+are capable of being updated through a remote software update, which can be 
+done at minimal cost – meaning that coordination is unlikely to remove a 
+significant inefficiency. The Applicants estimate that approximately 40-55% of 
+terminals are capable of being updated remotely.  
+72. Where a point of sale terminal requires a manual update, the Applicants have 
+advised that swap outs (with terminals that have been updated with the 
+relevant change) may take place over 12-24 months following 17 March 2014.  
+73. In the period between 17 March and 30 June 2014, where a terminal has not 
+been updated, transactions will still technically be able to be processed with a 
+signature. Following 30 June 2014, any transaction that has not been 
+completed using a PIN (e.g. because the terminal has not been upgraded and 
+has permitted PIN bypass) will be declined by the financial institution that 
+issued the credit card.  
+74. The ACCC notes that financial institutions may also update terminals in 
+accordance with their usual business plans to more advanced models that are 
+capable of remote updates in the future. In this regard, whilst the ACCC 
+accepts that there may be some benefits from the coordinated conduct it is 
+unlikely to eliminate a significant inefficiency.   
+75. The ACCC accepts that if the implementation dates are closely aligned, large 
+national merchants may also realise some efficiencies through the coordinated 
+
+
+Determination A91379 & A91380 
+ 15 
+implementation, as it may remove the need for multiple instances of staff 
+training.  
+76. In conclusion, the ACCC considers that some efficiency benefits are likely to 
+be realised through the coordinated implementation by the card schemes of 
+the introduction of mandatory PIN@POS. The magnitude of these benefits 
+cannot be estimated with any certainty but they are likely to be modest in 
+comparison to similar costs regularly borne in the relevant industries affected. 
+Coordination will reduce cardholder and merchant confusion 
+77. The Applicants submit that separate implementation timeframes and public 
+communications strategies from the different card schemes and Participating 
+Financial Institutions will lead to confusion by cardholders.   
+78. Interested parties also submit that separate implementation is likely to cause 
+greater confusion for merchants and their staff.23 Any confusion amongst 
+merchants and their staff is likely to further compound any confusion 
+experienced by cardholders.  
+79. The ACCC accepts that any significant changes to the way in which 
+consumers and merchants use services that are as pervasive and as essential 
+as electronic payment systems have the potential to lead to some confusion 
+and disruption. In this regard, the ACCC notes that the Applicants estimate that 
+at present only 55% of credit card transactions completed at a point of sale are 
+completed using a PIN.24 Therefore, significant changes to cardholder 
+behaviour will be required to implement these changes.  
+80. By coordinating the advertising and implementation of mandatory PIN@POS, 
+the Applicants, American Express and Participating Financial Institutions may 
+be able to reduce some of the confusion that is likely to be experienced by 
+cardholders, including by ensuring that merchants are better informed and able 
+to answer questions from cardholders. It is a reasonable proposition that this 
+could be better achieved through a unified public communication campaign 
+that is appropriately resourced and supported by industry.  
+81. If each of the card schemes were to implement mandatory PIN@POS on 
+significantly different terms or timeframes, this would be likely to lead to 
+increased confusion for cardholders at the point of sale. 
+82. The ACCC therefore considers that there is likely to be some benefit from a 
+coordinated approach to the implementation of mandatory PIN@POS as it is 
+likely to assist in reducing confusion amongst cardholders by improving 
+merchant and consumer education regarding the changes. 
+                                               
+23   
+Tyro, ARA, Indue, National Australia Bank, Bendigo and Adelaide Bank, Commonwealth 
+Bank of Australia, Australian Commissioner of Small Business, Woolworths and GE 
+Capital. 
+24  
+Applicant, Submission to the ACCC, 13 August 2013, p.4. 
+
+
+Determination A91379 & A91380 
+ 16 
+Benefits from the removal of signatures 
+83. The Applicants have not identified any public benefits associated with the 
+removal of signatures as a method of authentication, because the Applicants 
+submit that, both Visa and MasterCard would independently proceed with the 
+implementation of mandatory PIN@POS – therefore such benefits are 
+achieved irrespective of the Proposed Arrangements. American Express 
+submits that in the future without the Proposed Arrangements, each card 
+scheme would separately implement PIN@POS, but not necessarily on a 
+mandatory basis.  
+84. The ACCC has broadly accepted the Applicants’ view of the future without but 
+also considers that the Proposed Arrangements may lead to the earlier or 
+increased adoption of mandatory PIN@POS amongst the card schemes. In 
+this regard, matters relating to the removal of signatures may be relevant to the 
+assessment of public benefits and public detriments, but only to the extent that 
+they will be brought forward and realised earlier.  
+85. In this regard, many interested parties submit that there will be public benefits 
+from the implementation of PIN@POS including a reduction in fraud and costs 
+associated with fraud disputes25 and operational (efficiency) benefits for 
+merchants including a decrease in the time taken to complete a transaction.26 
+86. Additionally, the Applicants have provided data which indicates that the types 
+of fraud that will be prevented by the removal of signature represent less than 
+0.01% of total credit card transactions. In this regard, the ACCC notes that 
+card present fraud represents a declining proportion of credit card fraud with 
+card not present transactions (e.g. online) growing substantially in recent 
+years. 
+87. The ACCC also notes that both Visa and MasterCard permit customers to 
+make particular transactions (below a certain value) without any method of 
+customer authentication (e.g. Visa payWave and MasterCard PayPass). 
+88. The ACCC considers that the removal of signature as a method of 
+authentication may lead to some reduction in fraud and related costs 
+associated with disputes relating to fraudulent transactions. However, the 
+magnitude of this benefit is not clear due to the potential for fraudulent card 
+present transactions to “migrate” to online fraud (e.g. a decrease in card 
+present fraud may be offset by an increase in card not present fraud).  
+89. In relation to the operational benefits for merchants, the ACCC considers that 
+there are likely to be some benefits to merchants with the mandatory use of 
+PINs, including reduced ”tender time” at the point of sale27 (i.e. the time spent 
+                                               
+25  
+Tyro Payment Systems, National Australia Bank, Australian Retailers Association, 
+Australian Small Business Commissioner, National Seniors Australia, National Billing 
+Group (CabFare), Woolworths and Restaurant & Catering Industry Association. 
+26  
+National Australia Bank, Australian Small Business Commissioner, Woolworths and 
+Restaurant & Catering Industry Association. 
+27  
+See for example, Reserve Bank of Australia, Payment Costs in Australia: A study of the 
+costs of payment methods, November 2007. This report notes that the average time to 
+process an eftpos transaction takes around 35 to 40 seconds compared to credit cards 
+and scheme debit, which takes around 45 to 50 seconds. Whilst this study does not 
+directly compare the tender times for transaction types that are directly relevant to this 
+
+
+Determination A91379 & A91380 
+ 17 
+processing payment at the checkout) and less administration  related to the 
+use of paper based signature transactions (e.g. there will be no need to keep 
+signature slips in case of disputes).  
+90. To the extent that there are reductions in the time spent at the point of sale, 
+this may also lead to benefits for consumers in terms of faster processing of 
+both their transactions and the transactions of other customers (e.g. less time 
+may be spent queuing).  
+Public detriment 
+91. Public detriment is also not defined in the Act but the Tribunal has given the 
+concept a wide ambit, including: 
+…any impairment to the community generally, any harm or damage to the aims 
+pursued by the society including as one of its principal elements the achievement of 
+the goal of economic efficiency.28 
+92. The Applicants submit that there are no material public detriments (anti-
+competitive or otherwise) associated with the Proposed Arrangements. 
+93. Submissions from interested parties note that the potential public detriments 
+from the Proposed Arrangements could include: 
+a. reduced competition between the card schemes; 
+b. costs and disruptions for merchants; and 
+c. detriment for consumers. 
+94. The ACCC’s assessment of the likely public detriments from the proposed 
+conduct follows. 
+Reduced competition between the card schemes and other payment 
+methods 
+Reduced competition between the card schemes 
+95. As has previously been noted (see paragraphs 42 - 48), the card schemes 
+compete to attract transactions on their respective networks. 
+96. The Reserve Bank of Australia submits that “card payment systems compete 
+on a wide range of characteristics, including security and convenience in the 
+choice of authorisation methods available”. It submits that the coordinated 
+implementation of PIN@POS would remove an element of competition 
+between the card schemes in relation to the method of authentication offered 
+to consumers and the security of transactions.  
+                                                                                                                                          
+matter (that is, the time taken to process a transaction with chip and signature, compared 
+to chip and PIN), it does indicate that a PIN based transaction is likely to be quicker than a 
+signature based transaction. 
+28  
+Re 7-Eleven Stores (1994) ATPR 41-357 at 42,683. 
+
+
+Determination A91379 & A91380 
+ 18 
+97. However, the Reserve Bank of Australia concludes that this is not a significant 
+concern (as the Bank considers this element of competition does not generate 
+significant public benefits), and that the card schemes will still have incentives 
+to implement other measures for security or authentication. 
+98. The Applicants agree with the Reserve Bank of Australia’s conclusion, as they 
+also do not consider it to be a significant area of competition between the 
+schemes. 
+99. The ACCC considers that the method of authentication and the security of 
+transactions are points of differentiation between the card schemes, as has 
+been recently demonstrated by the separate rollouts of Visa payWave and 
+MasterCard PayPass, both of which were the subject of large marketing 
+campaigns. However, as the Proposed Arrangements relate only to the 
+removal of signature as a method of authentication, the ACCC considers that 
+any public detriment arising from a reduction in competition between the card 
+schemes from the Proposed Arrangements is likely to be small.  
+100. Furthermore, as each card scheme would be likely to independently introduce 
+mandatory PIN@POS without the Proposed Arrangements, any scope for 
+competition is limited to a short period of time. 
+101. The ACCC notes that the coordination permitted under the Proposed 
+Arrangements is limited to specific activities related to the implementation of 
+mandatory PIN@POS and does not extend to coordination in relation to fees or 
+charges, or any other parts of the card schemes or financial institutions’ 
+product or service offerings to cardholders or merchants. 
+Reduced competition with other payment methods 
+102. PayPal submits that the introduction of mandatory PIN@POS could lead to an 
+increase in barriers to entry or discourage the development of new payment 
+methods, such as digital wallets. In response, the Applicants submit that 
+mandatory PIN@POS will not negatively impact alternative payment methods 
+as it will not affect the ability of those providers to compete with other payment 
+types, including credit cards.29 
+103. The ACCC considers that the Proposed Arrangements will not have a negative 
+impact upon the ability or incentive of providers of alternative payment 
+methods to compete with the card schemes. 
+104. The Reserve Bank of Australia and PayPal also raised concerns that the 
+content of the promotional materials to be prepared by the card schemes and 
+Participating Financial Institutions to support the implementation of mandatory 
+PIN@POS might be misleading or harmful to other types of payment methods. 
+The Applicants submit that the relevant promotional materials will only address 
+“card present” transactions, and will seek to educate consumers that using a 
+PIN is safer than using a signature. 
+105. Authorisation permitting the card schemes and financial institutions to engage 
+in a joint marketing campaign does not constitute an approval or endorsement 
+of any marketing materials that will be the subject of that campaign.  
+                                               
+29  
+Applicants, Submission to the ACCC, 4 September 2013. 
+
+
+Determination A91379 & A91380 
+ 19 
+Costs or detriments associated with removing signature 
+106. As the ACCC notes in paragraph 84, to the extent that the Proposed 
+Arrangements result in the earlier or more certain introduction of mandatory 
+PIN@POS then the Proposed Arrangements may result in any costs or 
+detriments associated with removing signature to occur earlier.  
+107. Some interested parties submit that there may be costs or disruptions for 
+merchants and consumers from the removal of signatures for point of sale 
+credit card transactions.  
+Impact on small business 
+108. Some interested parties submit that the following public detriments may arise, 
+particularly in relation to small businesses, as: 30 
+a. merchants may incur costs associated with upgrading facilities or terminals 
+to accommodate the mandatory use of PINs (e.g. mobile terminals to 
+facilitate “pay at table” or changes at the POS to facilitate more customers 
+entering PINS); 
+b. there may be a reduced incidence of tipping in relevant industries (such as 
+restaurants and taxis) if the terminal does not allow customers to add a tip; 
+and 
+c. there may be implementation problems that could lead to disruption and 
+additional costs. 
+109. In light of these concerns, the NSW Small Business Commissioner and 
+Restaurant and Catering Australia submit that the arrangements should only 
+be authorised subject to a number of conditions (see paragraph 29) that would 
+better ensure that the issues relating to small business are addressed by Visa 
+and MasterCard. 
+110. In response, the Applicants note that merchants and consumers are familiar 
+with PIN only transactions through the extensive use and operation of the 
+eftpos network and that many of the detriments identified are readily able to be 
+overcome (for example, through advances in terminal technology that 
+facilitates “pay at table” in restaurants or the addition of tips to PIN based 
+transactions).31 
+111. Given the ACCC’s finding on the likely future without the conduct, to the extent 
+that any of these public detriments arise, the ACCC does not consider that the 
+Proposed Arrangements will have an significant impact on their size. 
+Therefore, the ACCC does not consider it appropriate to require conditions on 
+the grant of the authorisation as proposed by interested parties.  
+112. Nevertheless, the ACCC considers that the Applicants, American Express and 
+Participating Financial Institutions should ensure that they effectively engage 
+with small business in order to minimise any potential negative impact that the 
+                                               
+30  
+Restaurant & Catering Industry Association, Australian Small Business Commissioner and 
+NSW Small Business Commissioner. 
+31  
+Applicants, Submission to the ACCC, 30 August 2013. 
+
+
+Determination A91379 & A91380 
+ 20 
+change to mandatory PIN@POS may have on small business. In this regard, 
+the ACCC considers that further consultation with small business prior to the 
+change and the provision of support during the transition would assist in 
+reducing confusion for merchants and consumers alike. 
+113. The ACCC notes that the Applicants have provided further detail regarding 
+their plans to engage with small business, including extending an invitation to 
+the Restaurant and Catering Industry Association to sit on a subcommittee and 
+provide input on the concerns and views of small business merchants in the 
+restaurant and catering industry.32 
+Impact on particular groups of consumers 
+114. A number of interested parties, including individuals Alzheimer’s Australia, 
+Northern Suburbs Stroke Support Group (WA), St Joseph's Hospital (Social 
+Work Department) and Merchant Warrior submit that the move to mandatory 
+use of PINs has the potential to lead to detriment to consumers, particularly 
+groups of customers that are likely to have difficulties in remembering PINs. 
+115. In response, the Applicants submit that these concerns do not arise as a result 
+of the Proposed Arrangements as mandatory PIN@POS would be 
+implemented by both card schemes without authorisation.33  
+116. The Applicants further submit that both Visa and MasterCard will continue to 
+allow financial institutions to issue credit cards that would permit particular 
+groups of customers to continue to use signatures.34 This is consistent with the 
+scope of authorisation granted by the ACCC which has approved coordination 
+between the card schemes in relation to the continued provision of signature 
+based cards. 
+117. Each financial institution may make an independent decision regarding 
+whether they will choose to take advantage of the exception and issue credit 
+cards which allow signatures to cardholders who are unable to use a PIN. In 
+this regard, the Commonwealth Bank of Australia, Westpac and GE Capital 
+submit that they will provide solutions for customers with special needs, 
+including offering a credit card that will allow signature as an authentication 
+method. 
+118. Other than authorising the scope of coordination between the card schemes 
+and financial institutions, the ACCC does not have a role in determining how 
+the card schemes or financial institutions implement PIN@POS.  Nevertheless, 
+the ACCC encourages the card schemes and financial institutions to ensure 
+that they consider the needs of all consumers prior to implementing any 
+changes. In this regard, the ACCC welcomes the submissions from Visa, 
+MasterCard and the relevant financial institutions that provide assurance that 
+customers with special needs will continue to be accommodated. 
+                                               
+32  
+Applicants, Submission to the ACCC, 30 September 2013. 
+33  
+Applicants, Submission to the ACCC, 30 August 2013. 
+34  
+Applicants, Submission to the ACCC, 22 November 2013. 
+
+
+Determination A91379 & A91380 
+ 21 
+Balance of public benefit and detriment  
+119. In general, the ACCC may grant authorisation if it is satisfied that, in all the 
+circumstances, the Proposed Arrangements are likely to result in a public 
+benefit, and that public benefit will outweigh any likely public detriment, 
+including any lessening of competition. 
+120. In the context of applying the net public benefit test in subsection 90(8)35 of the 
+Act, the Tribunal commented that: 
+… something more than a negligible benefit is required before the power to grant 
+authorisation can be exercised.36 
+121. For the reasons outlined in this determination the ACCC is satisfied that the 
+likely benefit to the public would outweigh the detriment to the public including 
+the detriment constituted by any lessening of competition that would be likely to 
+result.  
+122. Accordingly, the ACCC is satisfied that the relevant net public benefit tests are 
+met. 
+Length of authorisation 
+123. The Act allows the ACCC to grant authorisation for a limited period of time.37 
+This allows the ACCC to be in a position to be satisfied that the likely public 
+benefits will outweigh the detriment for the period of authorisation. It also 
+enables the ACCC to review the authorisation, and the public benefits and 
+detriments that have resulted, after an appropriate period. 
+124. In this instance, the Applicants seeks authorisation of the Proposed 
+Arrangements until 31 October 2015. The Applicants submit that the current 
+intention is for the arrangements relating to the coordinated introduction of 
+mandatory PIN@POS to be finalised by 30 June 2014. However, in the event 
+that the implementation needs to be delayed (for example, if the cardholder 
+and merchant awareness campaign not be effective), authorisation for a period 
+beyond this date may be required.38  
+125. The ACCC grants authorisation until 31 October 2015, consistent with the 
+duration proposed in the draft determination and as requested by the 
+Applicants. 
+                                               
+35  
+The test at subsection 90(8) of the Act is in essence that conduct is likely to result in such 
+a benefit to the public that it should be allowed to take place. 
+36  
+Re Application by Michael Jools, President of the NSW Taxi Drivers Association [2006] 
+ACompT 5 at paragraph 22. 
+37  
+Subsection 91(1). 
+38  
+Applicants, Submission to the ACCC, 4 July 2013, 18. 
+
+
+Determination A91379 & A91380 
+ 22 
+Determination 
+The application 
+126. On 4 July 2013, the Applicants lodged applications for authorisation (A91379 & 
+A91380) with the ACCC. The Applicants varied the applications for 
+authorisation on 2 September 2013 to permit the parties to also coordinate with 
+American Express. 
+127. The applications for authorisation were further varied on 10 October 2013 to 
+clarify the conduct for which authorisation has been sought and to extend the 
+period for which authorisation is requested.  
+128. The applications for authorisation were made using Forms A and B, Schedule 
+1, of the Competition and Consumer Regulations 2010. The applications were 
+made under subsections 88(1) and 88(1A) of the Act in respect of the 
+Proposed Arrangements (as defined in paragraph 9). 
+The net public benefit tests39 
+129. For the reasons outlined in this determination, the ACCC considers that in all 
+the circumstances the Proposed Arrangements for which authorisation is 
+sought are likely to result in a public benefit that would outweigh the detriment 
+to the public constituted by any lessening of competition arising from the 
+conduct. 
+130. Similarly, the ACCC is satisfied that the Proposed Arrangements are likely to 
+result in such a benefit to the public that the conduct should be allowed to take 
+place. 
+131. The ACCC therefore grants authorisation to applications A91379 and A91380. 
+Conduct for which the ACCC proposes to grant 
+authorisation 
+132. The ACCC grants authorisation to the Applicants to engage in the Proposed 
+Arrangements until 31 October 2015.40 
+133. This determination is made on 18 December 2013. 
+                                               
+39  
+Subsections 90(5A) and 90(5B), 90(6), 90(7) and 90(8). The relevant tests are set out in 
+Attachment A. 
+40  
+The ACCC notes that the Applicants have not applied for, and the ACCC cannot 
+authorise, the making of any arrangements or arriving at any understandings to the extent 
+that conduct has already been engaged in by the parties (other than where that conduct is 
+the subject of interim authorisation) (see subsection 88(12)) of the Act. 
+
+
+Determination A91379 & A91380 
+ 23 
+Interim authorisation 
+134. At the time of lodging the application, the Applicants requested interim 
+authorisation to permit them and the Participating Financial Institutions to 
+jointly fund and coordinate a public communication campaign regarding the 
+voluntary uptake by cardholders of PIN@POS (a campaign to encourage 
+cardholders to set PINs and use them for transactions) (Voluntary Public 
+Communication Campaign).  
+135. The Applicants also made a further request for interim authorisation on 2 
+September 2013 to allow the parties to agree a range of matters with American 
+Express regarding the public communications strategy for the adoption of 
+PIN@POS in Australia. 
+136. Specifically, the Applicants requested interim authorisation to enable them and 
+one or more of the Participating Financial Institutions to: 
+a. participate in meetings and discussions with American Express (including 
+Steering Committee meetings) with a view to American Express assessing 
+the feasibility of it implementing a PIN@POS mandate that has the same or 
+substantially the same effect as Visa’s current PIN@POS mandate; 
+b. agree with American Express on the terms, if any, on which American 
+Express will share in the funding of the preparation, modification and 
+implementation of a public communications strategy concerning the 
+promotion of the adoption of PIN@POS in Australia; 
+c. agree with American Express upon the content of, and terms on which the 
+public communications strategy concerning the promotion of the voluntary 
+adoption of PIN@POS in Australia will be implemented, including but not 
+limited to, the terms on which the American Express name and trademarks 
+and references to “industry initiative” will or will not be used in the public 
+communications strategy; and 
+d. agree with American Express to adopt and adhere to the public 
+communications strategy agreed pursuant to paragraphs 136(b) and (c) in 
+relation to the promotion of the voluntary adoption of PIN@POS in 
+Australia, 
+(collectively, Coordination with American Express).  
+137. The ACCC granted interim authorisation for the Voluntary Public 
+Communication Campaign and the Coordination with American Express under 
+subsection 91(2) of the Act on 18 September 2013 and 11 October 2013, 
+respectively. 
+138. Interim authorisation will remain in place until the date determination comes 
+into effect or until the ACCC decides to revoke interim authorisation. 
+
+
+Determination A91379 & A91380 
+ 24 
+Date authorisation comes into effect 
+139. This determination is made on 18 December 2013. If no application for review 
+of the determination is made to the Australian Competition Tribunal (the 
+Tribunal), it will come into force on 9 January 2014. 
+
+
+Determination A91379 & A91380 
+ 25 
+Attachment A - Summary of relevant statutory 
+tests 
+Subsections 90(5A) and 90(5B) provide that the ACCC shall not authorise a provision 
+of a proposed contract, arrangement or understanding that is or may be a cartel 
+provision, unless it is satisfied in all the circumstances that: 
+ 
+the provision, in the case of subsection 90(5A) would result, or be likely to 
+result, or in the case of subsection 90(5B) has resulted or is likely to result, 
+in a benefit to the public; and 
+ 
+that benefit, in the case of subsection 90(5A) would outweigh the detriment 
+to the public constituted by any lessening of competition that would result, or 
+be likely to result, if the proposed contract or arrangement were made or 
+given effect to, or in the case of subsection 90(5B) outweighs or would 
+outweigh the detriment to the public constituted by any lessening of 
+competition that has resulted or is likely to result from giving effect to the 
+provision. 
+Subsections 90(6) and 90(7) state that the ACCC shall not authorise a provision of a 
+proposed contract, arrangement or understanding, other than an exclusionary provision, 
+unless it is satisfied in all the circumstances that: 
+ 
+the provision of the proposed contract, arrangement or understanding in the 
+case of subsection 90(6) would result, or be likely to result, or in the case of 
+subsection 90(7) has resulted or is likely to result, in a benefit to the public; 
+and 
+ 
+that benefit, in the case of subsection 90(6) would outweigh the detriment to 
+the public constituted by any lessening of competition that would result, or 
+be likely to result, if the proposed contract or arrangement was made and 
+the provision was given effect to, or in the case of subsection 90(7) has 
+resulted or is likely to result from giving effect to the provision. 
+Subsection 90(8) states that the ACCC shall not: 
+ 
+make a determination granting: 
+i. 
+an authorization under subsection 88(1) in respect of a provision of a 
+proposed contract, arrangement or understanding that is or may be 
+an exclusionary provision; or 
+ii. an authorization under subsection 88(7) or (7A) in respect of 
+proposed conduct; or 
+iii. an authorization under subsection 88(8) in respect of proposed 
+conduct to which subsection 47(6) or (7) applies; or 
+iv. an authorisation under subsection 88(8A) for proposed conduct to 
+which section 48 applies; 
+
+
+Determination A91379 & A91380 
+ 26 
+unless it is satisfied in all the circumstances that the proposed provision or 
+the proposed conduct would result, or be likely to result, in such a benefit to 
+the public that the proposed contract or arrangement should be allowed to 
+be made, the proposed understanding should be allowed to be arrived at, or 
+the proposed conduct should be allowed to take place, as the case may be; 
+or 
+ 
+make a determination granting an authorization under subsection 88(1) in 
+respect of a provision of a contract, arrangement or understanding that is or 
+may be an exclusionary provision unless it is satisfied in all the 
+circumstances that the provision has resulted, or is likely to result, in such a 
+benefit to the public that the contract, arrangement or understanding should 
+be allowed to be given effect to. 

@@ -1,0 +1,643 @@
+ 
+ 
+ 
+ 
+ 
+ 
+Determination 
+ 
+Application for authorisation AA1000703 
+lodged by 
+Sydney Water Corporation, Campbelltown City Council, Wingecarribee 
+Shire Council and Wollondilly Shire Council 
+in respect of 
+the joint evaluation and negotiation of supply agreements in relation 
+to an organic waste biorefinery in south-western Sydney 
+Authorisation number: AA1000703 
+ 
+4 February 2026 
+ 
+ 
+ 
+
+
+ 
+1 
+Summary 
+The ACCC has decided to grant authorisation to enable the applicants to jointly evaluate 
+request for proposal responses for the development of an organic waste biorefinery and 
+to collectively negotiate non-exclusive, long-term supply agreements with the chosen 
+developer; and for all parties to enter and give effect to those agreements. 
+The ACCC has decided to grant authorisation until 31 December 2052. 
+The ACCC considers that the proposed conduct is likely to result in public benefits in the 
+form of some environmental benefits, cost savings and efficiencies, marginal benefits 
+from increased competition, and increased certainty of investment. The ACCC considers 
+that the proposed conduct is likely to result in minimal, if any, public detriments. 
+Overall, the ACCC is satisfied that the proposed conduct is likely to result in a public 
+benefit and that this public benefit would outweigh any likely detriment to the public 
+from the proposed conduct. 
+1. The application for authorisation  
+1.1. On 25 September 2025, Sydney Water Corporation (Sydney Water), and Campbelltown 
+City Council, Wingecarribee Shire Council and Wollondilly Shire Council (together, the 
+Participating Councils, altogether the Applicants) lodged application for authorisation 
+AA1000703 with the Australian Competition and Consumer Commission (the ACCC). 
+The Applicants are seeking authorisation until 31 December 2052 to jointly evaluate 
+request for proposal (RFP) responses for the development of an organic waste 
+biorefinery; to collectively negotiate non-exclusive, long-term supply agreements with 
+the chosen developer; and for all parties to enter and give effect to those agreements.  
+1.2. This application for authorisation was made under subsection 88(1) of the 
+Competition and Consumer Act 2010 (Cth) (the Act). If granted, an authorisation 
+provides the relevant parties with protection from legal action under the specified 
+provisions in Part IV of the Act in respect of the specified conduct. 
+1.3. The ACCC has a discretion to grant authorisation, but must not do so unless it is 
+satisfied in all the circumstances that the conduct would result, or be likely to result, in 
+a benefit to the public and that benefit would outweigh the detriment to the public that 
+would result, or be likely to result, from the conduct (ss 90(7) and 90(8) of the Act (the 
+authorisation test)). 
+The Applicants 
+1.4. The Applicants are: 
+• 
+Sydney Water, which is a statutory state-owned corporation providing water and 
+wastewater services in the Sydney, Blue Mountains and Illawarra regions 
+• 
+Campbelltown City Council 
+• 
+Wingecarribee Shire Council 
+
+
+ 
+2 
+• 
+Wollondilly Shire Council. 
+1.5. The Applicants also seek authorisation on behalf of: 
+• 
+the chosen developer of the facility 
+• 
+any other local councils or other producers of food organics and garden organics 
+(FOGO) or biosolid waste that become part of the collective negotiation 
+processes before waste supply agreements are executed by the Participating 
+Councils with the chosen developer 
+(Future Participants). 
+The Proposed Conduct  
+1.6. The Applicants are seeking authorisation for: 
+• 
+Sydney Water and the Participating Councils to jointly evaluate the responses it 
+receives to its Request for Proposals to reach a consensus on a chosen 
+developer for the Biorefinery (RFP Evaluation Process) 
+• 
+Sydney Water and the Participating Councils to collectively negotiate with the 
+chosen developer the terms and conditions of long-term Waste Supply 
+Agreements (Collective Negotiation), and  
+• 
+all parties entering and giving effect to long-term, non-exclusive waste supply 
+agreements with the chosen developer, based on common terms that are 
+negotiated during the Collective Negotiation stage 
+(the Proposed Conduct). 
+Interim authorisation 
+1.7. The Applicants also requested interim authorisation to enable them to engage in a 
+subset of the Proposed Conduct while the ACCC is considering the substantive 
+application. 
+1.8. On 17 December 2025, the ACCC granted interim authorisation for a subset of the 
+Proposed Conduct in accordance with subsection 91(2) of the Act.1 That is, interim 
+authorisation was granted to enable the Applicants to undertake the request for 
+proposal evaluation process and collectively negotiate (but not enter into) waste 
+supply agreements with the chosen developer. Interim authorisation will remain in 
+place until the date the ACCC’s final determination comes into effect, the application 
+for authorisation is withdrawn, or until the ACCC decides to revoke interim 
+authorisation. 
+ 
+1  
+See the ACCC’s decision dated 17 December 2025, available at: https://www.accc.gov.au/public-registers/authorisations-
+and-notifications-registers/authorisations-register/sydney-water-corporation-ors 
+
+
+ 
+3 
+2. Background 
+2.1. FOGO refers to a broad range of biodegradable materials generated by households 
+and businesses, including food scraps, fruit and vegetable peelings, and other 
+compostable organic matter. Wastewater biosolids are organic solids produced from 
+the wastewater treatment process. 
+2.2. In New South Wales (NSW), the key policies and strategies in relation to FOGO 
+collection and processing include: 
+• 
+NSW EPA FOGO Management Mandate (NSW FOGO Mandate) – A legislated 
+mandate for all councils to introduce separate FOGO collection from all NSW 
+households by 2030, and for certain businesses from 2026.2 
+• 
+NSW Government Net Zero Policy – Sets a target of net zero emissions from 
+organic waste by 2030. To achieve this the NSW government has implemented 
+policies to support local councils to provide best-practice FOGO management 
+infrastructure and to facilitate the development of ‘waste to energy’ facilities.3 
+• 
+NSW Energy from Waste Policy Statement – Sets out the framework that applies 
+to facilities in NSW proposing to thermally treat waste materials for the recovery 
+of energy.4 
+• 
+Commonwealth National Waste Policy Action Plan 2024 – Includes a target to 
+halve the amount of organic waste going to landfill by 2030.5 
+Participating Councils’ organic waste 
+2.3. Each of the 3 Participating Councils are located in southwestern Sydney and 
+surrounding regions. The map below illustrates the location of each Participating 
+Council relative to the location of Sydney Water’s proposed biorefinery. 
+ 
+2  
+NSW EPA, https://www.epa.nsw.gov.au/Your-environment/Recycling-and-reuse/business-government-recycling/Food-
+organics-and-garden-organics/fogo-mandates-and-rollout, accessed 3 December 2025. 
+3  
+NSW Government, https://www.energy.nsw.gov.au/sites/default/files/2022-08/net-zero-plan-2020-2030-200057.pdf, 
+accessed on 3 December 2025. 
+4  
+NSW EPA, https://www.epa.nsw.gov.au/sites/default/files/21p2938-energy-from-waste-policy-statement.pdf, accessed 
+on 3 December 2025. 
+5  
+Commonwealth Government, https://www.dcceew.gov.au/sites/default/files/documents/national-waste-policy-action-
+plan-2024.pdf, accessed on 3 December 2025. 
+
+
+ 
+4 
+Figure 1: Application for authorisation: Location of the Participating Councils in NSW6 
+ 
+2.4. At present, the Participating Councils only have garden organics collection processes. 
+They propose to commence FOGO collection in 2030 in line with the government 
+mandates noted above. The Applicants estimate that the Participating Councils will 
+have a 5% share in total FOGO volumes by 2030, and an 8% share by 2050 (of the 
+Greater Sydney region). 
+2.5. The Participating Councils (and Camden Council and Liverpool Council) are currently 
+authorised to collectively tender and contract for waste processing services (including 
+garden organics) until 1 July 2044 under authorisation AA1000428. Camden Council 
+and Liverpool City Council are not parties to AA1000703.7 The following table provides 
+the Applicants’ estimates of the FOGO volumes to be collected from each of the 
+Participating Councils in 2030 and 2050.  
+Figure 2: Application for authorisation: Indicative FOGO volumes of Participating 
+Councils8 
+Participating Councils 
+Estimated tonnes p.a. 
+(2030) 
+Estimated tonnes p.a. 
+(2050) 
+Campbelltown City Council 
+30,000 
+48,000 
+Wollondilly Shire Council 
+10,000 
+22,000 
+ 
+6  
+Applicants’ application for authorisation AA1000703, 25 September 2025, p. 19. 
+7  
+See ACCC’s final determination of authorisation application AA1000428, 22 November 2018. 
+8  
+Applicants’ application for authorisation AA1000703, 25 September 2025, p. 20. 
+
+
+ 
+5 
+Wingecarribee Shire Council 
+10,000 
+22,000 
+Participating Councils total 
+50,000 
+92,000 
+Total estimated volume across Greater 
+Sydney and Participating Council areas 
+1,000,000 
+1,200,000 
+Participating Councils’ share of 
+estimated total 
+5% 
+8% 
+The proposed biorefinery project 
+2.6. The Applicants submit that the biorefinery is proposed to be built on Sydney Water’s 
+Wianamatta circular economy precinct adjacent to Sydney Water’s new advanced 
+water recycling centre at Kemps Creek in Western Sydney. 
+2.7. Sydney Water intends to lease the land where the biorefinery will be built to a third-
+party developer who will bear the costs and risks of developing the biorefinery and will 
+be responsible for its operation and management. The Applicants anticipate that the 
+biorefinery will be operational by the mid-end of 2030 with construction beginning in 
+late 2027. 
+2.8. The Applicants submit that the preferred option for processing at the facility is 
+anaerobic digestion and pyrolysis.9 It is anticipated that the biorefinery will have the 
+capacity to process up to 300,000 tonnes per annum of FOGO10 (including those 
+supplied by the Participating Councils) and 20,000 to 30,000 tonnes per annum of 
+wastewater biosolids from Sydney Water’s advanced water recycling centre.11 
+2.9. It is expected that the Applicants will enter into waste supply agreements (with 20-year 
+terms) with the chosen developer to ensure the viability of the facility. 
+2.10. The Applicants submit that all local councils in the Sydney metropolitan area were 
+briefed on the biorefinery project. However, some local councils that expressed 
+interest in the early phases later withdrew.12 
+3. Consultation 
+3.1. The ACCC invited submissions on the application from a range of potentially 
+interested parties including prospective developers of the biorefinery, suppliers of 
+FOGO processing services in Greater Sydney, surrounding Sydney local councils, 
+industry associations, and relevant NSW and federal government bodies. 
+3.2. The ACCC received one submission from Mr Nick Lawrence in support of the 
+application for authorisation. Mr Lawrence submits that the proposed biorefinery 
+presents an opportunity to divert waste from landfill. Mr Lawrence also submits the 
+ 
+9  
+‘Anaerobic digestion’ is a process where bacteria are used to breakdown organic matter in the absence of oxygen to 
+produce high quality fertiliser or for energy generation. ‘Pyrolysis’ is a process that involves heating organic materials at 
+high temperatures, without oxygen, to produce biochar, bio-oil and syngas. 
+10  
+While the minimum efficient scale of processing capacity to make the biorefinery commercially viable will ultimately be 
+determined by the chosen developer, Sydney Water estimates this figure to be at least 50,000 tonnes per annum.  
+11  
+The Applicants submit that the Participating Councils may also contribute small volumes of wastewater biosolids. 
+12  
+See Applicants’ response to ACCC RFI, 4 December 2025. 
+
+
+ 
+6 
+RFP process should be carefully undertaken to allow emerging technologies and 
+companies that will achieve the best circular outcome. 
+3.3. On 17 December 2025, the ACCC issued a draft determination proposing to grant 
+authorisation until 31 December 2052. No submissions were received from interested 
+parties in response to the draft determination and a pre-decision conference was not 
+requested. 
+3.4. Public submissions by the Applicant and interested parties are on the public register 
+for this matter.  
+4. ACCC assessment 
+4.1. The Applicants have sought authorisation for the Proposed Conduct in relation to 
+Division 1 of Part IV of the Act (cartel conduct), section 45 of the Act (contracts, 
+arrangements or understandings that restrict dealings or affect competition and 
+concerted practices that affect competition), and section 47 of the Act (exclusive 
+dealing). Consistent with subsections 90(7) and 90(8) of the Act, the ACCC must not 
+make a determination granting authorisation unless it is satisfied, in all the 
+circumstances, that the conduct would result, or be likely to result, in a benefit to the 
+public and that benefit would outweigh the detriment to the public that would result, or 
+be likely to result, from the conduct. 
+Relevant areas of competition 
+4.2. To assess the likely effect of the Proposed Conduct, the ACCC identifies the relevant 
+areas of competition likely to be impacted. The ACCC does not consider it is necessary 
+to precisely define the relevant areas of competition in this matter in order to examine 
+the likely public benefits and detriments. However, for the purpose of assessing this 
+application, the ACCC considers the relevant areas of competition likely to be affected 
+by the Proposed Conduct are the supply of organic waste and biosolids and the 
+acquisition of organics waste and biosolid processing services in the Greater Sydney 
+area. 
+Future with and without the Proposed Conduct 
+4.3. In applying the authorisation test, the ACCC compares the likely future with the 
+Proposed Conduct that is the subject of the authorisation to the likely future in which 
+the Proposed Conduct does not occur. 
+4.4. The Applicants submit that in the future without the Proposed Conduct: 
+• 
+Without the Applicants’ volumes and the lease offered for the precinct, a 
+developer may not be confident to take on the risk of developing such a project 
+(or at the very least, the lead time would likely be longer and it would attract a 
+different risk profile for participants). 
+• 
+The Participating Councils would expect to seek alternative FOGO solutions to 
+the extent possible, given non-compliance with the FOGO collection mandate 
+would incur significant penalties. They submit that the Participating Councils 
+
+
+ 
+7 
+would be required to send approximately 50% of their FOGO to non-landfill 
+locations, likely to a compost facility (comparatively much more common than 
+any biorefineries) or an alternative anaerobic digestion facility. As the 
+Participating Councils understand that the processing capacity of other facilities 
+are already fully committed to other councils, they do not presently know what 
+alternative facilities could be available to them in the future. 
+• 
+To the best of Sydney Water and the Participating Councils’ knowledge, there are 
+no other facilities of a kind similar to the Biorefinery proposed that would be 
+operational in the 2030 timeframe. The Applicants submit that there are 6 
+existing or planned FOGO and wastewater biosolid processing facilities in 
+greater Sydney which use composting and/or anaerobic digestion processes (a 
+summary of which is available at Annexure B to the application). 
+• 
+Sydney Water would likely consider a less ambitious alternative strategy, which 
+could include the establishment of a composting facility or anaerobic digestion 
+facility. 
+4.5. The ACCC considers that in the likely future without the Proposed Conduct, each 
+Participating Council would likely seek alternative FOGO solutions in order to comply 
+with the NSW FOGO Mandate. The ACCC has no information to indicate it is likely that 
+a similar facility to the biorefinery would be built in the future without the Proposed 
+Conduct (either at the instigation of Sydney Water or another party). Rather, it 
+considers it likely that the Participating Councils would seek to send their FOGO to 
+other non-landfill locations, like existing compost or anaerobic digestion facilities, or 
+new facilities established over the next 5 years to accommodate the increased 
+demand for FOGO processing as the 2030 mandate nears. It considers that as a last 
+resort, the Participating Councils could send some or all of their FOGO to landfill and 
+incur the associated penalties.   
+Public benefits 
+4.6. The Act does not define what constitutes a public benefit. The ACCC adopts a broad 
+approach. This is consistent with the Australian Competition Tribunal (the Tribunal) 
+which has stated that in considering public benefits:  
+…we would not wish to rule out of consideration any argument coming within the 
+widest possible conception of public benefit. This we see as anything of value to the 
+community generally, any contribution to the aims pursued by the society including as 
+one of its principal elements … the achievement of the economic goals of efficiency 
+and progress.13 
+4.7. The ACCC has considered the following public benefits:  
+• 
+environmental benefits 
+• 
+cost savings and efficiencies 
+• 
+increased competition for the supply of organic waste processing services 
+ 
+13  
+Re Queensland Co-operative Milling Association Ltd (1976) ATPR 40-012 at 17,242; cited with approval in Re 7-Eleven 
+Stores Pty Limited (1994) ATPR 41-357 at 42,677. 
+
+
+ 
+8 
+• 
+increased certainty of investment. 
+Environmental benefits 
+4.8. The Applicants submit that:  
+• 
+The Proposed Conduct will result in at least 100,000 tonnes per annum of FOGO 
+being diverted from landfill (when the biorefinery opens in 2030) with the 
+potential to increase to up to 300,000 tonnes per annum when the biorefinery is 
+fully operational. 
+• 
+The biorefinery will convert FOGO waste into bioenergy, reducing methane 
+emissions associated with landfill or low-technology composting systems. The 
+Applicants submit that processing FOGO at the biorefinery will reduce CO2 
+emissions by approximately 75,000 tonnes per annum compared to landfill. 
+• 
+Potential developers will be requested to provide proposals to address risks 
+associated with current and expected contamination of FOGO and biosolids with 
+perfluoroalkyl and polyfluoroalkyl substances (PFAS), plastics and other 
+emerging contaminants of concern by applying appropriate technology (noting 
+the management of PFAS contamination is a priority for Australian governments 
+and the EPA). The Applicants submit that there are no facilities currently in the 
+region that can deal with PFAS or plastic contamination.  
+• 
+The Proposed Conduct will enable the parties to coordinate transport planning, 
+routing, and collection linked to a centralised biorefinery which will reduce overall 
+transport emissions. 
+4.9. The ACCC considers that the Proposed Conduct is likely to result in some 
+environmental benefits from the diversion of FOGO from landfill to alternative ends, 
+the abatement of greenhouse gas emissions through the diversion of FOGO away from 
+landfill and the employment of technologies at the biorefinery to convert FOGO into 
+bioenergy (if the preferred option of anaerobic digestion and/or pyrolysis is employed). 
+However, the ACCC notes that benefits associated with diversion from landfill are 
+likely to be realised to some degree in the future without the Proposed Conduct, in any 
+event, given the Participating Councils would still be likely to send their FOGO waste to 
+alternative non-landfill locations.  
+4.10. The ACCC acknowledges that more efficient transport between retrieval and 
+processing sites can also lead to reduced emissions. However, in this instance, the 
+ACCC notes that any efficiencies arising directly from the coordination of collection 
+routes between the Participating Councils are more likely attributable to the existing 
+authorisation (AA1000428) rather than the Proposed Conduct. It therefore considers 
+that the Proposed Conduct is only likely to result in marginal, if any, public benefit in 
+this respect.   
+4.11. In relation to addressing risks associated with contaminants of concern, it is unclear 
+what obligations organics processors are currently under in this respect and therefore 
+whether, or to what extent, these risks would be addressed in the future without the 
+Proposed Conduct regardless. Accordingly, the ACCC does not have sufficient 
+information to be satisfied that this is likely to be a source of public benefit.  
+
+
+ 
+9 
+4.12. The Applicants also submit that the Proposed Conduct will facilitate higher-value 
+recovery pathways, producing renewable energy (biogas) and biochemicals or bio-
+fertilisers which contributes to the circular economy and energy diversification, and 
+that this in turn will facilitate achievement of government objectives. The ACCC 
+considers that compared to the future without the Proposed Conduct, where there is 
+no indication that an equivalent facility generating renewable energy and biochemicals 
+or biofertilisers would be developed, the Proposed Conduct is likely to result in an 
+environmental benefit. 
+Cost savings and efficiencies  
+4.13. The Applicants submit that cost savings are likely to arise from the Proposed Conduct 
+including through: 
+• 
+a reduction in transaction costs associated with negotiating and entering into 
+waste supply agreements with the chosen developer, compared to the costs of 
+each party negotiating with a supplier individually 
+• 
+lower gate fees than any party could obtain by negotiating with a supplier 
+individually. This will support the Participating Councils to deliver better 
+economic outcomes for their ratepayers at a time when the cost of landfill 
+solutions is expected to rise 
+• 
+reduced transport costs from the coordination of transport planning, routing and 
+collection to a centralised biorefinery. The Applicants submit that the 
+Participating Councils intend to use their current waste collection routes 
+(authorised under AA1000428) to collect FOGO in the future which will contribute 
+towards reducing transport costs. 
+4.14. In addition, the Applicants submit that the fact the biorefinery is a shared facility 
+between FOGO and biosolid processing will avoid the inefficient duplication of capital 
+expenditure across multiple local governments. 
+4.15. The ACCC considers that the Proposed Conduct is likely to provide transaction cost 
+savings by reducing the duplication of administrative, legal and evaluation costs for 
+the Applicants compared to conducting individual negotiations. However, to the extent 
+that there is complexity in the Proposed Conduct, or the parties have differing specific 
+requirements, the ACCC considers that the transaction costs savings may be partially 
+offset by additional costs associated with coordinating and administering their waste 
+supply agreements. 
+4.16. The ACCC acknowledges that the aggregation of the Applicants’ organic waste 
+volumes ensures sufficient volumes of feedstock to facilitate investment by the 
+chosen developer and produce economies of scale and scope. These economies, in 
+turn, are likely to facilitate lower average costs for each Applicant (including through 
+lower gate fees) and therefore lower costs to ratepayers to the extent these savings 
+are passed on by the Applicants. 
+4.17. Further, the ACCC considers that the Proposed Conduct is likely to result in some 
+public benefits through the design of more efficient collection routes across the 
+Participating Councils for the collection of FOGO waste. However, as above, the ACCC 
+notes that any efficiencies arising directly from the coordination of collection routes 
+
+
+ 
+10 
+between the Participating Councils are more likely attributable to the existing 
+authorisation (AA1000428) rather than the Proposed Conduct. 
+4.18. The ACCC notes the Applicants’ submission that the Proposed Conduct will avoid the 
+inefficient duplication of capital expenditure across multiple local governments. 
+However, it is unclear whether any other local governments are planning to develop 
+organic waste processing facilities in the region in the future. 
+Increased competition for the supply of organic waste processing 
+services 
+4.19. The Applicants submit that the Proposed Conduct is likely to reduce barriers to entry 
+for FOGO collection by offering accessible processing capacity to smaller councils or 
+private collectors that otherwise lack scale to justify standalone infrastructure.  
+4.20. The ACCC acknowledges that the biorefinery will provide up to (at least initially) 
+230,000 tonnes of organics processing capacity for utilisation by other organic waste 
+producers besides the Applicants. However, any public benefits in the form of reduced 
+barriers to entry for FOGO collection would be small as they are likely to be realised to 
+some degree in the future without the Proposed Conduct, regardless, given organics 
+processing capacity is likely to expand to accommodate the increased demand 
+created by the 2030 FOGO Mandate.  
+4.21. The Applicants also submit that the Proposed Conduct is likely to increase 
+competition in the supply of FOGO processing services, at a time when the market for 
+FOGO processing is projected to expand rapidly towards 2030. 
+4.22. The ACCC considers that the Proposed Conduct is likely to result in a public benefit by 
+enhancing competition via offering prospective developers a more substantial volume 
+of waste for the organics processing services, potentially attracting interest from more 
+bidders who can enter at profitable scale, enhancing competition. However, as the 
+Applicants submit that the chosen developer is likely to be a major waste processing 
+supplier, the ACCC considers that competition for developing the biorefinery itself will 
+likely be limited to large-scale suppliers over smaller ones. Further, as above, this 
+public benefit is likely to be realised to some degree in the future without the Proposed 
+Conduct, regardless, given the expected increase in FOGO processing capacity. 
+4.23. Therefore, the ACCC considers that any public benefits resulting from the Proposed 
+Conduct in the form of increased competition are likely to be marginal. 
+Increased certainty of investment 
+4.24. The Applicants submit that the aggregation of a larger volume of organic waste as part 
+of the Proposed Conduct is likely to enable the chosen developer to achieve 
+economies of scale in developing the biorefinery. The Applicants submit that from 
+2030, the Participating Councils will commit at least 50,000 tonnes per annum of 
+FOGO waste to the new facility and Sydney Water will contribute 20,000 to 30,000 
+tonnes of biosolids per annum, with volumes increasing over time. 
+4.25. The Applicants also submit that committing organic waste supply at the collectively 
+agreed gate fees is important for the commercial viability of the biorefinery and 
+provides cost certainty to the Participating Councils and Sydney Water. 
+
+
+ 
+11 
+4.26. The ACCC considers that, because the agreements that the Applicants propose to 
+enter are of a greater duration and combined volume than those that each individual 
+party would have otherwise entered, the Proposed Conduct is likely to result in a public 
+benefit by facilitating investment in the biorefinery that might otherwise not have been 
+undertaken. A greater duration is also likely to give the Applicants greater certainty 
+with respect to the management and disposal of organic waste. 
+ACCC conclusion on public benefit 
+4.27. The ACCC considers that the Proposed Conduct is likely to result in public benefits in 
+the form of: 
+• 
+some environmental benefits 
+• 
+cost savings and efficiencies  
+• 
+marginal benefits from increased competition 
+• 
+increased certainty of investment. 
+Public detriments 
+4.28. The Act does not define what constitutes a public detriment. The ACCC adopts a 
+broad approach. This is consistent with the Tribunal which has defined it as: 
+…any impairment to the community generally, any harm or damage to the aims 
+pursued by the society including as one of its principal elements the achievement of 
+the goal of economic efficiency.14 
+4.29. The Applicants submit that the Proposed Conduct is unlikely to result in any material 
+public detriments. The Applicants acknowledge that the long-term waste supply 
+agreements with the chosen developer could impact competition, but will not 
+foreclose competition for several reasons:  
+• 
+The Participating Councils represent only a modest proportion (5-8%) of total 
+organics and biosolid waste output in Greater Sydney, which leaves a substantial 
+volume available for supply from other local councils for other rival processors. 
+• 
+The waste supply agreements are not proposed to be exclusive, meaning that 
+Participating Councils are free to choose where to direct additional FOGO 
+volumes (beyond their minimum volume commitments). 
+• 
+The chosen developer is likely to be a major waste processing supplier who 
+would have significant commercial sophistication and bargaining power, 
+including being well-positioned to achieve sustainable pricing outcomes. 
+• 
+The Applicants are subject to public procurement rules that ensure competitive 
+processes, transparency and value-for-money considerations, which would limit 
+any risk of inflated prices or inefficient outcomes.  
+ 
+14  
+Re 7-Eleven Stores Pty Limited (1994) ATPR 41-357 at 42,683. 
+
+
+ 
+12 
+ACCC view  
+4.30. The ACCC considers that any public detriments resulting from the Proposed Conduct 
+are likely to be minimal, on account of the following factors:  
+• 
+the limited market share of the Participating Councils, which only represent a 
+small proportion (~5-8%) of the total organics and biosolid waste output in the 
+Greater Sydney region during the period from 2030 to 2050. Therefore, there are 
+sufficient opportunities for other existing/new processers to remain active in the 
+region in circumstances where there is already a shortage of available capacity. 
+Further, councils outside of the group will be able to draw on any excess capacity 
+at the biorefinery for their processing needs 
+• 
+the lack of exclusivity for the Participating Councils and developer – participation 
+of each Participating Council above the minimum volume commitments is 
+voluntary, which enables them to use other facilities to suit their needs. The 
+Participating Councils can also opt out of collective negotiations and not enter a 
+contract with the developer if they wish. 
+ACCC conclusion on public detriment 
+4.31. The ACCC considers that any public detriments resulting from the Proposed Conduct 
+are likely to be minimal, if any.  
+Balance of public benefit and detriment  
+4.32. Therefore, for the reasons outlined in this determination, the ACCC is satisfied that the 
+Proposed Conduct is likely to result in a public benefit and that this public benefit 
+would outweigh any likely detriment to the public from the Proposed Conduct.  
+Length of authorisation 
+4.33. The Act allows the ACCC to grant authorisation for a limited period of time.15  This 
+enables the ACCC to be in a position to be satisfied that the likely public benefits will 
+outweigh the detriment for the period of authorisation. It also enables the ACCC to 
+review the authorisation, and the public benefits and detriments that have resulted, 
+after an appropriate period. 
+4.34. In this instance, the Applicants seek authorisation until 31 December 2052. 
+4.35. The Applicants submit that this period aligns with the proposed 20-year waste supply 
+agreements that the Participating Councils and Sydney Water propose to enter with 
+the chosen developer of the facility. They submit that the anticipated capital recovery 
+period for the developer will be 20 years which is based on analysis in the Feasibility 
+Study (provided confidentially with the application) and feedback from market 
+sounding with prospective developers, including developers of similar projects. They 
+also submit that this period will allow for flexibility if there are any delays in the 
+planning, approvals and/or construction of the facility. 
+ 
+15  
+Subsection 91(1) 
+
+
+ 
+13 
+4.36. The ACCC considers that the time period sought in the application is appropriate. 
+Accordingly, the ACCC has decided to grant authorisation until 31 December 2052. 
+5. Determination 
+The application 
+5.1. On 17 December 2025, the Applicants lodged application AA1000703 with the ACCC, 
+seeking authorisation under subsection 88(1) of the Act. 
+5.2. The Applicants are seeking authorisation to jointly evaluate request for proposal 
+responses for the development of an organic waste biorefinery; to collectively 
+negotiate non-exclusive, long-term supply agreements with the chosen developer; and 
+for all parties to enter and give effect to those agreements, as defined in paragraph 1.6 
+above. 
+The authorisation test  
+5.3. Under subsections 90(7) and 90(8) of the Act, the ACCC must not make a 
+determination granting an authorisation unless it is satisfied in all the circumstances 
+that the Proposed Conduct would result, or be likely to result in a benefit to the public 
+and the benefit would outweigh the detriment to the public that would result, or be 
+likely to result, from the Proposed Conduct. 
+5.4. For the reasons outlined in this determination, the ACCC is satisfied, in all the 
+circumstances, that the Proposed Conduct would be likely to result in a benefit to the 
+public and the benefit to the public would outweigh the detriment to the public that 
+would result or be likely to result from the Proposed Conduct, including any lessening 
+of competition. 
+5.5. Accordingly, the ACCC has decided to grant authorisation. 
+Conduct which the ACCC has decided to authorise  
+5.6. The ACCC has decided to grant authorisation AA1000703 for: 
+• 
+Sydney Water and the Participating Councils to jointly evaluate the responses it 
+receives to its Request for Proposals to reach a consensus on a chosen 
+developer for the Biorefinery (RFP Evaluation Process) 
+• 
+Sydney Water and the Participating Councils to collectively negotiate with the 
+chosen developer the terms and conditions of long-term Waste Supply 
+Agreements (Collective Negotiation), and 
+• 
+All parties entering and giving effect to long-term, non-exclusive waste supply 
+agreements with the chosen developer, based on common terms that are 
+negotiated during the Collective Negotiation stage 
+(the Proposed Conduct). 
+
+
+ 
+14 
+5.7. The ACCC has decided to grant authorisation to the Applicants (as defined at 
+paragraph 1.4) and Future Participants (as defined at paragraph 1.5). 
+5.8. The ACCC has decided to grant authorisation AA1000703 in relation to Division 1 of 
+Part IV of the Act, and sections 45 and 47 of the Act, until 31 December 2052. 
+6. Date authorisation comes into effect 
+6.1. This determination is made on 4 February 2026. If no application for review of the 
+determination is made to the Australian Competition Tribunal, it will come into force on 
+26 February 2026. 

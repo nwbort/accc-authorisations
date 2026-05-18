@@ -1,0 +1,803 @@
+ 
+ 
+ 
+ 
+ 
+ 
+Determination 
+  
+ 
+Application for revocation of AA1000495 and the substitution of 
+authorisation AA1000697  
+lodged by 
+Australian Payments Network Limited 
+in respect of 
+the certification, suspension, and termination provisions of the 
+Issuers and Acquirers Community Regulation and Code Set 
+Authorisation number: AA1000697 
+ 
+11 September 2025 
+ 
+ 
+
+
+ 
+1 
+Summary 
+The ACCC has decided to grant authorisation to enable AusPayNet and members of the 
+Issuers and Acquirers Community (IAC) Framework to agree and give effect to certain 
+certification, suspension and termination provisions of the IAC Framework Regulations 
+and Code Set. 
+The IAC Framework is the payment clearing and settlement system which sets minimum 
+standards for conduct and settlement procedures for transactions between banks 
+carried across ATM and card payment networks (including Visa, Mastercard, American 
+Express and eftpos). 
+The ACCC considers that the conduct would be likely to result in public benefit by way of 
+ensuring the security and integrity of IAC Framework, which would outweigh any 
+potential detriment by way of excluding a participant from the IAC Framework.  
+The ACCC has decided to grant authorisation for 5 years, until 30 September 2030.  
+1. The application for 
+revocation and substitution  
+1.1. On 15 April 2025, Australian Payments Network Limited (AusPayNet) lodged an 
+application to revoke authorisation AA1000495 and substitute authorisation 
+AA1000697 for the one revoked (referred to as reauthorisation) with the Australian 
+Competition and Consumer Commission (the ACCC). AusPayNet is seeking 
+reauthorisation for conduct to give effect to certain certification, suspension and 
+termination provisions of the Issuers and Acquirers Community (IAC) Framework (IAC 
+Framework) Regulations and Code Set for 5 years.  
+1.2. This application for revocation and substitution was made under subsection 91C(1) of 
+the Competition and Consumer Act 2010 (Cth) (the Act). If granted, an authorisation 
+provides the relevant parties with protection from legal action under the specified 
+provisions in Part IV of the Act in respect of the specified conduct. The ACCC must not 
+make a determination revoking an authorisation and substituting another unless 
+satisfied that it would not be prevented from making a determination granting the 
+substituted authorisation, if it were a new authorisation sought under the Act.1  
+1.3. The ACCC has a discretion to grant authorisation, but must not do so unless it is 
+satisfied in all the circumstances that the conduct would result, or be likely to result, in 
+a benefit to the public and that benefit would outweigh the detriment to the public that 
+would result, or be likely to result, from the conduct (ss 90(7) and 90(8) of the Act (the 
+authorisation test)). 
+1.4. AusPayNet also requested interim authorisation to enable AusPayNet and its current 
+and future members to continue to give effect to the certification, termination and 
+suspension provisions of the IAC Framework that were previously authorised in 2020 
+ 
+1  
+See subsection 91C(7) of the Act. 
+
+
+ 
+2 
+in substantially the same form. Interim authorisation was sought because the existing 
+authorisation for these provisions was due to expire on 1 August 2025.  
+1.5. On 17 July 2025 the ACCC suspended the operation of authorisation AA1000495 and 
+granted interim authorisation in respect of the application for authorisation 
+AA1000697 in substitution for the authorisation suspended in accordance with 
+subsection 91(2) of the Act.2 Interim authorisation was granted for AusPayNet and its 
+current and future members to continue to give effect to the certification, suspension 
+and termination provisions of the IAC Regulations and Code Set that were previously 
+authorised with minor variations while the ACCC considers the substantive application 
+for reauthorisation. Interim authorisation will remain in place until:  
+• 
+it is revoked 
+• 
+the application for revocation and substitution is withdrawn 
+• 
+if the ACCC decides to revoke the authorisation and grant authorisation in 
+substitution, the date on which the ACCC’s authorisation in substitution comes 
+into effect 
+• 
+if the ACCC decides not to revoke the authorisation 
+o the expiration of the time allowed for the making of an application to the 
+Tribunal for review of the ACCC’s determination of the application for 
+revocation and substitution, or  
+o if such an application is made, the making of a determination by the Tribunal 
+on the review. 
+1.6. As discussed at paragraph 1.16, AusPayNet is also seeking authorisation for 3 
+provisions of the ICA Framework that have not previously been authorised. Interim 
+authorisation was not sought, or granted, to give effect to these provisions. 
+The Proposed Conduct  
+1.7. AusPayNet is seeking authorisation for itself and current and future members of the 
+IAC Framework to give effect to certain certification, suspension and termination 
+provisions of the IAC Framework Regulations and Code.  
+1.8. The IAC Framework is a payment clearing and settlement system created by 
+AusPayNet to set minimum standards for conduct and settlement procedures for 
+transactions between banks carried across ATM and card payment networks 
+(including Visa, Mastercard, American Express and eftpos).  
+1.9. The IAC Framework Regulations and Code provisions for which authorisation is sought 
+set certain corporate governance rules and operational standards, including minimum 
+requirements for participants and sanctions providing for participants to be fined or 
+excluded for non-compliance. AusPayNet submits that such provisions are necessary 
+ 
+2  
+See ACCC decision of 17 July 2025 available at Interim Authorisation Decision. 
+
+
+ 
+3 
+to protect and enhance the security, integrity and efficiency of Australian card 
+systems.  
+1.10. Further details about the IAC Framework are provided at paragraphs 2.6 to 2.13 below. 
+The IAC Framework Regulations and Code Set are available on AusPayNet’s website. 
+1.11. The specific provisions for which AusPayNet is seeking authorisation are: 
+• 
+Regulation 4.1(c): Eligibility for Membership 
+• 
+Regulation 5.1(b): Obligations for Framework Participants 
+• 
+Regulation 6.3: Suspension 
+• 
+Regulation 6.4: Effect of Suspension 
+• 
+Regulation 6.5: Termination  
+• 
+Regulation 6.7: Financial Claims Scheme Processing Requirements – Suspension 
+• 
+Regulation 7.6(a): Issuers and Acquirers Forum Responsibilities  
+• 
+Regulation 9: Eligibility and Approval Criteria  
+• 
+Regulation 10.6: Payment and Non-Payment of Fees  
+• 
+Code Set Volume 1, clause 3.1: Compliance with applicable requirements for 
+Framework Participants 
+• 
+Code Set Volume 1, clause 3.4: Certification of Prospective IA Participant  
+• 
+Code Set Volume 1, Annexure A: Annual Security Audit Checklist 
+• 
+Code Set Volume 1, Annexure B: New IA Participant Certification  
+• 
+Code Set Volume 5, clause 3.5: Settlement Code: Automatic suspension of IAC  
+as set out in Annexure 2 of the application lodged by AusPayNet on 15 April 2025. 
+(the Proposed Conduct). 
+1.12. Broadly speaking, the Proposed Conduct falls into 2 categories: 
+• 
+provisions that the ACCC has previously authorised, in substantively their current 
+form,3 and 
+• 
+provisions that have not previously been authorised. 
+1.13. These provisions are summarised in paragraphs 1.14 and 1.16 below. Unless 
+otherwise indicated terms in paragraphs 1.14 and 1.16 are as defined in the IAC 
+Regulations and Code Set. 
+1.14. AusPayNet is seeking authorisation for the following provisions of the IAC Framework 
+that have previously been authorised in some form by the ACCC: 
+Regulations 
+• 
+Regulation 4.1(c): Eligibility for Membership: members are required to comply 
+with certification requirements set out in the Code and Regulations. Certification 
+includes the requirement that all devices, solutions and Point of Interaction 
+technologies (which include point of sale devices and solutions provided to a 
+merchant to undertake card payments and ATMs) used by the Issuer and 
+Acquirer participant (IA Participant) must be approved by AusPayNet 
+ 
+3  
+While minor changes have been made to regulation 6.5 and clause 3.4 as listed in paragraph 1.11 since authorisation was 
+last granted in 2020, the ACCC considers that these changes relate to technical and administrative matters that do not 
+impact the substantive operation of these provisions. 
+
+
+ 
+4 
+(Certification Requirements). In order to be an IAC Framework Participant, a 
+person must be able to comply with any applicable laws, AusPayNet’s 
+Constitution, the Regulations and Code. Prospective IA Participants must be able 
+to comply with the Certification Requirements (subject to clause 4.2 which gives 
+the Issuer and Acquirer Forum the ability to allow a prospective IA Participant 
+that is unable to comply with the Certification Requirements to become a 
+member subject to certain conditions). 
+• 
+Regulation 5.1(b): Obligations for Framework Participants – Compliance with 
+Certification Requirements: IA Framework Participants must comply with the 
+Code, including, without limitation, any Certification Requirements (if applicable).  
+• 
+Regulation 6.3: IAC Membership – Suspension: The Issuers and Acquirers Forum 
+may suspend a member for reasons including: 
+o if requested by any relevant prudential supervisor 
+o by agreement of the member 
+o if the member no longer satisfies all applicable requirements for 
+membership 
+o for insolvency (other than insolvency events that result in automatic 
+termination) 
+o for breaches of membership obligations (if the member fails to rectify or 
+adequately explain the breach within 30 days of a request from the Secretary 
+of the Issuers and Acquirers Forum) 
+o if the member’s membership of an approved card payment system is 
+suspended or terminated 
+o if the approved card payment system of which the Framework Participant is 
+a member has its approval withdrawn and they are not a member of any 
+other approved card payment system, or  
+o if the member acts in a manner contrary to the interests of the IAC. 
+• 
+Regulation 6.4: Effect of Suspension: Suspended members that are IA 
+Participants are not entitled to exchange ATM transactions with any other IA 
+Participant. Suspended members are also not entitled to vote at any IAC meeting 
+(unless approved by the Issuers and Acquirers Forum) or to have their nominee 
+to the Issuers and Acquirers Forum vote at meetings of the Issuers and 
+Acquirers Forum (but may continue to attend and participate in such meetings). 
+The Issuers and Acquirers Forum can in its discretion remove any certification 
+granted to the suspended member.  
+• 
+Regulation 6.5: Termination: The Board may terminate a membership of the IAC 
+if a suspension event has occurred and not been remedied, the Issuers and 
+Acquirers Forum has recommended terminating the membership, the Board has 
+consulted with any relevant prudential supervisor and the member has had an 
+opportunity to make submissions to the Board regarding the termination. The 
+Board is not required to give any reasons for such a decision. Membership can 
+also be terminated where a member resigns, becomes insolvent, is wound up, 
+dissolved or otherwise ceases to exist.  
+
+
+ 
+5 
+• 
+Regulation 6.7: Financial Claims Scheme Processing Requirements – 
+Suspension: Automatic suspension of IAC membership for any member is 
+subject to a declaration made by the Minister under section 16AD of the Banking 
+Act 1959 (Cth). This provision relates to claims made under the Financial Claims 
+Scheme, designed to protect depositors of authorised deposit-taking institutions 
+(banks, building societies and credit unions) and policyholders of general 
+insurance companies from some potential losses due to the failure of these 
+institutions. 
+Code 
+• 
+Volume 1, clause 3.1: Compliance with applicable requirements for Framework 
+Participants: By completing the relevant checklists (see clause 3.4 below), an 
+applicant or IA Participant confirms, for the benefit of all IA Participants and 
+AusPayNet, that when it operates in the IAC with other IA Participants it meets 
+the applicable requirements in force at that time. 
+• 
+Volume 1, clause 3.4: Certification of Prospective IA Participant: Each applicant 
+must arrange for certification as part of their membership application, including 
+completing the relevant New IA Participant Certification Checklist and the 
+relevant Annual Security Audit.  
+• 
+Volume 1, Annexure A: Annual Security Audit Checklist: Acquirers and Issuers 
+must meet the mandatory requirements relating to general procedures and 
+controls associated with the management of PINs and the associated 
+cryptographic practices.  
+• 
+Volume 1, Annexure B: New IA Participant Certification: IA Participant applicants 
+must warrant that they satisfy the relevant requirements. 
+• 
+Volume 5, clause 3.5: Settlement Code: Automatic suspension of IAC 
+membership and further exchanges of settlement items between a defaulter and 
+other IA Participants if a member fails to settle.  
+1.15. The ACCC first authorised aspects of the current IAC Framework in 2000 and 
+reauthorised those aspects in 2004, 2009, 2015 and 2020. 
+1.16. AusPayNet is seeking authorisation for the following provisions of the ICA Framework 
+that have not previously been authorised by the ACCC: 
+Regulations 
+• 
+Regulation 7.6(a): Issuers and Acquirers Forum Responsibilities: The Issuers and 
+Acquirers Forum is responsible for the effective operation and management of 
+the IAC, including without limitation: 
+i. setting technical and efficiency standards, operating procedures and 
+policies for those aspects of Card Payments which affect IA Participants, 
+including for the avoidance of doubt, standards and procedures for the ATM 
+System 
+ii. the adoption of Codes of the IAC Code Set 
+iii. subject to the oversight of the Board, development of industry policy 
+strategic direction and industry programs in relation to Card Payments 
+
+
+ 
+6 
+iv. establishing governance procedures, certification procedures, exemption 
+arrangements procedures, compliance programs, policies and guidelines, 
+including IAC Regulations and the IAC Code Set (and amendments to such) 
+v. determining the Approval Criteria at its absolute discretion 
+vi. the provision of such ancillary services to IA Participants as the Issuers and 
+Acquirers Forum considers reasonable and appropriate for the effective 
+implementation of the Regulations and the IAC Code Set 
+vii. supervision of the observance by Framework participants of the Regulations 
+and the IAC Code Set the fees and charges payable by Framework 
+Participants  
+viii. the resolution of Disputes between the Company and Framework 
+Participants and between Framework Participants 
+ix. other matters expressly referred to in the IAC Regulations and the IAC Code 
+Set, and 
+x. such other matters as are necessary, desirable or expedient as determined 
+by the Board for the better and more secure, efficient and equitable 
+operation of the IAC or the ATM System. 
+• 
+Regulation 9: Eligibility and Approval Criteria: The Issuers and Acquirers Forum 
+can determine the Approval Criteria in its absolute discretion for assessing: 
+i. whether a Card Payment System should be an Approved Card Payment 
+System 
+ii. the eligibility of an Applicant to become an Operator Member, and  
+iii. the eligibility of an Applicant to become an Affiliate.  
+The Issuers and Acquirers Forum may also vary the Approval Criteria and 
+withdraw approval of Approved Card Payment System following certain 
+processes. 
+• 
+Regulation 10.6: Payment and Non-Payment of Fees: If fees remain unpaid by 
+Operator Member or Affiliate for 60 days, the Issuers and Acquirers Forum may 
+give 30 days’ notice that their membership will be terminated. If fees remain 
+unpaid after such notice, the Framework Participant’s membership will 
+automatically terminate. Further, if fees are unpaid for 60 days after they are due 
+and payable, the Framework Participant has no right to be present at IAC, Issuers 
+and Acquirers Forum or Code committee meetings. 
+1.17. Regulations 7.6(a) and Regulation 9 are existing IAC Framework regulations which 
+AusPayNet states have not changed substantially since their inception. However, 
+authorisation has not previously been sought for these provisions. 
+1.18. AusPayNet states that authorisation is being sought at this time for these provisions 
+for completeness and to provide context to the provisions outlined at paragraph 1.14. 
+AusPayNet submits that Regulation 7.6(a) and Regulation 9 are the sources of the 
+
+
+ 
+7 
+power for the Issuers and Acquirers Forum to make suspension, termination and 
+certification decisions.  
+1.19. AusPayNet submits that any relevant public benefits or public detriments arise from 
+the exercise of these powers, rather than the fact that these powers exist on their own. 
+As such, AusPayNet submits that these regulations support the realisation of the 
+public benefits AusPayNet submits results from the Proposed Conduct more broadly.   
+1.20. Regulation 10.6 is a new provision, inserted into the IAC Framework in 2022. 
+AusPayNet states that as a membership organisation all members are required to pay 
+fees which are generally cost-based calculated on a user pays and cost recovery basis. 
+AusPayNet states that its Constitution provides that membership of AusPayNet can be 
+terminated for non-payment of fees. However, because IAC Operator Members and 
+Affiliates do not need to be AusPayNet members there is no mechanism in the 
+Constitution to manage next steps if they are not members and do not pay fees. 
+Regulation 10.6 was inserted to address this. 
+1.21. Operator Members are institutions that operate or administer a card payment system 
+that has been recognised by AusPayNet and meet the approval criteria for Operator 
+Members. Affiliates are institutions that participate in the Australian card payments 
+industry other than in the capacity of an Issuer or Acquirer. Operator Members and 
+Affiliates do not participate in the clearing or settlement of payments. AusPayNet 
+submits that Operator Members and Affiliates were admitted to the IAC Framework 
+primarily to ensure industry policy and the self-regulatory standards were developed in 
+a fully informed and collaborative industry. 
+1.22. As such, AusPayNet submits that while the suspension and termination of Operator 
+Members and Affiliates would likely mean no longer having access to IAC information 
+and providing relevant input, it is unlikely to have a material impact on their operations. 
+2. Background 
+Payments systems is Australia  
+2.1. In Australia, payment organisations such as banks, credit unions and other payment 
+service providers provide a means for individuals and businesses to make payments 
+to one another and thus transfer financial assets of value. The infrastructure within 
+this is referred to as the payments system, which carries payment messages via 
+payment instruments such as cash, credit cards, cheques and other electronic funds 
+transfers.  
+2.2. As part of this infrastructure, a payments clearing and settling process is used by 
+payment organisations to reflect changes in their customers’ accounts. This process 
+enables value to pass between payment organisations to reflect the net effect of 
+transactions on the value of financial assets held by each payment organisation. 
+Clearing refers to the cross-institutional exchange of payment messages for the 
+purpose of obtaining settlement, which is the exchange of value between institutions. 
+Settlement is achieved through transfers of Exchange Settlement Account balances 
+held with the Reserve Bank of Australia (Reserve Bank). Arrangements for clearing 
+most payment instruments in Australia are coordinated by AusPayNet.  
+
+
+ 
+8 
+The Reserve Bank and Payments Systems  
+2.3. The Reserve Bank is the primary payments system regulator. It is required to control 
+risk and promote efficiency and competition in the payments system. The Reserve 
+Bank has a presumption in favour of self-regulation and it only intervenes where the 
+industry is unable to address a public interest concern.4 The Reserve Bank payment 
+system policy is determined by the Payments System Board.  
+2.4. The Reserve Bank’s role is to oversee the safety and stability of payment systems that 
+are systemically important since they handle high-value payments for key financial 
+market infrastructures. There are only 2 “systemically important” payment systems in 
+Australia.5 In 2023 the Reserve Bank’s oversight was extended to include prominent 
+payment systems, where an outage could cause significant economic disruption and 
+damage confidence in the financial system.  
+2.5. Under the Payment Systems (Regulation) Act 1998 (Cth), the Reserve Bank can 
+designate a payment system.6 Amongst other things this means the Reserve Bank can 
+impose an access regime on the participants in the payment system. The IAC 
+Framework is not a designated system and is essentially self-regulated by AusPayNet. 
+The IAC payments system 
+2.6. The IAC Framework was established by AusPayNet in 2015 and is composed of the 
+Regulations and Code Set. 
+2.7. The IAC Regulations contain provisions relating to the corporate governance of the 
+system, including the rights and obligations of IAC Members, which are similar to the 
+corporate governance provisions in the other AusPayNet frameworks.7 
+2.8. The IAC Regulations encompass membership criteria, fines, suspension and 
+termination provisions, the Issuers and Acquirers Forum (discussed below), member 
+meetings, approval criteria, breaches and dispute resolution (amongst other things). 
+2.9. The Code Set details the minimum security standards, interoperability standards, value 
+added services and operational provisions that apply to all card payments within the 
+IAC Framework. 
+2.10. The IAC Framework replaced the previous Consumer Electronic Clearing System which 
+was established and managed by AusPayNet’s predecessor, the Australian Payments 
+Clearing Association. The certification, suspension and termination provisions of the 
+Consumer Electronic Clearing System were first authorised by the ACCC in 2000 and 
+has been periodically reauthorised since, with the IAC Framework being authorised and 
+replacing the Consumer Electronic Clearing System from 2015. 
+ 
+ 
+4  
+Reserve Bank of Australia, Approach to regulation, accessed 24 July 2025. 
+5  
+The Reserve Bank has designated 2 payment systems as systemically important: the Reserve Bank Information and 
+Transfer System (RITS) and CLS Bank International (CLS). Reserve Bank of Australia, Payments System Board Annual 
+Report 2024, page 17 accessed 21 October 2024. 
+6  
+Section 10, Payment Systems (Regulation Act) 1998 (Cth). 
+7  
+Other systems AusPayNet governs include: the Australian Paper Clearing System, the Bulk Electronic Clearing System, the  
+High Value Clearing System and the Australian Cash Distribution and Exchange System. 
+
+
+ 
+9 
+2.11. There are 4 types of IAC Members: 
+• 
+IA Participants which include Issuers (financial institutions such as banks and 
+credit unions who supply account holders with payment cards), Acquirers 
+(businesses that process card transactions needed to collect payments from 
+consumers on behalf of their merchant clients) and institutions representing one 
+or more other Issuers and Acquirers 
+• 
+the Reserve Bank 
+• 
+Operator Members (businesses that operate or administer an approved card 
+payment system) 
+• 
+Affiliates which are constitutional corporations that are engaged in the business 
+of providing goods or services to, or other significant participation in, the 
+Australian card payments industry but which are not directly involved in the 
+making of, or giving effect to, ATM and eftpos transactions.  
+2.12. All Acquirers in Australia are represented in the IAC, and AusPayNet estimates that 
+over 90% of Issuers are members of the IAC. The 2 primary Issuers that are not 
+members of the IAC are HSBC Bank Australia Limited (HSBC) and ING Bank (Australia) 
+Limited (ING). However, both HSBC and ING are members of other AusPayNet 
+frameworks and therefore, are members of AusPayNet. 
+2.13. The day-to-day operations of the IAC Framework are managed by the Issuers and 
+Acquirers Forum. The Issuers and Acquirers Forum consists of: 
+a. 
+one director (or alternate director) nominated by the AusPayNet Board (non-
+voting) who acts as Chair  
+b. 
+a nominee of the Reserve Bank (a Reserve Bank nominee, along with Framework 
+member representatives, also sits on the AusPayNet Board) 
+c. 
+a nominee of each Issuer and Acquirer member which has at least 2% of the 
+cards market share 
+d. 
+3 persons elected in a ballot by all other Issuers and Acquirer members. 
+3. Consultation 
+3.1. The ACCC invited submissions from a range of potentially interested parties including 
+IAC Members, financial institutions, industry stakeholders and regulators. 
+3.2. On 14 August 2025, the ACCC issued a draft determination proposing to grant 
+authorisation for 5 years. 
+3.3. The ACCC did not receive any submissions from interested parties in relation to the 
+application or in response to the draft determination.  
+3.4. Public submissions by the Applicant are on the public register for this matter.  
+
+
+ 
+10 
+4. ACCC assessment 
+4.1. AusPayNet has sought authorisation for the Proposed Conduct in relation to Division 1 
+of Part IV of the Act (cartel conduct), section 45(1) of the Act (contracts, arrangements 
+or understandings that restrict dealings or affect competition), and section 47 of the 
+Act (exclusive dealing).  
+4.2. Consistent with subsections 90(7) and 90(8) of the Act,8 the ACCC must not make a 
+determination granting authorisation unless it is satisfied, in all the circumstances, 
+that the conduct would result, or be likely to result, in a benefit to the public and that 
+benefit would outweigh the detriment to the public that would result, or be likely to 
+result, from the conduct. 
+Relevant areas of competition 
+4.3. To assess the likely effect of the Proposed Conduct, the ACCC identifies the relevant 
+areas of competition likely to be impacted. 
+4.4. AusPayNet seeks authorisation for certain provisions of the IAC Framework 
+concerning certification requirements and provisions for suspension and termination 
+of members for non-compliance. On this basis, the ACCC considers that the relevant 
+area of competition likely to be affected by the Proposed Conduct is confined to the 
+clearing and settlement of electronic card payments.  
+4.5. Clearing and settlement of electronic card payments are necessary functions in the 
+supply of card payment services. Accordingly, the ACCC considers that the Proposed 
+Conduct may also affect competition in downstream markets in which IAC Members 
+operate. 
+Future with and without the Proposed Conduct 
+4.6. In applying the authorisation test, the ACCC compares the likely future with the 
+Proposed Conduct that is the subject of the authorisation to the likely future in which 
+the Proposed Conduct does not occur.  
+4.7. The ACCC considers that the likely future without the Proposed Conduct is that IAC 
+Members could continue to set minimum standards as is currently the case to protect 
+and facilitate the conduct and settlement of exchange of consumer electronic 
+messages resulting from eftpos, card and ATM transactions, but without the 
+suspension and termination provisions or certification requirements, due to the risk 
+that these could breach the Act. 
+4.8. Without the ability to collectively enforce these requirements, it is likely that each 
+Issuer and Acquirer would need to ensure compliance with these requirements and/or 
+agree or accommodate variations to these requirements on a case-by-case basis.  
+ 
+8  
+See subsection 91C(7). 
+
+
+ 
+11 
+Public benefits 
+4.9. The Act does not define what constitutes a public benefit. The ACCC adopts a broad 
+approach. This is consistent with the Australian Competition Tribunal (the Tribunal) 
+which has stated that in considering public benefits:  
+…we would not wish to rule out of consideration any argument coming within the 
+widest possible conception of public benefit. This we see as anything of value to the 
+community generally, any contribution to the aims pursued by the society including as 
+one of its principal elements … the achievement of the economic goals of efficiency 
+and progress.9 
+4.10. The ACCC has considered the following public benefits:  
+• 
+protection of the security, efficiency and integrity of the IAC Framework  
+• 
+transaction cost savings.  
+The Applicant’s submissions 
+4.11. AusPayNet submits that card payments are an important part of the payments 
+landscape, used extensively by consumers and merchants throughout Australia. 
+However, the IAC Framework can only play its part if Framework Participants operate 
+in accordance with the IAC Regulations and Code. 
+4.12. In this respect, AusPayNet submits that the IAC Framework contributes towards 
+protecting and enhancing the integrity of payments clearance and settlement, and 
+reducing risk within the payments system. It also contributes towards the efficiency 
+with which payment instructions are cleared, and the timeliness and certainty with 
+which value is provided to customers. 
+4.13. AusPayNet also submits that collective setting of the IAC Framework rules reduces 
+transaction costs as these agreements would otherwise need to be negotiated 
+bilaterally. 
+The ACCC’s view 
+4.14. The ACCC considers that the certification, suspension and termination provisions are 
+likely to result in public benefits through the promotion of the security, efficiency and 
+integrity of the IAC Framework, and thus the consumer electronic payments system.  
+4.15. In particular, the ACCC considers that, without the ability to enforce requirements for 
+the central coordination of the clearing and settlement of consumer electronic 
+payment transaction, the efficiency of the centrally coordinated system for doing so 
+would be compromised. At the extreme, this could result in a return to less efficient 
+arrangements of clearing and settlement arrangements being subject to bilateral 
+negotiation between individual organisations. 
+ 
+9  
+Re Queensland Co-operative Milling Association Ltd (1976) ATPR 40-012 at 17,242; cited with approval in Re 7-Eleven 
+Stores Pty Limited (1994) ATPR 41-357 at 42,677. 
+
+
+ 
+12 
+4.16. The ACCC considers that giving effect to the regulations the subject of the current 
+application that have not previously been authorised supports the realisation of these 
+public benefits. Specifically, the ACCC considers that:  
+• 
+regulations 7.6 and 9 (Issuers and Acquirers Forum Responsibilities and Eligibility 
+and Approval Criteria) provide the basis for AusPayNet to make suspension, 
+termination and certification decisions 
+• 
+regulation 10.6 (Payment and Non-Payment of Fees) supports the enforcement 
+of the suspension and termination provisions and the funding of the operational 
+costs of the IAC Framework more broadly. 
+4.17. The ACCC also considers that, to the extent that the ability to enforce agreed clearing 
+and settlement requirements for consumer electronic payment transactions results in 
+lower transactions costs than:  
+• 
+each Issuer and Acquirer seeking to ensure compliance with these rule and/or 
+agree or accommodate variations to these requirements, or  
+• 
+bilateral negotiation of these requirements  
+this will result in transaction cost savings which are likely to constitute a public 
+benefit.  
+4.18. However, the ACCC has not been provided with substantive evidence about the extent 
+of any such transaction cost savings. The ACCC has therefore given no weight to this 
+public benefit in the consideration of this matter.  
+Public detriments 
+4.19. The Act does not define what constitutes a public detriment. The ACCC adopts a 
+broad approach. This is consistent with the Tribunal which has defined it as: 
+…any impairment to the community generally, any harm or damage to the aims 
+pursued by the society including as one of its principal elements the achievement of 
+the goal of economic efficiency.10 
+4.20. The ACCC has considered whether the Proposed Conduct is likely to result in a public 
+detriment in the form of a potential reduction in competition by excluding an institution 
+from participation in the IAC Framework. 
+The Applicant’s submission 
+4.21. In relation to certification requirements, AusPayNet submits that if the technical, 
+operational and security requirements set minimum standards and procedures at an 
+inappropriate level, innovation by network participants may be inappropriately stifled. 
+However, AusPayNet submits that the constitution of the Issuers and Acquirers Forum 
+and IAC (with input from Operator Members and Affiliates) help safeguard against this 
+risk. Further, the Regulations and Code allow IA Participants to bilaterally agree to 
+ 
+10  
+Re 7-Eleven Stores Pty Limited (1994) ATPR 41-357 at 42,683. 
+
+
+ 
+13 
+divergent standards from those established by the IAC, provided that the integrity, 
+security and efficiency of the IAC overall is not diminished. 
+4.22. In relation to the suspension and termination provisions, AusPayNet notes that, if 
+invoked, they have the effect of excluding IA Participants concerned from participating 
+in, and receiving services through the IAC Framework. 
+4.23. AusPayNet submits that this would not exclude the suspended or terminated 
+institution from competing for the business of end users of card payment services, 
+establishing other clearing arrangements outside the scope of IAC regulatory 
+infrastructure or participating in the card payments system generally. Currently, many 
+small financial institutions do not process their own transactions but enter into 
+agreements with an IAC Member to process their transactions and clear and settle 
+transactions on their behalf.  
+4.24. However, suspension or termination does mean that organisations may not be able to 
+directly clear and settle their transactions through the IAC and such clearing and 
+settlement may need to be done by bilateral arrangement with other participants 
+outside of IAC, which may potentially be difficult for the excluded institution to 
+establish.  
+4.25. However, AusPayNet submits any resulting anti-competitive detriment is likely to be 
+minimal because the grounds of suspension and termination are limited and such that 
+suspension is only contemplated by agreement or if a member’s continuing 
+membership would impair the efficiency or integrity of the system.  
+4.26. Further, AusPayNet submits that the certification, suspension and termination 
+provisions do not place unreasonable requirements and there are adequate checks 
+and balances on the manner in which they are employed. 
+4.27. AusPayNet submits that the impact on Operator Members and Affiliates are 
+substantially less pronounced as they do not participate in the clearing and settlement 
+of payments. Certification provisions have no direct impact on them and while their 
+suspension and termination would likely mean no longer having access to IAC 
+information and providing relevant input, that is unlikely to have a material impact on 
+their operations. 
+4.28. AusPayNet states that Operator Members and Affiliates are subject to the IAC 
+Regulations, but the only key obligation imposed is the payment of fees as IAC 
+Framework Participants, which is a nominal cost-based fee. 
+4.29. AusPayNet states that the IAC Framework provisions concerning suspension and 
+termination of membership have never been used, nor has the dispute resolution 
+process included in the IAC Framework. 
+The ACCC’s view 
+4.30. The ACCC notes that refusal of certification or termination of IAC membership does 
+not preclude the financial institution from participating in the ATM or eftpos system. 
+Currently, most, particularly small, financial institutions do not process their own 
+transactions. Rather, these financial institutions enter into agreements with an IAC 
+Member to process their transactions and clear and settle transactions on their behalf. 
+
+
+ 
+14 
+4.31. Similarly, an organisation excluded from the IAC Framework would be likely to 
+continue to have its consumer electronic payment (ATM and eftpos) transactions 
+cleared and settled through the IAC. However, the organisation would not be able to 
+directly clear and settle its transactions. Rather, the organisation would need to enter 
+into an agreement with an existing IAC Member to do so on its behalf.  
+4.32. Further, the ACCC notes that exclusion from the IAC system would not preclude an 
+institution from establishing other direct clearing and settling arrangements outside 
+the IAC arrangements. However, the institution would likely need to negotiate bilateral 
+agreements with other participants outside of the IAC arrangements to do so. While 
+procedures and standards for consumer electronic payment interchange were subject 
+to bilateral negotiations between financial institutions prior to the Consumer Electronic 
+Clearing System being introduced, given that members now operate under the IAC 
+Framework, it would likely be significantly more difficult for institutions excluded from 
+the IAC to negotiate such agreements outside of the IAC in the future. In addition, such 
+bilateral negotiation is likely to be more costly for the institution to negotiate and more 
+difficult to manage than participating in the IAC.  
+4.33. Therefore, the ACCC considers that exclusion from the IAC would have a significant 
+adverse effect on the financial institution concerned and potentially could make it very 
+difficult for the institution to directly clear and settle consumer electronic payment 
+instructions. Without appropriate checks and balances on the use of the certification, 
+suspension and termination provisions, there is potential for the use of these 
+provisions to result in anti-competitive detriment 
+4.34. However, the ACCC considers that the likelihood of this potential detriment resulting 
+from the Proposed Conduct is mitigated by a number of factors.  
+4.35. The ACCC considers that the diverse representation on the Issuers and Acquirers 
+Forum, including a representative from the Reserve Bank, each Issuer and Acquirer 
+member which has at least 2% of the cards market share and 3 representatives of 
+other Issuers and Acquirer members, mitigates the risk of the adoption of certification 
+requirements that unreasonably exclude potential Issuer or Acquirer members.  
+4.36. The ACCC also considers that the suspension and termination provisions do not place 
+unreasonable requirements on members and that there are sufficient checks and 
+balances on the manner in which they are employed including:  
+• 
+if a member is subject to prudential supervision, the prudential supervisor must 
+be consulted prior to termination of IAC membership 
+• 
+the representation of the Reserve Bank on the AusPayNet Board (responsible for 
+membership termination decisions) and the right for the Reserve Bank to be 
+represented on the Issuers and Acquirers Forum (responsible for certification of 
+members and membership suspension decisions)  
+• 
+the suspension and termination provisions can only be invoked in limited 
+circumstances, namely:  
+o for suspension - if requested by any relevant prudential supervisor; by 
+agreement with the member; if the member no longer satisfies the 
+membership requirements; for certain insolvency events; for breach of 
+obligations without satisfactory explanation or rectification; if the 
+member’s membership of an approved card payment system is suspended 
+or terminated or the approved card payment system of which they are 
+
+
+ 
+15 
+member has its approval withdrawn and they are not a member of any 
+other approved card payment system; if the member concerned acts in a 
+manner contrary to the interests of the IAC; or for failure to settle 
+o for termination - on resignation of the member, the member becoming 
+insolvent, being wound-up or ceasing to be engaged in interchange 
+activities, if the member has been suspended and the event leading to 
+suspension has not been remedied by the member or non-payment of fees 
+• 
+the ability of the Issuers and Acquirers Forum to impose fines for non-
+compliance with fundamental requirements under the IAC Regulations or Code 
+Set provides an alternative to suspension and termination of membership in 
+appropriate cases.  
+4.37. The ACCC also considers that even if the suspension and termination provisions are 
+used, to the extent that suspension or termination may adversely affect the particular 
+IAC Member concerned, given the number of competing service providers this may not 
+significantly affect competition for the clearing and settlement of electronic card 
+payments more generally or competition in downstream markets in which these 
+members operate. 
+4.38. The ACCC also notes that the suspension and termination provisions have never been 
+used. 
+4.39. For these reasons, the ACCC considers that the Proposed Conduct is unlikely to result 
+in material public detriment in the form of reduced competition by exclusion from 
+participation in the IAC Framework.  
+Balance of public benefit and detriment  
+4.40. The ACCC considers that the conduct would be likely to result in public benefit by way 
+of ensuring the security and integrity of IAC Framework, which would outweigh any 
+likely detriment to the public from the Proposed Conduct by way of excluding a 
+participant from the IAC Framework.  
+Length of authorisation 
+4.41. The Act allows the ACCC to grant authorisation for a limited period of time.11 This 
+enables the ACCC to be in a position to be satisfied that the likely public benefits will 
+outweigh the detriment for the period of authorisation. It also enables the ACCC to 
+review the authorisation, and the public benefits and detriments that have resulted, 
+after an appropriate period. 
+4.42. In this instance, AusPayNet seeks authorisation for 5 years. 
+4.43. AusPayNet submits that while some of the relevant provisions (such as the 
+suspension and termination provisions) are similar to other frameworks where 
+authorisation has been granted for 10 years, given there are some additional 
+provisions, AusPayNet seeks authorisation for 5 years and considers it to be an 
+appropriate length of time. 
+ 
+11  
+Subsection 91(1) 
+
+
+ 
+16 
+4.44. Having regard to the information provided by AusPayNet, the ACCC has decided to 
+grant authorisation for 5 years. 
+5. Determination 
+The application 
+5.1. On 15 April 2025, AusPayNet lodged an application to revoke authorisation 
+AA1000495 and substitute authorisation AA1000697 for the one revoked. This 
+application authorisation AA1000697 was made under subsection 91C(1) of the Act.  
+5.2. The AusPayNet seeks authorisation for the certification, suspension and termination 
+provisions of the IAC Regulations and Code Set as described at paragraph 1.11 (the 
+Proposed Conduct).  
+The authorisation test  
+5.3. The ACCC must not make a determination revoking an authorisation and substituting 
+another unless satisfied that it would not be prevented from making a determination 
+granting the substituted authorisation, if it were a new authorisation sought under the 
+Act12. Under subsections 90(7) and 90(8) of the Act, the ACCC must not make a 
+determination granting an authorisation unless it is satisfied in all the circumstances 
+that the Proposed Conduct would result, or be likely to result in a benefit to the public 
+and the benefit would outweigh the detriment to the public that would result, or be 
+likely to result, from the Proposed Conduct.  
+5.4. For the reasons outlined in this determination, the ACCC is satisfied, in all the 
+circumstances, that the Proposed Conduct would be likely to result in a benefit to the 
+public and the benefit to the public would outweigh the detriment to the public that 
+would result or be likely to result from the Proposed Conduct, including any lessening 
+of competition.  
+5.5. Accordingly, the ACCC has decided revoke authorisation AA1000495 and grant 
+authorisation AA1000697 in substitution.  
+Conduct which the ACCC has decided to authorise  
+5.6. The ACCC grants authorisation AA1000697 to AusPayNet and current and future 
+members of the IAC Framework to agree and give effect to the certification, 
+suspension and termination provisions in the IAC Regulations and Code Set identified 
+at paragraph 1.11 and defined as the Proposed Conduct.  
+5.7. For clarity, the ACCC grants authorisation in relation to the above provisions of the IAC 
+Regulations and Code Set in the form as set out in Annexure 2 of the application 
+lodged by AusPayNet on 15 April 2025. Any changes to the provisions during the term 
+of the proposed authorisation would not be covered by the proposed authorisation  
+ 
+12  
+See subsection 91C(7) of the Act. 
+
+
+ 
+17 
+5.8. The ACCC grants authorisation in relation to Division 1 of Part IV of the Act, and 
+section 45, and section 47 of the Act.  
+5.9. The ACCC grants authorisation AA1000697 until 30 September 2030. 
+5.10. This determination is made on 11 September 2025.  
+6. Next steps 
+6.1. This determination is made on 11 September 2025. If no application for review of the 
+determination is made to the Australian Competition Tribunal, it will come into force on 
+3 October 2025.  

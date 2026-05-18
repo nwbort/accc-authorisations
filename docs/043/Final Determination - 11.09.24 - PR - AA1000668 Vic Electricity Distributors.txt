@@ -1,0 +1,764 @@
+ 
+ 
+ 
+Determination  
+ 
+Application for authorisation AA1000668 lodged by: 
+ 
+AusNet Electricity Services Pty Ltd 
+Citipower Pty Ltd 
+Jemena Electricity Networks (VIC) Ltd 
+Powercor Australia Ltd 
+United Energy Distribution Pty Limited 
+ 
+in respect of the accreditation of underground civil contractors  
+ 
+Authorisation number: AA1000668 
+ 
+Date: 11 September 2024 
+Commissioners:   
+Keogh 
+ 
+ 
+ 
+ 
+ 
+ 
+Carver 
+ 
+ 
+ 
+ 
+ 
+ 
+Williams 
+ 
+ 
+ 
+ 
+ 
+ 
+Ridgeway 
+ 
+ 
+
+
+ 
+ 
+1 
+ 
+Summary 
+ 
+1. The application for 
+authorisation  
+1.1. On 19 April 2024, AusNet Electricity Services Pty Ltd, CitiPower Pty Ltd, Jemena 
+Electricity Networks (Vic) Ltd, Powercor Australia Ltd and United Energy Distribution 
+Pty Ltd (the Applicants) lodged application for authorisation AA1000668 with the 
+Australian Competition and Consumer Commission (the ACCC).  
+1.2. The Applicants sought authorisation for 10 years for all current and future Victorian 
+electricity distributors to make and give effect to arrangements that provide that all 
+Victorian electricity distributors will require civil contractors to be ‘interim approved’, 
+‘pre-qualified’ or ‘accredited’ before being permitted to bid in tenders for performing, or 
+to perform, underground civil works on network electrical infrastructure, for either 
+Victorian electricity distributors or third parties (the Conduct).  
+The ACCC has decided to grant authorisation until 11 September 2034 to enable Victorian 
+electricity distributors to continue to make and give effect to arrangements that require 
+civil contractors to be accredited before being permitted to bid for or perform underground 
+civil works on network electrical infrastructure for Victorian electricity distributors and 
+third parties. This conduct was first authorised on 14 May 2009 and has not substantively 
+changed since then. 
+Without the conduct, each Victorian electricity distributor would be likely to implement its 
+own civil contractor accreditation scheme, resulting in: 
+• 
+civil contractors being required to meet potentially varying standards and 
+requirements across Victorian distribution networks or  
+• 
+some civil contractors ceasing to perform civil works in multiple distributors’ 
+territories where compliance burdens are too high, potentially reducing 
+competition in the supply of civil works. 
+The ACCC considers that the conduct is likely to result in public benefits by: 
+• 
+increasing safety and quality of underground civil works 
+• 
+minimising the compliance burden and costs on civil contractors (compared with 
+having to comply with multiple accreditation schemes) which in turn is likely to 
+increase competition to supply underground civil works across electricity 
+distribution networks  
+• 
+minimising information asymmetry and reducing search costs for customers 
+engaging the services of an accredited civil contractor (as customers can have 
+confidence that the civil contractor is appropriately qualified and skilled). 
+The ACCC considers that the conduct is unlikely to result in any significant public 
+detriment. 
+
+
+ 
+ 
+2 
+ 
+1.3. This application for authorisation was made under subsection 88(1) of the 
+Competition and Consumer Act 2010 (Cth) (the Act). If granted, an authorisation 
+provides the relevant parties with protection from legal action under the specified 
+provisions in Part IV of the Act for the specified conduct. The ACCC has a discretion to 
+grant authorisation but must not do so unless it is satisfied in all the circumstances 
+that the conduct would result, or be likely to result, in a benefit to the public and that 
+benefit would outweigh the detriment to the public that would result, or be likely to 
+result, from the conduct (ss 90(7) and 90(8) of the Act (the authorisation test)). 
+1.4. At the time of lodging the application, given the previous authorisation was due to 
+expire, the Applicants requested interim authorisation to enable them to continue to 
+engage in the Conduct while the ACCC conducts its substantive assessment.  
+1.5. On 8 May 2024, interim authorisation was granted under subsection 91(2) of the Act, 
+commencing on 15 May 2024.1 Interim authorisation will remain in place until the date 
+the ACCC’s final determination comes into effect or until the ACCC decides to revoke 
+interim authorisation. 
+The Applicants  
+1.6. The Applicants are the 5 electricity distribution network service providers in Victoria, 
+licenced pursuant to the Electricity Industry Act 2000 (Vic): 
+- AusNet Electricity Services Pty Ltd 
+- CitiPower Pty Ltd 
+- Jemena Electricity Networks (Vic) Ltd 
+- Powercor Australia Ltd 
+- United Energy Distribution Pty Ltd. 
+1.7. There are corporate links between some of the Applicants. For example, Citipower, 
+Powercor and United Energy share some common owners. The Applicants are not 
+government-owned entities. 
+1.8. Each Applicant is a monopoly provider of distribution network services within a 
+designated territory in Victoria and is responsible for maintaining and augmenting the 
+distribution network in their respective territory.  
+1.9. Distribution networks are the infrastructure that transport and step down the voltage 
+of electricity for safe delivery to end users. They consist of the street poles and wires, 
+substations, transformers, switching equipment, and monitoring and signalling 
+equipment. Electricity is injected into points along the distribution network from 
+transmission networks that transport high voltage electricity from generators to major 
+load centres.2 Many aspects of distribution network services are regulated by the 
+Australian Energy Regulator and some by the Essential Services Commission of 
+Victoria.  
+ 
+1  
+ See ACCC decision of 8 May 2024 available here. 
+2 
+Australian Energy Regulator, State of the Energy Market 2023, p. 80. 
+
+
+ 
+ 
+3 
+ 
+The Conduct  
+1.10. The Applicants sought authorisation for all current and future Victorian electricity 
+distributors (collectively, Victorian electricity distributors) to make and give effect to 
+arrangements that provide that all Victorian electricity distributors will require civil 
+contractors to be ‘interim approved’, ‘pre-qualified’ or ‘accredited’ before being 
+permitted to bid in tenders for performing, or to perform, underground civil works on 
+network electrical infrastructure, for either Victorian electricity distributors or third 
+parties (the Conduct).  
+1.11. The exception to this requirement is that civil contractors that are not interim 
+approved, pre-qualified or accredited can still undertake underground civil works, 
+however, are required to have the works visually inspected by an approved network 
+auditor before backfilling or cabling works can be undertaken. The 
+developer/constructor is responsible for managing this auditing process and all 
+associated costs are borne by the developer/constructor or their civil contractor. 
+1.12. The Conduct relates only to underground civil works, not overhead construction works. 
+Underground civil works include work related to electrical infrastructure projects such 
+as trenching, installing conduits, backfilling, installation of cover slabs, installation of 
+marker tape and underground cable hauling. 
+1.13. Civil contractors can apply to the Victorian Electrical Distribution Networks Committee 
+(comprised of representatives from each of the Applicants) to be ‘interim approved’, 
+‘pre-qualified’ or ‘accredited’ (the 3 categories of accreditation).  
+1.14. Civil contractors are ‘interim approved’ where they have completed the relevant 
+application forms, have one or more personnel who have completed an approved 
+electrical infrastructure civil works industry training course,3 and are in the process of 
+implementing an audited management system. Interim approval expires after 3 
+months.  
+1.15. Civil contractors are ‘pre-qualified’ where they have met the interim approval 
+requirements and have implemented a management system which has passed an 
+office audit. Pre-qualification expires after 1 year. 
+1.16. Civil contractors achieve full accreditation (typically granted for 3 years) if they have:  
+• 
+completed the relevant application forms  
+• 
+an audited4 management system that is based on Australian Standards and ISO 
+standards on safety, quality and environmental management  
+• 
+one or more personnel who have completed an approved electrical infrastructure 
+civil works industry training course, and  
+• 
+submitted a copy of the open trench audit report. 
+ 
+3  
+There are currently 14 approved training providers in Victoria: see http://vedn.vesi.com.au/search/searchRTO.php?go  
+4  
+For full accreditation, the management system needs to have been audited in the office and in the field by a recognised 
+systems auditor. Auditing is performed by a recognised accreditation body - organisations that are certified by JASANZ - of 
+which there are currently 23 in Victoria: see http://vedn.vesi.com.au/search/searchSysAuditor.php?go.  
+
+
+ 
+ 
+4 
+ 
+1.17. The Applicants maintain a public register of accredited civil contractors, worksite 
+auditors, management system auditors and registered training organisations.  
+2. Background 
+Previous ACCC authorisations 
+2.1. The ACCC first authorised the Conduct on 14 May 2009 (A91114-6) for 5 years,5 and 
+then again on 15 May 2014 for a further 10 years (A91393-5).6 The Conduct has not 
+substantively changed since the previous authorisations. 
+Rationale for the Conduct 
+2.2. Each Applicant, under its respective licence obligations, is required to offer customers 
+that wish to connect to its network (such as developers seeking to connect new 
+buildings to the distribution network) the option of the customer arranging its own 
+design and/or construction work or the customer engaging the relevant Applicant to 
+undertake the design and construction components.  
+2.3. The Applicants submit that prior to the 2009 authorisation, customers who engaged 
+civil contractors to perform civil works impacting a distribution network were not 
+required to ensure that the contractors were appropriately trained or to ensure that 
+works adhered to quality or regulatory standards.7 This led to significant quality, safety 
+and liability issues and the Applicants were ultimately required to assume ownership 
+and responsibility for maintaining these network augmentations. 
+2.4. The Applicants submit that the purpose of the Conduct is to ensure that civil 
+contractors who perform underground civil works involving electrical infrastructure 
+assets in Victoria are sufficiently trained and experienced to perform the works and 
+have adopted appropriate management system audit processes to ensure the works 
+are performed safely and to high standards.8  
+2.5. Distribution networks in all states and territories other than Victoria (where the 
+electricity distribution network is currently divided into the 5 territories of the 
+Applicants) and NSW are largely operated by a single distribution network service 
+provider where the need for multiple distribution network service providers to 
+collectively agree upon civil contractor accreditation criteria does not arise. In NSW, 
+the NSW Government manages a state-wide Accredited Service Provider scheme for 
+contestable works on the distribution network.9  
+3. Consultation 
+ 
+5  
+ ACCC Authorisation numbers A91114, A91115, A91116, ACCC Determination, 23 April 2009. 
+6  
+ACCC Authorisation numbers A91393, A91394, A91395, ACCC Determination, 9 April 2014. 
+7  
+Application for authorisation AA1000668, 19 April 2024, p. 10. 
+8  
+Application for authorisation AA1000668, 19 April 2024, p. 3. 
+9  
+ See https://www.energy.nsw.gov.au/nsw-plans-and-progress/regulation-and-policy/asp-scheme-and-contestable-works.  
+
+
+ 
+ 
+5 
+ 
+3.1. The ACCC invited submissions from a range of potentially interested parties including 
+contractors, developers, government departments, regulatory authorities, the technical 
+education sector and management system accreditation bodies.  
+3.2. The ACCC received no submissions from interested parties in relation to the 
+application.  
+3.3. On 17 July 2024, the ACCC issued a draft determination proposing to grant 
+authorisation for 10 years. The ACCC received no submissions following the draft 
+determination and a pre-decision conference was not requested. 
+4. ACCC assessment  
+4.1. The Applicants have sought authorisation for 10 years for Conduct in relation to 
+Division 1 of Part IV of the Act (cartel conduct), section 45 of the Act (contracts, 
+arrangements or understandings that restrict dealings or affect competition), and 
+sections 47(6) and (7) of the Act (exclusive dealing (third line forcing)). Consistent 
+with subsections 90(7) and 90(8) of the Act, the ACCC must not make a determination 
+granting authorisation unless it is satisfied, in all the circumstances, that the conduct 
+would result or be likely to result in a benefit to the public and the benefit would 
+outweigh the detriment to the public that would result, or be likely to result, from the 
+conduct. 
+Relevant areas of competition 
+4.2. To assess the likely effect of the Conduct, the ACCC identifies the relevant areas of 
+competition likely to be impacted.   
+4.3. The ACCC considers that the relevant area of competition likely to be affected by the 
+Conduct is the supply of civil works services relating to underground network electrical 
+infrastructure in Victoria. 
+4.4. The provision of training and auditing services to civil contractors (as required by the 
+Conduct) may also be affected. 
+Future with and without the Conduct 
+4.5. In applying the authorisation test, the ACCC compares the likely future with the 
+Conduct that is the subject of the authorisation to the likely future in which the 
+Conduct does not occur.  
+4.6. In this case, the Applicants have been engaging in the Conduct under ACCC 
+authorisation since 2009, and the Conduct has not changed since the previous 
+application for authorisation. Therefore, the future with the Conduct is the continuation 
+of the Applicants’ joint accreditation scheme for civil contractors performing 
+underground civil works to distribution network electrical infrastructure in Victoria, 
+maintaining the status quo.  
+4.7. Notably, prior to authorisation in 2009, each Victorian electricity distributor maintained 
+separate criteria and processes for the approval of civil contractors performing civil 
+works on their networks.10  
+ 
+10  
+Applicants’ response to ACCC information request, 20 June 2024, p. 4. 
+
+
+ 
+ 
+6 
+ 
+4.8. Given this, and consistent with its 200911 and 201412 authorisations, the ACCC remains 
+of the view that the likely future without the Conduct is one where Victorian electricity 
+distributors implement their own civil contractor accreditation schemes and registers, 
+potentially with differing requirements. Civil contractors wishing to work across 
+several Victorian electricity distributors’ territories would likely need to seek separate 
+accreditation and abide by the requirements of each Victorian electricity distributor in 
+the territories they are seeking work. 
+Public benefits 
+4.9. The Act does not define what constitutes a public benefit. The ACCC adopts a broad 
+approach. This is consistent with the Australian Competition Tribunal (the Tribunal) 
+which has stated that in considering public benefits:  
+…we would not wish to rule out of consideration any argument coming within the 
+widest possible conception of public benefit. This we see as anything of value to the 
+community generally, any contribution to the aims pursued by the society including as 
+one of its principal elements … the achievement of the economic goals of efficiency 
+and progress.13 
+4.10. The ACCC has considered the following public benefits:  
+• 
+increased safety and quality of works on electricity networks 
+• 
+minimising the compliance burdens and costs to civil contractors  
+• 
+minimising information asymmetry and reducing search costs for customers 
+engaging the services of civil contractors.  
+Increased safety and quality of works 
+4.11. The Applicants submit that prior to ACCC authorisation in 2009, customers who 
+engaged civil contractors to perform civil works on electricity distribution networks 
+were not required to ensure the civil contractors were appropriately trained to perform 
+such works or that the works adhered to quality and regulatory standards. This led to: 
+• 
+customers of civil contractors (including the Applicants) being exposed to 
+potential liabilities resulting from defective work causing injury to people or 
+property, for example, due to cables being laid too shallow without sufficient 
+protection or where not indicated on plans   
+• 
+public safety hazards such as footpath tripping hazards 
+• 
+the Applicants incurring costs and delays through addressing complaints about 
+defective works, even when they had no direct influence over the quality of those 
+works.14 
+ 
+11  
+ACCC Authorisation number A91114, A91115, A91116, ACCC Determination, 23 April 2009. 
+12  
+ACCC Authorisation numbers A91393, A91394, A91395, ACCC Determination, 9 April 2014. 
+13  
+Re Queensland Co-operative Milling Association Ltd (1976) ATPR 40-012 at 17,242; cited with approval in Re 7-Eleven 
+Stores Pty Limited (1994) ATPR 41-357 at 42,677. 
+14  
+Application for authorisation AA1000668, 19 April 2024, pp. 10-11. 
+
+
+ 
+ 
+7 
+ 
+4.12. The Applicants submit that the Conduct has resulted in public benefits by: 
+• 
+significantly reducing the number of non-complying civil works identified in work 
+audits through the implementation of common standards and training 
+requirements. Before the 2009 authorisation, the Applicants state that civil works 
+accounted for more than half of non-conformances identified in work audits. In the 
+past 10 years, they are aware of only one instance of non-conforming civil works 
+performed by an accredited civil contractor.  
+• 
+allowing for earlier detection of non-conformances, enabling earlier rectification 
+and minimising their impact on project timelines and costs.  
+• 
+increasing safety of civil works. 
+• 
+maintaining minimum quality standards for civil works on electricity networks.15 
+4.13. The Applicants state that ACA Audits (an independent accreditation body that audits 
+over 45% of accredited and pre-qualified civil contractors in Victoria) has observed 
+higher standards of technical compliance to network standards, of health and safety, 
+and of environmental management on work sites.16  
+4.14. Likewise, the Applicants quote the Civil Contractors Federation (the peak 
+representative body for the civil construction industry in Australia) as stating that: 
+“Without the standardised approach established by VEDN processes, varying standards 
+would arise between different networks that may hinder the performance of tasks by our 
+Members.”17 
+4.15. The ACCC considers that the Conduct is likely to result in public benefits from 
+increased safety and quality of civil works by ensuring that civil contractors performing 
+underground civil works maintain the necessary skills and undergo training to 
+complete civil works to appropriate standards. The ACCC also accepts that these 
+public benefits are likely to be higher under a state-wide scheme universally 
+implemented by Victorian electricity distributors, than under multiple schemes where 
+the potential for confusion about varying requirements and reduced compliance are 
+likely to be higher. 
+Minimising the compliance burdens and costs 
+4.16. The Applicants submit that by maintaining a state-wide accreditation scheme, the 
+Conduct provides public benefits by: 
+• 
+enabling civil contractors to engage simultaneously with all the Victorian electricity 
+distributors under a single set of common requirements, increasing the ability of 
+civil contractors to perform works across Victoria and minimising compliance 
+costs. The Applicants also submit that it is common practice for civil contractors 
+to work across more than one of the Applicants’ territories.18 
+ 
+15  
+Application for authorisation AA1000668, 19 April 2024, pp. 10-11. 
+16  
+Application for authorisation AA1000668, 19 April 2024, p. 11. 
+17  
+Application for authorisation AA1000668, 19 April 2024, p. 12. 
+18  
+Applicants’ response to ACCC information request, 20 June 2024, p. 2. 
+
+
+ 
+ 
+8 
+ 
+• 
+reducing compliance burdens and costs on civil contractors (from otherwise 
+dealing with varying standards and seeking multiple accreditations from different 
+Victorian electricity distributors).  
+• 
+reducing confusion about accreditation requirements among civil contractors 
+(from otherwise having to comply with potentially inconsistent compliance 
+requirements between separate accreditation schemes).19  
+4.17. The ACCC accepts that in a future without the Conduct, each Victorian electricity 
+distributor is likely to establish and maintain a separate civil contractor accreditation 
+scheme so that civil contractors wanting to work across different distribution 
+networks would be required to meet the costs and burdens of potentially differing 
+standards and requirements. The ACCC therefore considers that the Conduct is likely 
+to continue to provide public benefits by minimising the compliance burdens and costs 
+to civil contractors from otherwise complying with varying standards or seeking 
+accreditation under multiple varying schemes. This in turn is likely to increase 
+competition in the supply of underground civil works across Victoria.  
+Minimising information asymmetry and reducing search costs  
+4.18. The ACCC acknowledges it can be difficult for customers such as developers, 
+particularly those who don’t acquire civil contractors’ services frequently, to have 
+sufficient experience to form views on the required works and suitability of individual 
+contractors.  
+4.19. The Applicants submit that the Conduct ensures that customers (such as the 
+Applicants and developers) who acquire services from civil contractors can have 
+confidence that civil contractors accredited under the scheme have the relevant skills 
+to complete civil works to appropriate standards.20  
+4.20. The ACCC accepts that accreditation in accordance with the Conduct signals that a 
+civil contractor who has met the accreditation requirements has the skills and 
+qualifications necessary to complete civil works to an appropriate standard. As such, 
+the ACCC considers that Conduct is likely to continue to provide public benefit in the 
+form of reduced search costs and information asymmetry for customers engaging the 
+services of civil contractors who can have confidence that civil contractors accredited 
+under the scheme are appropriately skilled and capable of completing the relevant civil 
+works to appropriate standards. 
+Public detriments 
+4.21. The Act does not define what constitutes a public detriment. The ACCC adopts a 
+broad approach. This is consistent with the Tribunal which has defined it as: 
+…any impairment to the community generally, any harm or damage to the aims 
+pursued by the society including as one of its principal elements the achievement of 
+the goal of economic efficiency.21 
+ 
+19  
+Application for authorisation AA1000668, 19 April 2024, p. 10. 
+20  
+Application for authorisation AA1000668, 19 April 2024, p. 10. 
+21  
+Re 7-Eleven Stores Pty Limited (1994) ATPR 41-357 at 42,683. 
+
+
+ 
+ 
+9 
+ 
+4.22. The ACCC has considered the following public detriments: 
+• 
+restrictions on choice of civil contractors (by the Applicants agreeing to only 
+engage civil contractors that have been accredited)  
+• 
+restrictions on choice of training providers  
+• 
+costs of accreditation. 
+Restrictions on choice of civil contractors  
+4.23. The Applicants submit that the Conduct will have little, if any, impact on competition 
+between civil contractors because: 
+• 
+the accreditation scheme is run objectively, as decisions to grant accreditation are 
+based on the civil contractor’s ability to maintain an integrated management 
+system which complies with certain objective standards and has been audited as 
+such by an independent management system auditor (of which there are 
+several).22  
+• 
+any civil contractor can apply for accreditation.  
+• 
+unaccredited civil contractors can still perform underground civil works with 
+appropriate additional quality and safety checks. 
+• 
+the Conduct is well-accepted within the industry and is similar to other established 
+accreditation schemes adopted by government authorities in other industries 
+which require contractors to gain accreditation in respect of their management 
+systems, such as Greater Western Water23 and VicRoads,24 both in Victoria.25  
+4.24. Agreements between competitors that restrict a customer’s ability to choose who 
+provides services can distort market signals and have the potential to increase barriers 
+to entry or expansion (which can reduce competitive tension that applies to market 
+participants). 
+4.25. By agreeing that civil contractors must meet certain uniform standards, the Victorian 
+electricity distributors may be collectively determining who can service the area of 
+competition – that is, who can provide underground civil works related to electrical 
+infrastructure in Victoria. Notably, the Applicants themselves may be competing to 
+supply civil contracting services, and a collective agreement to exclude unaccredited 
+civil contractors could be used to exclude a potential competitive threat to the 
+Applicants themselves or to a ‘favoured’ supplier of these services. 
+4.26. However, the ACCC accepts that any public detriment likely to result from the Conduct 
+restricting choices of civil contractors is mitigated by the following factors:  
+ 
+22  
+Applicants’ response to ACCC information request, 20 June 2024, pp. 3-4. 
+23  
+See https://www.gww.com.au/about/corporate-information/suppliers-contractors/accredited-consultants-contractors.  
+24  
+See https://www.vicroads.vic.gov.au/business-and-industry/tenders-and-suppliers/contractors-and-
+consultants/prequalification-scheme.  
+25  
+Application for authorisation AA1000668, 19 April 2024, pp. 12-13. 
+
+
+ 
+ 
+10 
+ 
+• 
+The Victorian Electrical Distribution Networks Committee, which assesses 
+applications for accreditation by civil contractors, is made up of representatives 
+from each of the Applicants and makes decisions in accordance with published 
+guidelines.  
+• 
+If a civil contractor were to be denied accreditation, they could seek 
+reconsideration of their application from the Victorian Electrical Distribution 
+Networks Committee and could raise a dispute or appeal to the Victorian Electricity 
+Supply Industry Coordinating Committee, which sits above the Victorian Electrical 
+Distribution Networks Committee.26 
+• 
+The criteria that civil contractors must meet for accreditation are published and 
+key criteria such as standards of management systems are objectively assessed 
+against Australian and international standards by certified management system 
+auditors. 
+• 
+Any civil contractor can apply for accreditation, and barriers to attaining 
+accreditation are low. 
+• 
+Unaccredited civil contractors can still perform underground civil works with 
+appropriate additional quality and safety checks by an approved network auditor, 
+albeit that this involves the additional expense of hiring a network auditor which 
+reduces the impact of this as a mitigating factor.  
+• 
+The Conduct has been accepted by industry since its inception in 2009, and a large 
+proportion of civil contractors in Victoria are accredited. The Applicants estimate 
+that less than 5% of underground civil works are performed by unaccredited civil 
+contractors.27  
+4.27. The ACCC therefore considers that public detriment in the form of restrictions on 
+choice of civil contractors to perform underground civil works has been low and is 
+likely to be low over the period for which authorisation is sought. 
+Requirement to obtain training from registered training providers 
+4.28. The Conduct requires civil contractors to demonstrate that one or more of their 
+personnel have completed an underground electrical infrastructure civil works training 
+course.  
+4.29. In 2009, there was one registered training organisation supplying this training course. 
+Currently, the course is offered by 14 registered training providers28 and the Applicants 
+submit that the course and materials are provided at no cost to training 
+organisations,29 so barriers to becoming a provider of the training course are low.  
+4.30. The ACCC accepts that public detriment likely to flow from the requirement for civil 
+contractors seeking accreditation to attend a training course only offered by particular 
+ 
+26  
+Applicants’ response to ACCC information request, 20 June 2024, p. 4. 
+27  
+Applicants’ response to ACCC information request, 20 June 2024, p. 2. 
+28  
+For a list of registered training providers, see: http://vedn.vesi.com.au/search/searchRTO.php?go.  
+29  
+Application for authorisation AA1000668, 19 April 2024, p. 13. 
+
+
+ 
+ 
+11 
+ 
+training providers is low, as the number of training organisations offering the course 
+has steadily increased since the commencement of the Conduct, and barriers to 
+becoming a provider of the training course remain low. 
+Costs of accreditation 
+4.31. The Applicants submit that the costs of accreditation are low and estimate that they 
+are typically comprised of: 
+• 
+an initial setup cost of $5,000 to $7,000 to establish and accredit a compliant 
+integrated management system  
+• 
+$350 to $400 for the requisite training course30 (which runs for one day) 
+• 
+$1,800 to $2,500 per annum for annual management system audits 
+• 
+$3,000 to renew the accreditation every 3 years.31  
+4.32. Further, the Applicants submit that most civil contractors are already accredited and 
+would not incur any additional costs as a result of authorisation.32  
+4.33. The ACCC considers that civil contractors are likely to incur accreditation costs with 
+and without the Conduct, and in a future without the Conduct, Victorian electricity 
+distributors are likely to implement their own separate accreditation schemes and/or 
+standards for civil contractors who undertake civil works on network electrical 
+infrastructure. Importantly, the ACCC considers that accreditation costs under a single 
+universal scheme are likely to be lower than under multiple schemes with potentially 
+varying requirements and standards. 
+4.34. Further, civil contractors who are not accredited in accordance with the Conduct may 
+still perform underground civil works subject to having their underground civil works 
+visually inspected by an approved auditor before backfilling or cabling works can be 
+undertaken. The Applicants submit that site auditor fees for civil contractors who 
+choose not to become accredited would likely be lower for contractors who perform 
+underground civil works only a few times per year.33 The ACCC considers that the 
+corollary to this is that accreditation fees are likely to be less than the costs of these 
+audits for contractors that frequently perform underground civil works.  
+4.35. The ACCC therefore considers that compared with the likely future without the 
+Conduct where Victorian electricity distributors implement separate accreditation 
+schemes and/or standards, public detriment in the form of accreditation and 
+compliance costs incurred by underground civil contractors under a single scheme is 
+low and is likely to continue to be low, particularly as civil contractors who do not opt 
+in to the Conduct are still able to perform underground civil works subject to additional 
+safety requirements, albeit with some additional auditing costs. 
+ 
+30  
+See for example: https://www.ccfvic.com.au/training/vedn-infrastructure-underground-electrical-infrastructure-1day/.  
+31  
+Application for authorisation AA1000668, 19 April 2024, p. 13; Applicants’ response to ACCC information request, 10 July 
+2024, p. 2. 
+32  
+Application for authorisation AA1000668, 19 April 2024, p. 13. 
+33  
+Applicants’ response to ACCC information request, 10 July 2024, p. 2. 
+
+
+ 
+ 
+12 
+ 
+Balance of public benefit and detriment  
+4.36. On balance, for the reasons outlined in this determination, the ACCC is satisfied that 
+the Conduct is likely to result in public benefit that would outweigh any likely detriment 
+to the public from the Conduct.  
+Length of authorisation   
+4.37. The Act allows the ACCC to grant authorisation for a limited period of time.34  This 
+enables the ACCC to be in a position to be satisfied that the likely public benefits will 
+outweigh the detriment for the period of authorisation. It also enables the ACCC to 
+review the authorisation, and the public benefits and detriments that have resulted, 
+after an appropriate period. 
+4.38. The Applicants sought authorisation for 10 years. They submit that this length of 
+authorisation is appropriate because: 
+• 
+the Conduct has successfully operated for 15 years and the industry in which the 
+Applicants and civil contractors operate has remained stable over that period (and 
+is expected to remain so in the foreseeable future).  
+• 
+the industry has developed in response to the Conduct with a growing number of 
+training and accreditation providers.  
+• 
+it provides certainty for civil contractors, training providers and accreditors, to 
+support long terms decisions with respect to their businesses and their decisions 
+to continue to invest in the scheme. 
+• 
+it will facilitate more accurate performance and life cycle reporting for network 
+assets by the Applicants (due to fewer quality and safety issues impacting 
+reporting). 
+• 
+it will facilitate longer term planning by the Applicants and energy regulators with 
+respect to safety standards and practices, particularly in anticipation of increased 
+investment in electricity distribution networks (and therefore greater demand for 
+civil works) throughout the transition to renewable energy35 over the coming 
+decade.  
+• 
+the public benefits from the Conduct continue to outweigh the public detriments.36 
+4.39. The ACCC accepts the reasons for the period of authorisation provided by the 
+Applicants and considers that a 10-year authorisation is appropriate in the 
+circumstances. 
+ 
+ 
+34  
+Subsection 91(1). 
+35  
+See https://www.energy.vic.gov.au/renewable-energy/our-renewable-energy-future and 
+https://www.energy.vic.gov.au/renewable-energy/victorian-renewable-energy-and-storage-targets.   
+36  
+Application for authorisation AA1000668, 19 April 2024, pp. 8-9. 
+
+
+ 
+ 
+13 
+ 
+5. Determination 
+The application 
+5.1. On 19 April 2024, the Applicants lodged application AA1000668 with the ACCC, 
+seeking authorisation under subsection 88(1) of the Act.  
+5.2. The Applicants sought authorisation for all current and future Victorian electricity 
+distributors (collectively, Victorian electricity distributors) to make and give effect to 
+arrangements that provide that all Victorian electricity distributors will require civil 
+contractors to be ‘interim approved’, ‘pre-qualified’ or ‘accredited’ before being 
+permitted to bid in tenders for performing, or to perform, underground civil works on 
+network electrical infrastructure, for either Victorian electricity distributors or third 
+parties (the Conduct).  
+5.3. The exception to this requirement is that civil contractors that are not interim 
+approved, pre-qualified or accredited can still undertake underground civil works, 
+however, are required to have the works visually inspected by an approved network 
+auditor before backfilling or cabling works can be undertaken.  
+5.4. The Conduct relates only to underground civil works, not overhead construction works. 
+Underground civil works include work related to electrical infrastructure projects such 
+as trenching, installing conduits, backfilling, installation of cover slabs, installation of 
+marker tape and underground cable hauling. 
+The authorisation test  
+5.5. Under subsections 90(7) and 90(8) of the Act, the ACCC must not make a 
+determination granting an authorisation unless it is satisfied in all the circumstances 
+that the Conduct would result, or be likely to result, in a benefit to the public and the 
+benefit would outweigh the detriment to the public that would result, or be likely to 
+result, from the Conduct.  
+5.6. For the reasons outlined in this determination, the ACCC is satisfied, in all the 
+circumstances, that the Conduct would be likely to result in a benefit to the public and 
+the benefit to the public would outweigh the detriment to the public that would result 
+or be likely to result from the Conduct, including any lessening of competition.  
+5.7. Accordingly, the ACCC has decided to grant authorisation. 
+Conduct authorised  
+5.8. The ACCC has decided to grant authorisation AA1000668 to all current and future 
+Victorian electricity distributors to make and give effect to arrangements that provide 
+that all Victorian electricity distributors will require civil contractors to be ‘interim 
+approved’, ‘pre-qualified’ or ‘accredited’ before being permitted to bid in tenders for 
+performing, or to perform, underground civil works on network electrical infrastructure, 
+for Victorian electricity distributors or third parties (the Conduct).  
+
+
+ 
+ 
+14 
+ 
+5.9. The exception to this requirement is that civil contractors that are not interim 
+approved, pre-qualified or accredited can still undertake underground civil works, 
+however, are required to have the works visually inspected by an approved network 
+auditor before backfilling or cabling works can be undertaken. 
+5.10. The Conduct relates only to underground civil works, not overhead construction works. 
+Underground civil works include work related to electrical infrastructure projects such 
+as trenching, installing conduits, backfilling, installation of cover slabs, installation of 
+marker tape and underground cable hauling. 
+5.11. Civil contractors are ‘interim approved’ where they have completed the relevant 
+application forms, have one or more personnel who have completed an approved 
+electrical infrastructure civil works industry training course, and are in the process of 
+implementing an audited management system. Interim approval expires after 3 
+months.  
+5.12. Civil contractors are ‘pre-qualified’ where they have met the interim approval 
+requirements and have a management system which has passed an office audit. Pre-
+qualification expires after 1 year. 
+5.13. Civil contractors achieve full accreditation (typically granted for 3 years) if they have:   
+• 
+completed the relevant application forms  
+• 
+an audited management system that is based on Australian Standards and ISO 
+standards on safety, quality and environmental management  
+• 
+one or more personnel who have completed an approved electrical infrastructure 
+civil works industry training course, and  
+• 
+submitted a copy of the open trench audit report. 
+5.14. The ACCC grants authorisation to all current and future Victorian electricity distribution 
+network service providers licensed pursuant to Part 2 Division 3 of the Electricity 
+Industry Act 2000 (Vic). 
+5.15. The ACCC grants authorisation in relation to Division 1 of Part IV of the Act, section 45 
+of the Act, and section 47 of the Act.  
+5.16. The ACCC has decided to grant authorisation AA1000668 for 10 years until 11 
+September 2034. 
+6. Date authorisation comes 
+into effect 
+6.1. This determination is made on 11 September 2024. If no application for review of the 
+determination is made to the Australian Competition Tribunal, it will come into force on 
+3 October 2024.  

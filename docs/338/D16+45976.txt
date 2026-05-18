@@ -1,0 +1,1889 @@
+  
+ 
+ 
+Determination 
+Applications for authorisation A91516 & A91517  
+ 
+lodged by 
+ 
+Australia Pacific LNG Pty Ltd, Queensland Curtis 
+LNG Project, and Gladstone LNG 
+ 
+in respect of 
+ 
+coordinating maintenance activity at their LNG 
+facilities on Curtis Island, Queensland. 
+ 
+Date: 14 April 2016 
+ 
+Authorisation numbers: A91516 & A91517 
+ 
+ 
+ 
+ 
+Commissioners:  
+Sims 
+Rickard 
+Schaper 
+Court 
+Featherstone 
+Keogh 
+Walker 
+
+
+Determination A91516 & A91517 
+i 
+Summary 
+The ACCC has granted conditional authorisation to Australia Pacific LNG Pty Ltd, 
+Gladstone LNG, and the Queensland Curtis LNG Project to coordinate the timing 
+and scheduling of maintenance events at their LNG facilities on Curtis Island. The 
+authorisation is subject to a condition requiring the Applicants to publish 
+information about scheduled maintenance which is disclosed between the 
+Applicants, and to ensure that information remains accurate.  
+The ACCC grants conditional authorisation until 6 May 2021. 
+Australia Pacific LNG Pty Ltd, Gladstone LNG, and the Queensland Curtis LNG Project 
+(the Applicants) are developing liquefied natural gas (LNG) facilities on Curtis Island, 
+near Gladstone, Queensland.  The Applicants’ facilities convert natural gas into LNG for 
+export. 
+The Applicants applied for authorisation to coordinate their maintenance scheduling, 
+and to share information about maintenance service providers they have engaged and 
+maintenance techniques they have used at their facilities. 
+Determination 
+The ACCC considers that the proposed conduct is likely to give rise to a number of 
+public benefits, particularly in relation to increasing the efficiency of undertaking LNG 
+maintenance and reducing the likelihood of major disruptions to domestic gas markets, 
+which could occur if multiple maintenance events at the Applicants’ facilities overlap. 
+Interested parties in the LNG maintenance industry and domestic gas markets were 
+generally supportive of coordinating maintenance scheduling.  However, significant 
+concerns were raised about the potential for the authorisation to create damaging 
+information asymmetries in domestic gas markets. 
+These concerns focused on the Applicants’ participation in domestic gas markets, 
+particularly the gas hub at Wallumbilla and the Brisbane Short-Term Trading Market.  
+When the Applicants’ facilities go offline (e.g. for maintenance), they may sell excess 
+gas in these domestic markets, sometimes in very large quantities.  Similarly, at the 
+conclusion of downtime, the Applicants may purchase gas from domestic markets when 
+ramping up LNG production.  These activities can drastically affect market prices. 
+Under the proposed conduct, the Applicants will gain knowledge of all planned LNG 
+facility downtime associated with maintenance, and will therefore know when domestic 
+markets may be affected by each Applicant’s activities.  This gives the Applicants the 
+ability to trade advantageously in these markets, to the detriment of non-LNG 
+participants. 
+The ACCC accepts that the proposed conduct gives rise to potentially significant 
+information asymmetry problems which are likely to generate significant competitive 
+detriments.  For this reason, the ACCC grants authorisation subject to a condition.  The 
+condition requires the Applicants to publicly disclose maintenance schedule information 
+that they have shared with one another, and to ensure that information remains 
+accurate.  This is intended to give all market participants access to information 
+regarding the maintenance scheduled at the Applicants’ facilities and therefore address 
+the competitive detriment arising from the conduct. 
+Subject to the condition of authorisation, the ACCC is satisfied that the proposed 
+conduct is likely to result in a public benefit that would outweigh the likely public 
+detriment. 
+The ACCC has granted authorisation for five years rather than the 20 years originally 
+sought by the Applicants, or the minimum of 10 years sought in their later submission. 
+
+
+Determination A91516 & A91517 
+ii 
+The ACCC maintains its view, expressed in the draft determination, that the applications 
+for authorisation are being considered at the outset of a new, large industry on 
+Australia’s east coast, which makes it difficult to be certain about future developments.  
+In this context, there is also uncertainty about the impact of the proposed conduct on 
+related markets.  The ACCC considers these factors are significant and make it 
+appropriate to conduct a review of the proposed conduct in the near future to ensure 
+the ACCC’s assessment of benefits and detriments remains accurate, and in order to 
+assess the effectiveness of the condition of authorisation. 
+ 
+ 
+ 
+
+
+Determination A91516 & A91517 
+iii 
+Contents 
+Summary .........................................................................................................i 
+Contents ........................................................................................................iii 
+The applications for authorisation ..............................................................1 
+The Applicants ............................................................................................................................ 1 
+The proposed conduct ............................................................................................................... 2 
+Background ...................................................................................................4 
+The Queensland LNG export industry ........................................................................................ 4 
+Interaction with domestic energy markets ................................................................................ 4 
+Consultation ..................................................................................................5 
+Submissions before draft determination ................................................................................... 5 
+The Applicants ................................................................................................................... 6 
+Interested parties .............................................................................................................. 7 
+The Applicants’ response ................................................................................................. 11 
+Submissions after draft determination .................................................................................... 12 
+ACCC assessment ......................................................................................13 
+Relevant areas of competition ................................................................................................. 13 
+Future with and without .......................................................................................................... 14 
+Public benefit ........................................................................................................................... 16 
+Reducing the costs and downtime associated with maintenance .................................. 16 
+Reducing inefficiencies arising from events of significant volatility in domestic gas 
+markets ............................................................................................................................ 17 
+Reducing the need to employ wasteful, last resort gas control techniques ................... 17 
+Reducing the negative impact of maintenance events on third parties and the local 
+community ....................................................................................................................... 18 
+Public detriment ....................................................................................................................... 19 
+Information asymmetry between the Applicants and participants in domestic gas 
+markets ............................................................................................................................ 19 
+Reducing competition for maintenance services ............................................................ 20 
+Potential to facilitate unauthorised coordination ........................................................... 21 
+Balance of public benefit and detriment ................................................................................. 21 
+Condition of authorisation ....................................................................................................... 22 
+Consultation on the condition ......................................................................................... 22 
+ACCC assessment of issues raised in submissions ........................................................... 26 
+Length of authorisation ............................................................................................................ 29 
+Determination ..............................................................................................31 
+The applications ....................................................................................................................... 31 
+The net public benefit test ....................................................................................................... 31 
+Conduct which the ACCC authorises ........................................................................................ 31 
+Interim authorisation ............................................................................................................... 33 
+Date the authorisation comes into effect ................................................................................ 33 
+Attachment A – Condition of authorisation ..............................................34 
+Attachment B – Public benefit tests in CCA .............................................36 
+ 
+
+
+Determination A91516 & A91517 
+1 
+The applications for authorisation 
+1. 
+On 15 October 2015 the Applicants, being: 
+(a) Australia Pacific LNG Pty Ltd (APLNG); 
+(b) Queensland Curtis LNG Project (QCLNG); and 
+(c) Gladstone LNG (GLNG) 
+lodged applications for authorisation1 (A91516 & A91517) with the ACCC.  
+2. 
+The Applicants are seeking authorisation to discuss, make and give effect to 
+arrangements regarding the sequencing and timing of scheduled maintenance 
+works, and associated shutdowns and outages, at each of their liquefied natural 
+gas (LNG) facilities on Curtis Island.  The Applicants are also seeking authorisation 
+to share information about maintenance techniques and relevant service providers 
+at each of their LNG facilities.  
+3. 
+Authorisation is sought for 20 years. 
+4. 
+At the time of lodgement, the Applicants also requested interim authorisation to 
+enable them to commence the proposed conduct while the ACCC is considering 
+the substantive application. 
+5. 
+On 18 February 2016, the ACCC issued a draft determination proposing to grant 
+authorisation for five years, subject to a condition that required the Applicants to 
+publicly disclose maintenance schedule information that they have shared with one 
+another. 
+6. 
+On the same date, the ACCC granted interim authorisation subject to the same 
+condition, in order to allow the Applicants to commence discussions about 
+maintenance activities in the second half of 2016. 
+The Applicants 
+7. 
+Each applicant is made up of a number of joint venture parties: 
+APLNG 
+QCLNG 
+GLNG 
+ 
+Australia Pacific LNG Pty 
+Ltd and its subsidiaries 
+(including Origin Energy) 
+ 
+ConocoPhillips Australia 
+Pty Ltd as downstream 
+operator 
+ 
+QGC Pty Ltd 
+ 
+QCLNG Operating 
+Company Pty Ltd 
+ 
+QCLNG Common 
+Facilities Company Pty 
+Ltd 
+ 
+Santos GLNG Pty Ltd 
+ 
+PAPL (Downstream) 
+Pty Limited (Petronas of 
+Malaysia)  
+ 
+Total GLNG Australia 
+ 
+KGLNG Liquefaction 
+                                                          
+1  Authorisation is a transparent process where the ACCC may grant protection from legal action for 
+conduct that might otherwise breach the Competition and Consumer Act 2010 (the CCA). Applicants 
+seek authorisation where they wish to engage in conduct which is at risk of breaching the CCA but 
+nonetheless consider there is an offsetting public benefit from the conduct. Detailed information about 
+the authorisation process is available in the ACCC’s Authorisation Guidelines at 
+www.accc.gov.au/publications/authorisation-guidelines-2013  
+
+
+Determination A91516 & A91517 
+2 
+ 
+SINOPEC  
+ 
+QCLNG Train 1 UJV 
+Manager Pty Ltd 
+ 
+QGC Train 1 Pty Ltd 
+ 
+QCLNG Train 2 UJV 
+Manager Pty Ltd 
+ 
+QCLNG Train 2 Pty Ltd 
+ 
+Walloons Coal Seam 
+Gas Company Pty Ltd 
+ 
+QGC Train 1 Tolling Pty 
+Ltd 
+ 
+QGC Train 2 Tolling Pty 
+Ltd 
+ 
+QGC Train 2 Tolling 
+No. 2 Pty Ltd 
+ 
+CNOOC QCLNG Pty 
+Ltd 
+ 
+CNOOC QCLNG 
+Tolling Pty Ltd 
+ 
+Tokyo Gas QCLNG Pty 
+Ltd 
+Pty Ltd (KOGAS of Sth 
+Korea)  
+ 
+8. 
+The Applicants are each developing LNG facilities on Curtis Island at Gladstone, 
+Queensland.  Each facility will have two LNG ‘trains’,2 meaning a total of six trains 
+will eventually be operational.  Currently:  
+ 
+QCLNG is operating two trains at full capacity 
+ 
+GLNG is operating one train at full capacity 
+ 
+APLNG is in the initial phases of production with its first train. 
+9. 
+GLNG expects its second train to commence production in Q2 2016 (and take 
+some time to reach a steady production state), and APLNG expects to commence 
+production from its second train in mid-2016. 
+10. Under the proposed conduct, the Applicants will seek to minimise instances where 
+more than one LNG train is down at any given time. 
+The proposed conduct 
+11. The Applicants wish to discuss, make and give effect to arrangements regarding 
+the sequencing and timing of scheduled maintenance works, and associated 
+shutdowns and outages, at each of their LNG facilities, in order to limit the extent to 
+which scheduled maintenance works occur concurrently at the LNG facilities. 
+12. Specifically, the Applicants seek authorisation to engage in the following conduct 
+(the proposed conduct): 
+                                                          
+2  Each train is an independent LNG production facility.  The trains take raw gas, remove impurities, and 
+then send the gas through multiple refrigeration processes to remove heat and increase density.  
+At -161 degrees centigrade, the gas transforms into liquid, which can be more easily transported 
+
+
+Determination A91516 & A91517 
+3 
+a. To make and give effect to arrangements or understandings among the 
+Applicants regarding the sequencing and timing of the conduct of 
+scheduled maintenance at the LNG facilities, including the sequencing 
+and timing of shutdowns and partial plant outages associated with such 
+maintenance by: 
+i. Identifying the maintenance requirements for each of the LNG 
+facilities, including the scope and expected duration of 
+maintenance campaigns and any shutdowns or partial plant 
+outages associated with those maintenance campaigns 
+ii. Classifying maintenance campaigns (e.g. major and minor) 
+iii. Working to identify optimal maintenance windows having regard 
+to factors such as climate, safety considerations and local 
+resource constraints 
+iv. Scheduling maintenance in such a way as to minimise contractor 
+mobilisation and demobilisation 
+v. Developing a process to: 
+A. Nominate preferred dates for planned maintenance 
+B. Negotiate and agree the proposed dates for planned 
+maintenance at each of the LNG facilities 
+C. Inform one another of ad hoc unplanned maintenance 
+requirements 
+D. Consult about variations to any maintenance dates 
+E. Resolve conflicts where maintenance dates overlap 
+F. Prepare and agree a schedule recording the planned 
+maintenance dates for each LNG facility. 
+b. To exchange information for the purpose of making and giving effect to 
+the arrangements and understandings referred to in paragraph (a) – 
+including information about: 
+i. Maintenance techniques and operational processes, including 
+personnel requirements, specialist equipment and the use, 
+storage, and transport and disposal of hazardous chemicals 
+ii. Potential resource constraints associated with particular 
+shutdown windows (e.g. accommodation) and discussing 
+mitigation options 
+iii. Disclosing the names of the maintenance contractors who have 
+been appointed by each of the Applicants to perform the relevant 
+LNG facility maintenance, subject to applicable third party 
+confidentiality restrictions. 
+13. The Applicants submit that the proposed conduct is necessary because 
+maintenance at LNG facilities is highly complicated and costly, and there are a 
+
+
+Determination A91516 & A91517 
+4 
+limited number of maintenance service providers available to undertake such 
+maintenance.  The Applicants submit that the proposed conduct will allow them to 
+avoid maintenance clashes and therefore minimise LNG train downtimes due to 
+scheduled maintenance.  
+14. The Applicants seek authorisation for a period of 20 years. 
+Background 
+The Queensland LNG export industry 
+15. The Applicants’ LNG facilities on Curtis Island represent a new export industry for 
+Queensland.  The facilities take gas principally extracted from coal seams in the 
+Surat and Bowen basins, transport it to Curtis Island via a series of pipelines, and 
+then convert it into LNG via an LNG train.  From Curtis Island, the LNG is loaded 
+onto ships and exported. 
+16. The Applicants’ LNG facilities are currently the only LNG export facilities on 
+Australia’s east coast. 
+17. The LNG export industry being developed on Curtis Island is considerably larger 
+than the existing gas industry on Australia’s east coast.  According to data obtained 
+from the AEMC, daily gas demand at the Applicants’ facilities will total close to 
+4500 TJ once they are complete.  The average daily demand across the rest of the 
+east coast of Australia is around 2000 TJ.3  
+18. The ACCC understands that at current operation levels, daily gas demand at the 
+Applicants’ facilities already exceeds daily gas demand for the rest of the east 
+coast. 
+Interaction with domestic energy markets 
+19. The Applicants’ LNG production facilities at Curtis Island are the final step of a 
+supply chain that starts with coal seam gas wells in the Surat and Bowen basins 
+and ends in LNG being exported via ships.  Each of the Applicants is largely 
+vertically integrated throughout this supply chain; each applicant owns the 
+upstream coal seam gas wells, much of the relevant gas transportation 
+infrastructure, the LNG production trains, storage tanks, and export facilities.   
+20. The Applicants can also buy and sell gas in domestic gas markets and in bilateral 
+private purchase/supply contracts with other domestic gas providers/acquirers.  
+While domestic trading is not the primary focus of the projects, the Applicants may 
+participate in domestic gas deals to acquire gas for export or to sell excess gas 
+that cannot be processed or stored at their facilities. 
+21. The Applicants can have significant impacts on domestic markets because of their 
+large production capacity relative to the rest of the market.  If an Applicant decides 
+to sell excess gas in domestic markets, this may result in dramatic price reductions.  
+                                                          
+3  Taken from Figure 3.4 from the AEMC’s East Coast Wholesale Gas Markets and Pipelines 
+Framework Review, Stage 1 Final Report.  Available at 
+http://www.aemc.gov.au/getattachment/d7fd10cc-5b7c-431b-b486-f7cef0bbe023/Stage-
+1-Final-Report.aspx 
+
+
+Determination A91516 & A91517 
+5 
+Similarly, the Applicants can significantly increase the market price for gas if they 
+need to acquire gas to make up for short-falls from their own gas wells. 
+22. The Applicants may choose to sell excess gas in domestic markets during 
+maintenance events.  Maintenance typically involves taking an LNG train offline (or 
+reducing its capacity), and if gas flowing to the LNG train cannot be slowed or 
+stored, the gas may be redirected to domestic markets for sale.   
+23. The Applicants may also choose to acquire gas from domestic markets at the 
+conclusion of a maintenance event.  Acquiring gas from nearby markets can assist 
+the LNG train return to peak production quickly. 
+24. The domestic markets in which the Applicants are most likely to participate are 
+nearby gas trading markets such as the Wallumbilla Gas Hub (Wallumbilla) and 
+Brisbane Short-Term Trading Market (Brisbane STTM).   
+25. However, other gas trading markets across the east coast may also be impacted.  
+For example, if the Applicants direct excess gas into Wallumbilla, the low prices 
+there may induce gas to be purchased and transferred to other east coast markets 
+in NSW, Victoria, and South Australia.  Similarly, large changes to supply or 
+demand at Wallumbilla or the Brisbane STTM can impact the National Electricity 
+Market as the price of gas in these markets affects the cost of producing electricity 
+in gas-fired generators. 
+26. As noted above, each of the Applicants is comprised of a number of joint venture 
+parties. Some of these joint venture parties also participate in domestic gas 
+markets:  For example, Santos (GLNG) participates in gas markets across the east 
+coast; Total Gas (GLNG) participates at Wallumbilla; and Origin Energy (APLNG) 
+participates in gas markets across the east coast.  Origin Energy also owns a 
+significant amount of electricity generation (both coal and gas-fired) across the east 
+coast. 
+Consultation 
+27. The ACCC tests the claims made by an applicant in support of its application for 
+authorisation through an open and transparent public consultation process. 
+28. The ACCC invited submissions from a range of potentially interested parties 
+including LNG train maintenance service providers, participants in domestic energy 
+markets, and relevant state and federal government and regulatory bodies.4 
+Submissions before draft determination 
+29. The ACCC received seven submissions on the applications from interested parties, 
+comprising: 
+a. two maintenance service providers supporting the proposed conduct 
+b. five participants in domestic energy trading markets.  Four of these 
+participants broadly support the proposed conduct but raise concerns 
+                                                          
+4  A list of the parties consulted and the public submissions received is available from the ACCC’s public 
+register www.accc.gov.au/authorisationsregister. 
+
+
+Determination A91516 & A91517 
+6 
+about the potential for information asymmetries resulting from the 
+conduct to provide a trading advantage to the Applicants.  The fifth 
+shares these concerns and considers the proposed conduct 
+unnecessary.  
+The Applicants 
+30. The Applicants submit that the proposed conduct will result in a number of public 
+benefits.  In particular: 
+a. Ensuring access to the limited supply of skilled labour and specialist 
+equipment is achieved with minimal delays and at efficient cost by 
+avoiding situations where multiple LNG trains require the use of these 
+limited labour and equipment resources at the same time, and reducing 
+the need for these resources to make multiple trips to Gladstone.   
+b. Minimising the impact on local infrastructure and communities by 
+minimising the amount of maintenance labour and equipment at and 
+around the facilities at any one time.  The Applicants submit that a major 
+shutdown and maintenance program involves around 600 additional 
+workers at Gladstone and significant equipment mobilisation, and that 
+multiple simultaneous maintenance events could overwhelm local 
+services such as accommodation and barge/ferry operators. 
+c. Minimising the risk to health and safety during maintenance events.  The 
+Applicants submit that maintenance events are intense periods of 
+around-the-clock activity by hundreds of workers, and involve many 
+dangerous tasks (such as chemical treatments and heavy/high cargo 
+lifts).  The Applicants submit that concurrent maintenance events at 
+Gladstone would increase the likelihood of health or safety incidents, and 
+would stretch emergency resources. 
+d. Efficient management of coal seam gas resources.  The Applicants 
+submit that the flow of gas from coal seam gas wells is more difficult to 
+control than from conventional gas sources, and that reducing the flow 
+from a well is a last resort as the well can be damaged in the process 
+and may not return to a regular flow (or may become ‘shut-in’ 
+completely).  The Applicants submit that simultaneous maintenance 
+events could result in significant quantities of excess gas being extracted 
+from wells, which would require the use of inefficient control methods 
+such as flaring or reducing the flow from wells. 
+e. Allowing for a more sustainable local workforce by spreading out 
+maintenance tasks, thereby reducing the need for costly fly-in/fly-out 
+workforces, and providing employment and business opportunities for 
+the communities in and around Gladstone. 
+31. The Applicants submit that no anti-competitive detriment will arise from the 
+proposed conduct. 
+32. The Applicants submit that the proposed conduct will not reduce overall demand 
+for maintenance services, and so will not reduce business or employment 
+opportunities for maintenance service providers.  The Applicants note that the 
+proposed conduct does not include joint purchasing by the Applicants, and so will 
+
+
+Determination A91516 & A91517 
+7 
+not restrict the number of maintenance service providers competing to supply 
+services to the Applicants. 
+33. The Applicants also submit that the global market for LNG into which they export is 
+highly competitive and so ensures that they are incentivised to only undertake 
+necessary and efficient maintenance.  The Applicants submit that their contracts 
+with overseas buyers are generally long term (lasting up to 20 years), which 
+minimises their incentive to strategically undertake maintenance to reduce supply 
+or otherwise distort the market. 
+Interested parties 
+Maintenance service providers 
+34. The ACCC contacted 40 maintenance services providers who either already have 
+maintenance service contracts in place with one of the Applicants, or may be 
+interested in providing maintenance services to the Applicants in the future. 
+35. The ACCC received two submissions from providers of maintenance services for 
+LNG facilities:  SVT Engineers and Monadelphous. 
+36. SVT Engineers are oil and gas engineering and safety specialists.  SVT Engineers 
+does not have any concerns about the proposed conduct. 
+37. Monadelphous provides specialist LNG facility shutdown and maintenance 
+services, including the planning, management, supervision and execution of major 
+and minor shutdowns.  Monadelphous currently has a maintenance services 
+contract with QCLNG and operates two workshops at Gladstone to assist with 
+maintenance needs. 
+38. Monadelphous supports the proposed conduct.  Monadelphous submits that the 
+proposed conduct will allow for: 
+a. More efficient utilisation of labour and equipment by reducing the cost of 
+mobilisation and demobilisation, and maximising the use of the preferred 
+seasonal shutdown windows.  Monadelphous submits that coordination 
+will allow service providers such as itself to more confidently invest in 
+capital for longer-term engagement (rather than scrambling to meet 
+occasional peaks in demand for maintenance services). 
+b. More attractive employment opportunities for the specialist labour 
+required to undertake LNG maintenance.  Coordinating will allow for the 
+work to be spread out and well-timed, making it a more attractive 
+proposal to prospective contractors.  Monadelphous also submits that 
+coordination will provide more opportunities to up-skill local labour, 
+further reducing maintenance costs in the long run. 
+c. Better utilisation of local support infrastructure and services.  Shutdowns 
+require the use of local accommodation and transport, which will struggle 
+to meet the needs of concurrent shutdowns at the facilities.  Coordinated 
+shutdowns will provide greater opportunities for local businesses. 
+
+
+Determination A91516 & A91517 
+8 
+Participants in domestic energy markets 
+39. The ACCC contacted 18 participants in domestic gas markets, focusing on 
+participants at Wallumbilla and the Brisbane STTM. 
+40. Origin Energy, ERM Power, Stanwell, EnergyAustralia, and the Energy Supply 
+Association of Australia (which represents 34 electricity and downstream gas 
+businesses) made submissions.  
+Origin 
+41. Origin Energy (Origin) advises that it holds a 37.5 per cent share of the APLNG 
+joint venture but that both Origin and APLNG participate in domestic gas markets 
+and are therefore competitors as well. 
+42. Origin submits that the need for authorisation to discuss maintenance schedules 
+amongst the Applicants could be negated through the public reporting of any 
+planned maintenance. 
+43. Origin notes that the Australian Energy Market Commission’s (AEMC) 4 December 
+2015 draft report5 recommends the Applicants should be required to report their 
+facilities’ short and medium-term capacity outlook and material intra-day changes 
+in capacity (detailed at paragraph 92).  Origin submits that this approach would be 
+consistent with the requirements imposed on participants in the National Electricity 
+Market (NEM).  Origin submits that the increased transparency in the NEM from 
+public disclosure of market sensitive information has proved effective in informing 
+decisions regarding the scheduling of power station maintenance and transmission 
+outages.  Origin submits that a similar approach to market information could be 
+adopted for the Applicants’ facilities. 
+44. Origin submits that the ACCC should work with the AEMC and the Australian 
+Energy Market Operator (AEMO) to establish a requirement for the public 
+disclosure of maintenance information. 
+Stanwell 
+45. Stanwell participates in gas trading markets and operates two gas-fired power 
+stations in Queensland. 
+46. Stanwell submits that maintenance events at the LNG facilities often result in 
+excess gas being redirected to domestic trading markets, which can impact the 
+wholesale price of gas.  Stanwell submits that the Applicants also have supply 
+arrangements with some Queensland gas-fired electricity generators and therefore, 
+maintenance events can impact the electricity market (i.e. the NEM) as well. 
+47. Stanwell provides an example of the impact of an unexpected shutdown at 
+QCLNG’s facility on 14 August 2015.  Stanwell submits that excess gas from 
+QCLNG’s facility was sold at the Brisbane STTM and caused prices to fall from 
+around $4.00 to $0.55 per gigajoule.  Stanwell also submits that a gas-fired 
+electricity generator at Oakey Power Station that is usually only used for peak 
+demand was run consistently for the two days following the unexpected downtime.  
+                                                          
+5  Available at http://www.aemc.gov.au/Markets-Reviews-Advice/East-Coast-Wholesale-
+Gas-Market-and-Pipeline-Frame 
+
+
+Determination A91516 & A91517 
+9 
+This shift in generation displaced generation from other sources (e.g. coal fired 
+stations) over the two days. 
+48. Stanwell supports granting authorisation provided that market sensitive scheduled 
+and unscheduled maintenance information is disclosed to all market participants.  
+In particular, Stanwell submits: 
+a. Discussions regarding the scheduling of maintenance should occur in 
+strict confidence with strong information barriers protecting the 
+information shared between facilities with the rest of the facility’s 
+organisation (including the trading team) while discussions are ongoing. 
+b. Best estimate maintenance information must be published as soon as 
+possible, ideally through the AEMO’s Gas Bulletin Board.  The facilities 
+must adhere to a strict trading halt until the information is made public. 
+c. Any changes to the maintenance schedules must be communicated as 
+soon as possible, including unscheduled maintenance activities. 
+49. Stanwell also submits that the information published must contain: 
+a. the name of the facility 
+b. the volume of gas reduction 
+c. the start and end date of the shutdown. 
+50. Stanwell submits that this level of information disclosure would bring a similar level 
+of transparency to that required by participants in the NEM.  Stanwell also submits 
+that requiring this level of information disclosure would align with the current reform 
+agenda in this industry, noting the current review being undertaken by the AEMC. 
+ERM Power 
+51. ERM Power (ERM) operates gas-fired electricity generators in Western Australia 
+and Queensland, and retails gas to industrial users. 
+52. ERM submits that the applications are reasonable but that the Applicants’ 
+maintenance schedules should be made public.  ERM submits that excess gas 
+from one of the Applicants’ facilities during a maintenance event may be sold in 
+domestic markets, which can have significant impacts on price. 
+53. ERM submits that any information that affects price in these trading markets should 
+be made available to all trading participants.  ERM submits that the alternative is a 
+situation in which some parties have ‘inside information’ that they can use to trade 
+advantageously. 
+54. ERM submits that failure to make the maintenance information public would 
+undermine non-LNG participants’ ability to make informed and timely operational 
+and commercial decisions, and would increase their exposure to risk.  ERM 
+submits that, over time, confidence would be eroded and trading would reduce, 
+
+
+Determination A91516 & A91517 
+10 
+thereby reducing market liquidity and efficiency.  ERM submits this would be 
+inconsistent with COAG’s National Gas Objective.6 
+55. ERM submits that authorisation should be granted subject to: 
+a. LNG participants being made to report all scheduled and unscheduled 
+maintenance on the AEMO’s Gas Bulletin Board. 
+b. The information disclosed should include the time and duration of 
+maintenance events and impacts on the relevant facility’s capacity. 
+Energy Supply Association of Australia 
+56. The Energy Supply Association of Australia (ESAA) describes itself as the peak 
+industry body for the stationary energy section in Australia.  The ESAA represents 
+the policy position of the Chief Executives of 34 electricity and downstream natural 
+gas businesses. 
+57. The ESAA submits that there are clear operational efficiencies that can be derived 
+from the proposed conduct.  However, the ESAA submits that the Applicants’ size 
+compared to the domestic market means that downtime at the Applicants’ facilities 
+can have significant impacts on domestic markets if excess gas from the LNG 
+facilities is redirected to trading markets.  As an example, the ESAA submits that 
+on 1 November 2014, the Brisbane STTM suddenly dropped to a record low price 
+of $0.35 per gigajoule when QCLNG directed excess gas there. 
+58. The ESAA submits that, by coordinating downtime at the LNG facilities, the 
+proposed conduct will avert the most significant market distortions (i.e. will reduce 
+the potential for multiple facilities to be offline simultaneously, during which very 
+significant quantities of gas could flood domestic markets). 
+59. However, the ESAA also submits that the maintenance schedule information is 
+market sensitive and therefore should be published for all market participants to 
+consider when making trading and operational decisions.  Like Stanwell, the ESAA 
+considers that the following information should be included for disclosure:  
+a. the name of the facility 
+b. the volume of gas reduction 
+c. the start and end date of the shutdown. 
+                                                          
+6  The National Gas Objective as set out in Part 3 Division 1 of the National Gas Law is to promote 
+efficient investment in, and efficient operation and use of, natural gas services for the long-
+term interests of consumers of natural gas with respect to price, quality, safety, reliability and 
+security of supply of natural gas.  ERM also quotes the COAG Energy Council’s vision for the 
+establishment of a liquid wholesale gas market that provides market signals for investment 
+and supply, where responses to those signals are facilitated by a supportive investment and 
+regulatory environment, where trade is focused at a point that best serves the needs of 
+participants, where an efficient reference price is established, and producers, consumers and 
+trading markets are connected to infrastructure that enables participants the opportunity to 
+readily trade between locations and arbitrage trading opportunities.  The second quote is 
+taken from:  https://scer.govspace.gov.au/files/2014/05/COAG-Energy-Council-
+Communique-11-Dec-2014-FINAL2.pdf  
+
+
+Determination A91516 & A91517 
+11 
+60. The ESAA submits that, without this information, non-LNG participants will be 
+disadvantaged when trading gas and confidence in domestic markets will be 
+eroded. 
+61. The ESAA identifies the AEMO’s Gas Bulletin Board as the appropriate place for 
+the information to be disclosed. 
+EnergyAustralia 
+62. EnergyAustralia is a major energy trader, retailer, and generator across Australia’s 
+eastern states as well as in South Australia. 
+63. EnergyAustralia submits that there are efficiencies to be gained by the Applicants 
+sharing information on maintenance schedules.  However, EnergyAustralia submits 
+that the proposed conduct will result in the Applicants having information not 
+available to domestic markets that materially affects prices in those markets. 
+64. EnergyAustralia submits that outages at the Applicants’ facilities can create 
+significant volatility in market prices, and that without public disclosure of 
+maintenance events at the facilities, non-LNG participants in trading markets will 
+be disadvantaged, and confidence in these markets will be decreased. 
+The Applicants’ response 
+65. The Applicants lodged two submissions responding to the submissions from 
+domestic trading market participants.7  
+66. The Applicants submit that many of the concerns raised by market participants are 
+not relevant to the proposed conduct.  They note that the proposed conduct does 
+not involve the Applicants exchanging information or coordinating in relation to:  
+a. the production of gas (e.g. production volumes, production scheduling or 
+capacity or maintenance of upstream gas infrastructure) 
+b. arrangements or contracts for the supply, storage, consumption, 
+diversion or flaring of gas 
+c. any of the Applicants’ gas positions (e.g. whether or when they may seek 
+to acquire or sell gas, or have already contracted to acquire or supply 
+gas) 
+d. the identity of any customers to whom they may supply gas, and the 
+timing, volumes or prices for those supply commitments. 
+67. The Applicants submit that the proposed conduct is confined to discussing and 
+agreeing maintenance scheduling and timing. 
+68. The Applicants also submit that the proposed conduct will not generate a 
+significant increase in private information held by the Applicants.  They note that 
+without authorisation, each of the Applicants would likely become aware of each 
+other’s maintenance schedules from discussions with key maintenance service 
+                                                          
+7  The Applicants lodged a joint submission and QGC (one of the parties behind QCLNG) made a 
+separate submission. 
+
+
+Determination A91516 & A91517 
+12 
+providers about their availability, observing activity on Curtis Island, and private 
+approaches from other Applicants offering to supply gas for certain periods. 
+69. Similarly, the Applicants note that they already individually publish their short-term 
+(seven day) forecast for facility throughput and pipeline capacity on AEMO’s Gas 
+Bulletin Board, so the market will have at least seven days’ notice of facility 
+downtimes.  They also note that the submissions regarding the impact of 
+unexpected downtimes are not relevant as those events are, by definition, 
+unexpected and could not be published in advance in any scenario. 
+70. The Applicants also submit that they each have numerous options for managing 
+gas flows and selling excess gas, including: 
+a. reducing gas flow from production sites where applicable  
+b. utilising gas storage or diversion options 
+c. bilateral contracts with other gas users (including the other LNG 
+facilities).   
+d. flaring gas. 
+71. The Applicants submit that because of these various options, it is unlikely any one 
+maintenance event will have a predictable impact on domestic markets.  They also 
+submit that it is unlikely that the proposed conduct will allow any of the Applicants 
+to be certain of gas flow changes resulting from any one maintenance event, 
+thereby reducing the value of the information they gain via the proposed conduct. 
+72. The Applicants also submit that the concerns raised in submissions regarding price 
+impacts on the domestic market also apply to the future without the authorisation.  
+The Applicants submit that, absent authorisation, there is an increased possibility 
+that multiple maintenance events would occur simultaneously, and that such 
+events would be likely to have significant impacts on domestic markets. 
+73. Finally, the Applicants submit that the ongoing AEMC review of east coast gas 
+markets is considering the information asymmetry and transparency issues in 
+detail, and that the concerns raised by interested parties are better dealt with in the 
+AEMC’s process.  The Applicants submit that, should the ACCC consider imposing 
+conditions on the authorisation, those conditions should be restricted to the 
+relevant conduct and not the broader informational issues being raised in 
+submissions.  
+Submissions after draft determination 
+74. The ACCC received five submissions on its draft determination: 
+a. Submissions from EnergyAustralia, ERM Power, and Stanwell, who 
+raised concerns that the proposed condition of authorisation is too 
+narrow. 
+b. A response from the Applicants regarding the concerns raised by 
+EnergyAustralia, ERM Power, and Stanwell. 
+c. A separate submission from the Applicants requesting a longer period of 
+authorisation. 
+
+
+Determination A91516 & A91517 
+13 
+75. The three submissions from participants in domestic gas markets are broadly 
+supportive of the ACCC’s draft determination, which proposed to grant conditional 
+authorisation. 
+76. However, the submissions raise concerns about the scope and efficacy of the 
+proposed condition of authorisation.  These concerns, and the Applicants’ 
+response to them, are considered below in the ‘Condition of authorisation’ section. 
+77. The Applicants’ submission requesting a longer period of authorisation makes a 
+number of arguments for the length of authorisation to be increased from the five 
+years proposed in the draft determination to 10 years.  These arguments are 
+considered below in the ‘Length of authorisation’ section. 
+ACCC assessment 
+78. The ACCC’s assessment of the proposed conduct is carried out in accordance with 
+the relevant net public benefit tests8 contained in the Competition and Consumer 
+Act 2010 (Cth) (the CCA). In broad terms, the ACCC may grant authorisation if it is 
+satisfied that the likely benefit to the public from the proposed conduct would 
+outweigh the likely detriment to the public, including from any lessening of 
+competition. 
+79. In undertaking its assessment, the ACCC has had regard to all submissions 
+received, including confidential submissions. 
+Relevant areas of competition 
+80. The ACCC considers that the precise definition of the relevant areas of competition 
+is not required for assessing the Applicants’ proposed conduct.  The ACCC can 
+consider the areas of competition in a broad sense when assessing any public 
+benefits or detriments likely to arise from the proposed conduct. 
+81. The ACCC has assessed the applications for authorisation in the context of the 
+following areas of competition: 
+a. LNG facility maintenance services in Australia.  These services are 
+supplied by a range of Australian and international specialists, and 
+utilised by LNG producers in Western Australia, the Northern Territory, 
+and Gladstone; and may be utilised by future LNG production projects 
+during the period of authorisation. 
+b. Various markets for inputs to the supply of maintenance services in 
+Australia, including transport and accommodation services. 
+c. The wholesale supply of natural gas (domestic and export) on the east 
+coast of Australia.  
+d. Industries on the east coast of Australia for which wholesale gas is an 
+input to production, including gas-fired electricity generation and retail 
+gas supply.  
+                                                          
+8  Subsections 90(5A), 90(5B), 90(6), 90(7), 90(8). 
+
+
+Determination A91516 & A91517 
+14 
+Future with and without 
+82. To assist in its assessment of the proposed conduct against the authorisation tests, 
+the ACCC compares the benefits and detriments likely to arise in the future with 
+the conduct for which authorisation is sought against those in the future without the 
+conduct the subject of the authorisation.  
+83. The LNG export industry in Queensland is in its infancy, and is likely to develop 
+significantly in coming years.  Therefore, there is no ‘status quo’ that the proposed 
+conduct can be compared with.   
+84. None of the Applicants’ facilities has undertaken a major maintenance event yet 
+but maintenance events are likely to be scheduled at some of the facilities for the 
+second half of 2016. 
+85. Under the proposed conduct, the Applicants will coordinate on the scheduling of 
+maintenance events.  They will also exchange information about contractors they 
+have engaged and maintenance techniques they have employed. 
+86. In the future without the proposed conduct, it is likely that each applicant would 
+schedule their own maintenance individually.  It is unclear to what degree this 
+situation would be likely to result in overlapping maintenance events; the 
+Applicants have submitted that they have some ability to infer each other’s 
+maintenance events from: 
+a. discussions with maintenance service providers about their availability 
+b. observing preparatory activity on Curtis Island 
+c. observing previous maintenance events and projecting likely future 
+maintenance times 
+d. bilateral approaches from other Applicants offering to supply gas for 
+discreet periods of time (i.e. when their facilities are offline for 
+maintenance).9 
+87. These factors may reduce the potential for maintenance events to overlap in the 
+future without the proposed conduct.  However, these inferences are unlikely to be 
+as effective as the proposed conduct in coordinating a schedule of maintenance, 
+and therefore the risk of overlapping maintenance events would still be present. 
+88. If the risk of overlapping maintenance events is large (or the cost of overlaps 
+occurring is high), each of the Applicants may unilaterally opt to publicly disclose 
+their maintenance schedule.  This is suggested as an alternative to the proposed 
+conduct by Origin Energy (a part-owner of APLNG).   
+89. However, this may not be a stable arrangement; for example, if two of the 
+Applicants unilaterally decided to publish their maintenance schedule, the third 
+would have little incentive to publish theirs.  
+90. Furthermore, while unilateral publishing of each Applicant’s maintenance schedule 
+may help identify overlaps, without authorisation the Applicants may not be able to 
+                                                          
+9  See QGC submission 30 November 2015 
+
+
+Determination A91516 & A91517 
+15 
+discuss among themselves the best way to change dates so that overlaps are 
+removed.  Without coordination, there may be additional effort and expense in 
+changing the timing of maintenance once it becomes known that there are 
+overlapping schedules. 
+91. Finally, the AEMC is currently undertaking a significant review of Australia’s east 
+coast gas markets—the East Coast Wholesale Gas Markets and Pipelines 
+Framework Review.  On 4 December 2015, the AEMC released a draft of its Stage 
+2 report that included a number of recommendations to expand the information the 
+LNG facilities are required to publicly disclose.10   
+92. Specifically, the AEMC is recommending that the Applicants disclose: 
+a. the nameplate capacity of their facilities 
+b. a daily, seven day forecast, of the expected capacity of each of their 
+facilities 
+c. any changes to the expected capacity of their facilities in the following 
+two years, including the timing and impact of planned activities that may 
+reduce or increase the daily capacity of the facility relative to its normal 
+capacity.  This information may include: 
+i. the expected start and end dates of activities expected to affect 
+daily capacity 
+ii. a description of the relevant activity 
+iii. the expected daily capacity of the facility during that period 
+d. any material intra-day change in capacity for each facility. 
+93. If adopted, these recommendations would require the Applicants to disclose any 
+maintenance events scheduled in the next two years, which means they would be 
+able to identify overlaps with one another.  However, as noted above, the 
+Applicants would not be authorised to discuss their schedules in order to resolve 
+overlaps.  Accordingly, while the AEMC’s recommendations would result in the 
+Applicants knowing each other’s future maintenance plans, the Applicants’ ability to 
+address those overlaps would be limited. 
+94. It is also unclear if and when the AEMC’s recommendations will be adopted.  The 
+AEMC is currently consulting on the draft Stage 2 report and will release a final 
+report in May 2016.  For the recommendations to be adopted, they will have to be 
+included in the AEMC’s final report.  The final report is provided to the Council of 
+Australian Governments (COAG), which will decide whether to action the report’s 
+recommendations.  If COAG chooses to support the recommendations regarding 
+the Applicants’ facilities, a number of changes to relevant legislation and rules 
+would then need to be made.  The ACCC understands that this process is unlikely 
+to be completed in 2016. 
+95. Therefore, the likely future without the authorisation involves the Applicants having 
+some insight into each other’s maintenance schedules at some point prior to the 
+                                                          
+10 Available at http://www.aemc.gov.au/Markets-Reviews-Advice/East-Coast-Wholesale-
+Gas-Market-and-Pipeline-Frame 
+
+
+Determination A91516 & A91517 
+16 
+maintenance activity, but not with the accuracy or confidence (or in sufficient time 
+to avoid concurrent scheduling) provided by the proposed conduct—at least in the 
+short term. 
+96. The likely future without the authorisation does not involve the Applicants 
+discussing their schedules, even if they are able to ascertain that there are 
+overlaps.  It may still be possible to avoid these overlaps; clashes may be resolved 
+through relevant third parties that want to avoid simultaneous maintenance events 
+as well (e.g. key maintenance service providers), but this is unlikely to be as 
+effective or efficient in resolving overlaps as the proposed conduct (and may raise 
+concerns under the CCA). 
+97. Finally, the likely future without the authorisation does not involve the Applicants 
+sharing information about contractors they have engaged and maintenance 
+techniques they have employed.  The Applicants may be able to obtain some of 
+this information through other channels (e.g. discussions with maintenance service 
+providers), but these channels are unlikely to be as effective as the proposed 
+conduct in disseminating relevant maintenance information between the 
+Applicants. 
+Public benefit 
+98. The CCA does not define what constitutes a public benefit and the ACCC adopts a 
+broad approach. This is consistent with the Tribunal which has stated that the term 
+should be given its widest possible meaning, and includes: 
+…anything of value to the community generally, any contribution to the aims 
+pursued by society including as one of its principal elements … the achievement of 
+the economic goals of efficiency and progress.11 
+99. The ACCC’s assessment of the likely public benefits from the proposed conduct 
+follows. 
+Reducing the costs and downtime associated with maintenance 
+100. Coordination between the Applicants will reduce the likelihood that multiple LNG 
+trains are offline simultaneously.  This reduces the potential for key maintenance 
+service providers to be waylaid at other facilities, and therefore is likely to reduce 
+the downtime associated with maintenance at the Applicants’ facilities.  
+101. The proposed conduct may also allow for LNG facility maintenance services to be 
+acquired at lower cost.  Many key maintenance service providers will need to travel 
+(potentially from overseas) to service the Applicants. Coordination between the 
+Applicants may allow them to schedule a sequence of maintenance events at 
+Curtis Island that lowers travel costs and therefore reduces overall maintenance 
+costs. 
+102. Similarly, it may be more feasible for maintenance service providers to establish a 
+dedicated local labour force at Gladstone if the work is sequenced rather than 
+coinciding.  A local labour force would further reduce mobilisation and 
+demobilisation costs for the Applicants, and may also reduce the need to procure 
+ancillary services such as temporary accommodation.  
+                                                          
+11  Queensland Co-operative Milling Association Ltd (1976) ATPR 40-012 at 17,242; cited with approval in 
+Re 7-Eleven Stores (1994) ATPR 41-357 at 42,677. 
+
+
+Determination A91516 & A91517 
+17 
+103. By coordinating the scheduling of maintenance events at Curtis Island, the 
+proposed conduct is likely to facilitate shorter, more efficient maintenance events at 
+each Applicant’s facilities. 
+Reducing inefficiencies arising from events of significant volatility in 
+domestic gas markets 
+104. As noted by the Applicants and submissions from participants in domestic energy 
+markets, one of the gas management options available to Applicants during a 
+maintenance event is selling excess gas in domestic markets.  In particular, the 
+Brisbane STTM and Wallumbilla markets are physically connected to the 
+Applicants’ LNG facilities at Curtis Island, as well as their CSG wells in the Surat 
+and Bowen basins. 
+105. As detailed at paragraph 17, the daily volume of gas flowing to Curtis Island is 
+significantly larger than the daily gas used by the rest of Australia’s eastern states.  
+Accordingly, the Applicants can have significant impacts on the volume of gas 
+supplied to domestic trading markets, which can cause drastic changes to market 
+prices. 
+106. Exposure to this volatility impacts the operational decisions of market participants.  
+For example, an electricity generator with both coal- and gas-fired stations needs 
+to regularly select its optimal generation mix.  Significant changes in price can 
+result in these operational decisions becoming inefficient, which reduces the 
+affected market participants’ ability to minimise costs and compete effectively.  If 
+these events pose significant operational risk to market participants, they may 
+decide to invest more in non-gas operational technologies when, absent the 
+additional price volatility, gas options would have been most efficient. 
+107. The Applicants submit that they have a number of gas management options 
+available to them (see paragraph 70), of which selling to domestic markets is only 
+one.  Therefore, individual maintenance events may not require a LNG facility to 
+sell gas in domestic markets.  However, the impact on domestic markets is likely to 
+be greater if multiple LNG facilities are offline simultaneously because it is more 
+likely that large quantities of excess gas will be redirected to domestic markets.  
+108. Similarly, when LNG facilities are ramping up production after a maintenance 
+event, they may purchase gas from the domestic market in order to get sufficient 
+quantities of gas flowing to their facilities quickly.  A situation where multiple LNG 
+facilities are simultaneously ramping up production post-maintenance would likely 
+result in substantial increases to domestic gas prices.  
+109. Coordination between the Applicants is likely to minimise occurrences of 
+simultaneous maintenance events at Curtis Island, and therefore reduces the 
+potential for significant volume and price volatility in domestic markets that has the 
+potential to reduce efficiency. 
+Reducing the need to employ wasteful, last resort gas control 
+techniques 
+110. During maintenance events (and other LNG facility downtime), gas from the 
+Applicants’ respective CSG wells will still be flowing towards Curtis Island.  This 
+gas will need to be managed by the Applicants until their facilities return to 
+operation. 
+
+
+Determination A91516 & A91517 
+18 
+111. The Applicants submit that they have a number of options for managing their gas 
+during LNG facility downtime, including selling gas on domestic trading markets, 
+selling gas as part of bilateral supply agreements, and storing gas at Curtis Island 
+and other storage facilities. 
+112. The Applicants also note two gas flow management options that are particularly 
+undesirable:  turning down CSG wells; and flaring gas. 
+113. Turning down CSG wells is a technique to physically slow the flow of gas from 
+wells.  Each well will have a different capacity to be turned down, depending on the 
+well’s characteristics.  However, turning down a CSG well is generally considered 
+risky as it can result in permanent reduction of the flow from the well, or in the well 
+becoming ‘shut-in’—meaning the flow of gas stops completely.  Once a well is 
+shut-in it may not be possible to re-open the flow of gas, or re-opening the well 
+may be costly. 
+114. Turning down a CSG well is therefore an undesirable gas management technique 
+as it risks permanent damage to the well and potentially losing the gas reserves 
+entirely.   
+115. Flaring gas is simply burning off excess gas.  The gas supply chain has regular 
+flaring points built into it to release pressure if needed.  There are flaring points at 
+Curtis Island. 
+116. Flaring gas is both wasteful and environmentally damaging, as flared gas releases 
+pollution. 
+117. The ACCC considers that coordination between the Applicants is likely to reduce 
+the likelihood of multiple LNG facilities being offline simultaneously, and therefore 
+reduce the quantities of gas that need to be redirected.  By avoiding situations 
+where very large quantities of gas need to be redirected, the proposed conduct 
+should reduce the need for inefficient, last resort gas management techniques 
+such as turning down wells and flaring gas. 
+Reducing the negative impact of maintenance events on third parties 
+and the local community 
+118. LNG facility maintenance events are logistically complex and labour intensive.  The 
+Applicants submit that around 600 skilled contractors will be needed onsite during 
+major maintenance events.  Furthermore, the Applicants submit that maintenance 
+events involve around-the-clock activity for 30 days, with a number of particularly 
+high-risk undertakings.   
+119. The Applicants submit that providing a safe environment for maintenance service 
+providers will be a key priority during maintenance events.  Simultaneous 
+maintenance events increase the complexity of overseeing activities and ensuring 
+that all work is done safely.  The Applicants also submit that simultaneous events 
+may require local emergency response resources to be spread more thinly, 
+increasing the potential for negative health impacts during maintenance events. 
+120. The ACCC accepts that maintenance events can also stretch local resources such 
+as accommodation, transport, logistics and emergency services.  The ACCC 
+accepts that there may also be some impact on health and safety if maintenance 
+events are poorly coordinated.  However, health and safety regulations would still 
+need to be adhered to at each work site.  Furthermore, the industry appears to be 
+
+
+Determination A91516 & A91517 
+19 
+experienced in managing these work sites; for example, Curtis Island has been the 
+site of numerous LNG construction, testing, and production work sites for the past 
+few years. 
+121. The ACCC considers that coordination between the Applicants will reduce the 
+likelihood of simultaneous maintenance events at Curtis Island, and therefore 
+reduce the negative impact of maintenance events on local communities.  Avoiding 
+these situations should reduce costs and other negative impacts for third parties 
+and the local community. 
+Public detriment 
+122. The CCA does not define what constitutes a public detriment and the ACCC 
+adopts a broad approach.  This is consistent with the Tribunal, which has defined it 
+as: 
+…any impairment to the community generally, any harm or damage to the aims 
+pursued by the society including as one of its principal elements the achievement of 
+the goal of economic efficiency.12 
+123. The ACCC’s assessment of the likely public detriments from the proposed conduct 
+follows. 
+Information asymmetry between the Applicants and participants in 
+domestic gas markets 
+124. The proposed conduct gives rise to potentially significant information asymmetry 
+problems in domestic gas markets. 
+125. When excess gas flowing to the Applicants’ facilities is redirected to domestic 
+markets, the additional volume entering the market can cause significant changes 
+to market prices.  For example, the two incidents highlighted in submissions of 
+excess LNG gas flowing into the Brisbane STTM resulted in sudden and significant 
+drops in the market price of gas (to $0.35 and $0.55 compared to the 2015 
+average of $3.2213).14 
+126. Currently, each of the Applicants knows its own maintenance schedule and 
+therefore knows future periods where their own excess gas is likely to be 
+redirected to domestic markets.  As each Applicant is also a trader in these 
+domestic markets, this information gives them the ability to trade advantageously 
+with market participants who do not know future maintenance timing; for example, 
+by entering into forward contracts that take advantage of future price changes 
+caused by LNG facility downtimes. 
+127. Under the proposed conduct, each of the Applicants will know their own 
+maintenance intentions and be privy to each other’s maintenance schedules.  In 
+                                                          
+12  Re 7-Eleven Stores (1994) ATPR 41-357 at 42,683. 
+13  Calculated from the AEMO’s “STTM Price and Withdrawals” data.  Available at: 
+http://www.aemo.com.au/Gas/Market-Data/Short-Term-Trading-Market-Data  
+14  The ACCC notes that these two incidents involved unexpected outages at Gladstone, which the 
+proposed conduct is unlikely to affect.  The market may not react so significantly to expected outages at 
+the facilities.  However, the examples demonstrate that the Applicants’ facilities are capable of creating 
+significant price volatility in these markets in the right circumstances. 
+
+
+Determination A91516 & A91517 
+20 
+this way, it is likely to increase the information advantage each Applicant has over 
+other participants in domestic gas markets. 
+128. Even if the Applicants do not actively seek to exploit this information asymmetry, 
+they will still have access to market sensitive information about the operations of 
+the other two Applicants that is not available to other participants in domestic 
+markets.  This means other market participants face greater risk than the 
+Applicants when trading; and, noting the large impact that LNG facility downtime 
+can have on nearby markets, this risk may be large. 
+129. The information disadvantage to non-LNG participants in these trading markets 
+has the potential be a significant public detriment.  Trading without the market 
+sensitive LNG downtime information exposes non-LNG participants to being taken 
+advantage of, and reduces their ability to efficiently manage their gas positions.  
+This could impose substantial additional costs on these businesses and expose 
+them to significant and avoidable risk.  Over time, this risk may undermine 
+confidence in domestic gas markets; for example, forward trading of gas may be 
+affected by uncertainty over future LNG facility activities. 
+130. At the extreme, a lack of confidence in these markets will reduce participation and 
+liquidity, further reducing each participant’s ability to efficiently manage their gas 
+positions.  
+131. The ACCC also notes that these impacts may be felt beyond the gas trading 
+markets near Curtis Island (the Brisbane STTM and Wallumbilla) as gas can flow in 
+pipelines across Australia’s eastern states.  The information asymmetry is also 
+likely to be relevant to ‘off market’ transactions, such as bilateral gas supply 
+arrangements.  The NEM may be affected too, as significant quantities of electricity 
+are produced in gas-fired generators in Queensland and other eastern states. 
+Reducing competition for maintenance services 
+132. The proposed conduct foreshadows the Applicants sequencing their maintenance 
+events one after the other and involves the Applicants sharing information about 
+service providers.  This could reduce competition between the Applicants when 
+attempting to secure maintenance service providers during their preferred 
+maintenance windows.  Maintenance service providers may find their negotiating 
+position weakened as the timing for when their services are required will already 
+have been allocated between the Applicants. 
+133. However, no maintenance service providers raised concerns with the ACCC about 
+coordination between the Applicants reducing their ability to compete for contracts.  
+Monadelphous supported the coordination of maintenance scheduling and 
+submitted that coordination would increase the efficiency of its maintenance 
+service provision. 
+134. Nevertheless, the ACCC considers that the proposed conduct may result in fewer 
+opportunities for maintenance service providers to win contracts with the 
+Applicants.  For example, if coordination between the Applicants results in a 
+sequence of maintenance events occurring at Curtis Island one after the other (as 
+is foreshadowed in the applications), the contractor selected to carry out the first 
+maintenance event is likely to have an advantage when bidding for the subsequent 
+maintenance events. 
+
+
+Determination A91516 & A91517 
+21 
+135. Contractors will still have the ability to bid for all maintenance events at the 
+Applicants’ facilities.  However, if a single service provider is regularly awarded the 
+contracts for all maintenance events then, over time, this may result in less 
+competition for the supply of maintenance services. 
+136. However, the ACCC notes that the Applicants have an incentive to promote 
+competition among maintenance service providers, as creating a dominant service 
+provider would limit the Applicants’ choice and likely increase their costs. 
+137. Accordingly, the ACCC considers that this public detriment is not likely to be 
+significant. 
+Potential to facilitate unauthorised coordination 
+138. As with any application for coordinated conduct, authorisation raises the potential 
+for coordination beyond the scope of the applications.  While the proposed conduct 
+is narrowly defined to discussing information such as maintenance timing and 
+information about contractors each Applicant has engaged, these discussions may 
+give rise to opportunities to inquire about the details of bids received from 
+maintenance service providers and prices paid for services.  This could lead, either 
+explicitly or tacitly, to collusion on prices or the joint acquisition of maintenance 
+services.  Such conduct would significantly reduce the ability of service providers to 
+compete for contracts at Curtis Island and secure business on fair and reasonable 
+terms. 
+139. The ACCC notes that such conduct would not be protected from prosecution under 
+the proposed authorisation, and may breach the CCA.  The ACCC considers that 
+the Applicants’ applications for authorisation suggest that they are aware of their 
+responsibilities under the CCA, and therefore that this detriment is not likely to 
+arise. 
+Balance of public benefit and detriment  
+140. In general, the ACCC may grant authorisation if it is satisfied that, in all the 
+circumstances, the proposed conduct is likely to result in a public benefit, and that 
+public benefit will outweigh any likely public detriment, including any lessening of 
+competition. 
+141. The ACCC considers that the proposed conduct is likely to generate a number of 
+public benefits.  In particular, the ACCC accepts that the proposed conduct has the 
+potential to make maintenance more efficient and reduce the cost of maintaining 
+the Applicants’ LNG facilities. 
+142. The proposed conduct also has the potential to: reduce inefficiencies arising from 
+incidents of significant volatility in domestic gas markets, particularly at the gas 
+trading markets near the Applicants’ facilities (Wallumbilla and the Brisbane 
+STTM); minimise the need to employ wasteful gas management techniques; and 
+reduce the negative impacts of maintenance events on the local Gladstone 
+community.   
+143. The ACCC considers that efficient management of maintenance events at Curtis 
+Island will generate benefits that flow to the Applicants, maintenance service 
+providers, participants in domestic energy markets, and the local Gladstone 
+community. 
+
+
+Determination A91516 & A91517 
+22 
+144. However, the ACCC considers that the conduct is also likely to generate some 
+public detriments.  Most significantly, the ACCC considers that the proposed 
+conduct gives rise to potentially significant information asymmetry that is likely to 
+be detrimental to competition in domestic energy trading markets, especially the 
+gas trading markets close to the Applicants’ facilities (the Brisbane STTM and 
+Wallumbilla). 
+145. The ACCC is therefore imposing a condition of authorisation (discussed below). 
+146. For the reasons outlined in this determination the ACCC is satisfied, subject to the 
+condition of authorisation, that the proposed conduct is likely to result in a public 
+benefit that would outweigh the likely public detriment, including the detriment 
+constituted by any lessening of competition that would be likely to result.  
+147. Accordingly, subject to the condition, the ACCC has decided to grant authorisation. 
+Condition of authorisation 
+148. The CCA allows the ACCC to grant authorisation subject to conditions.15 The 
+ACCC may impose conditions, including to ensure that the net public benefit test is 
+met, or continues to be met, over the period of authorisation. 
+149. In response to concerns raised by market participants, the Applicants provided a 
+draft condition of authorisation to the ACCC aimed at addressing concerns about 
+potential information asymmetries arising as a result of the proposed conduct. In 
+essence, the condition requires each of the Applicants to publish information 
+regarding relevant maintenance scheduled at their facilities, once they have 
+disclosed that information to other Applicants.   
+Consultation on the condition 
+150. The ACCC has undertaken two rounds of consultation on the condition of 
+authorisation: 
+a. On 19 January 2016, the ACCC undertook targeted consultation on the 
+draft condition16 with interested parties in domestic gas markets.17  The 
+ACCC received submissions from Stanwell, ERM Power, the 
+Competitive Energy Association (the CEA)18, and SENEX Energy 
+(SENEX). 
+b. On 18 February 2016, the ACCC released a draft determination 
+proposing to grant authorisation subject to the condition.  As part of 
+consultation on the draft determination, the ACCC received submissions 
+relating to the condition from EnergyAustralia, ERM Power, and 
+                                                          
+15  Section 91(3). 
+16  The consultation draft of the proposed condition had been modified to take account of initial ACCC 
+feedback. 
+17  A copy of the draft condition as provided to interested parties is available from the ACCC’s public 
+register at:  
+http://registers.accc.gov.au/content/trimFile.phtml?trimFileTitle=D16+6177.pdf&trimFileFromVers
+ionId=1194763&trimFileName=D16+6177.pdf  
+18  The CEA represents the policy positions of 22 electricity and downstream natural gas businesses 
+operating in competitive wholesale and retail energy markets.  
+
+
+Determination A91516 & A91517 
+23 
+Stanwell.  The Applicants also provided submissions in response to 
+issues raised by interested parties and the ACCC. 
+Submissions on initial targeted consultation round 
+151. In general terms, the submissions support the ACCC’s proposal to impose a 
+condition of authorisation but make some suggestions on expanding the scope of 
+the condition. 
+152. ERM notes that the draft condition only requires the Applicants to publicly disclose 
+maintenance information that they have shared between them.  ERM submits that 
+the Applicants should be required to provide updates to previously disclosed 
+information if that information is no longer accurate, even if the updated information 
+has not been shared between the Applicants.  ERM submits that inaccurate 
+information will mislead market participants. 
+153. ERM also submits that the condition should be expanded to cover the broader 
+information disclosure regime envisaged in the AEMC’s draft recommendations 
+(detailed at paragraph 92), even though this goes beyond the scope of the 
+proposed conduct for which authorisation is sought.  ERM submits this broader 
+information disclosure should be required until the AEMC’s recommendations are 
+enacted.  ERM notes that the AEMC recommendations are unlikely to be enacted 
+in the near future, and considers that domestic gas markets will not be able to 
+operate efficiently until a greater degree of information transparency is achieved. 
+154. Stanwell and the CEA also made submissions.  Like ERM, they each submit that 
+the Applicants should be required to update previous information that has become 
+inaccurate.  Both also submit that the disclosure of information must occur as soon 
+as is reasonably practicable, and that disclosure must relate to all aspects of 
+outage information addressed by the proposed authorisation, including short term 
+or forced outages. 
+155. Stanwell and the CEA also both submit that the clauses setting out when the 
+Applicants will be released of the requirement to disclose information should be 
+amended to require explicit consent from the ACCC.  
+156. SENEX is a resources company with exploratory licences in the Queensland coal 
+seam gas regions.  SENEX submits that publication of the maintenance 
+information should occur contemporaneously with the disclosure of maintenance 
+schedules between the Applicants. 
+Submissions on draft determination that relate to the condition 
+157. The submissions from interested parties support the ACCC’s proposal to grant 
+authorisation subject to the condition.  However, each submission raises concerns 
+(or maintains their previous concerns) that the condition is too narrow. 
+158. ERM reiterates its call for the condition to be expanded to incorporate the broader 
+information disclosure requirements recommended by the AEMC in its 4 December 
+2015 draft report.  ERM notes that the AEMC process is unlikely to be completed 
+this year and so market participants will have to wait for the broader information 
+issues to be resolved. 
+159. ERM also reiterates that the condition should explicitly require the Applicants to 
+update previously disclosed information if it becomes inaccurate, even if the 
+Applicants have not shared changes to that information between themselves.  
+
+
+Determination A91516 & A91517 
+24 
+ERM submits that this is necessary to ensure that information disclosed under the 
+condition does not become inaccurate and misleading for market participants. 
+160. EnergyAustralia provides a list of gaps in the information to be provided under the 
+condition that EnergyAustralia considers will result in the information being 
+incomplete and unreliable: 
+ 
+Only information disclosed to the other LNG producers is required to be 
+reported 
+ 
+Preliminary dates that are discussed are not captured even if those dates 
+become firm, unless the final dates are disclosed 
+ 
+Minor outages may not require coordination and as such are not 
+disclosed  
+ 
+Updates or cancellations of outages may not require disclosure 
+ 
+Maintenance involving the shutdown of an LNG train may not require an 
+outage of the train for the entire maintenance period creating ambiguity 
+around published dates 
+ 
+LNG train shutdowns below one day are not captured 
+ 
+A potential two-day delay from initial disclosure to publishing the 
+information 
+ 
+A potential large delay from the knowledge of the timing of ‘Scheduled 
+Maintenance Activities’ to disclosure. 
+161. EnergyAustralia also submits that, in other markets, information disclosure 
+requirements can be used by market participants to meet their obligations under 
+the insider trading provisions of the Corporations Act. It submits that the 
+information published pursuant to the draft condition would not be sufficiently broad 
+to be able to be used for that purpose.  
+162. Stanwell remains concerned about a number of elements of the condition: 
+a. Shutdown size:  Stanwell provides amended drafting of clause 2(b) of the 
+condition to require the Applicants to disclose whether large shutdowns 
+involve more or less than one-and-a-half LNG trains. 
+b. Preliminary discussions:  Stanwell submits that if preliminary discussions 
+are not disclosed under the condition, then the Applicants should be 
+required to keep the information regarding possible maintenance dates in 
+strict confidence from each Applicant’s gas trading desks. 
+c. Unscheduled vs Scheduled outages:  Stanwell submits that the condition 
+does not capture discussions between the Applicants regarding 
+unplanned maintenance, even though the proposed conduct allows them 
+to discuss unplanned maintenance events. 
+d. Updating of previously published maintenance information:  Stanwell 
+provides some examples where a lack of an updating provision could 
+mislead the market.  For example, Stanwell notes that one of the 
+
+
+Determination A91516 & A91517 
+25 
+Applicants may realise that its maintenance event will conclude earlier 
+than initially planned but decide not to inform the other Applicants of the 
+change (perhaps because an early finish is unlikely to disrupt the other 
+Applicants’ maintenance activities).  Stanwell submits that such a change 
+could impact market participants who were managing their gas positions 
+using the maintenance information published under the condition, 
+e. ‘As soon as is practicable’:  Stanwell submits that the requirement to 
+publish information ‘…as soon as is practicable after, but within 2 
+business days’ risks diluting the requirement to disclose information as 
+soon as is practicable and instead result in information being disclosed 
+after 2 days even when sooner would have been practicable.  Stanwell 
+suggests amending the draft to simply require the disclosure to occur 
+‘…as soon as is practicable’. 
+163. The Applicants provided a response to these submissions. 
+164. The Applicants accept Stanwell’s suggestion to increase the detail provided about 
+the size of large shutdowns. 
+165. However, the Applicants disagreed with other requests for a broader condition of 
+authorisation.  Regarding specific issues raised by interested parties, the 
+Applicants submit: 
+a. Preliminary discussions:  Incorporating preliminary discussions in the 
+scope of the condition, or requiring each Applicant to keep that 
+information confidential from its gas trading desk, would be impractical 
+and difficult to enforce.  The Applicants also submit that preliminary 
+discussions will not cover specific dates of maintenance or the scope of 
+maintenance to be undertaken.  Instead, preliminary discussion will be 
+confined to whether each Applicant is intending to undertake 
+maintenance during the year. 
+b. Unscheduled vs Scheduled outages:  All unplanned maintenance events 
+will be managed separately by the Applicants, and they would not seek 
+to coordinate with one another.  In the event of unscheduled 
+maintenance being necessary, any information disclosed between the 
+Applicants would likely be limited to technical information (e.g. 
+ascertaining whether another facility has a needed spare part) and not 
+about the timing or scope of any maintenance.  Furthermore, the 
+Applicants note that all market participants would become aware of 
+unscheduled maintenance quickly as each facility is required to provide a 
+daily update of its seven day capacity outlook under existing Gas Rules. 
+c. Updating of previously published maintenance information:  Such a 
+requirement would go beyond the scope of the proposed conduct, and 
+therefore would be inappropriate.  The Applicants note that, should 
+maintenance information that has been published become inaccurate, 
+and that inaccuracy is not shared among the Applicants nor with the 
+broader market, then there is no information asymmetry issue. 
+d. ‘As soon as is practicable...’:  The Applicants consider that the addition of 
+‘but within 2 business days’ provides an appropriate and clear deadline 
+for them to publish information, and that ‘as soon as is practicable’ is 
+meaningless by itself. 
+
+
+Determination A91516 & A91517 
+26 
+Further submission from the Applicants following draft determination in relation to the 
+condition 
+166. On 22 March 2016, having regard to the submissions on the draft determination, 
+the ACCC expressed the view to the Applicants that it would be appropriate to 
+include a mechanism in the condition to ensure the continuing accuracy of 
+information published, regardless of whether changes to that information had been 
+shared amongst the Applicants. The ACCC invited the Applicants to provide a 
+further submission in relation to this issue.  On 4 April 2016, the Applicants 
+provided a further submission to the effect that:  
+a. The ACCC’s draft determination sets out the balance of public benefits 
+and detriments and concludes that, subject to the proposed condition 
+(i.e. the condition without an updating provision), the benefits are likely to 
+outweigh the detriments. 
+b. There is no principled justification for imposing an updating provision as 
+the purpose of the condition is to resolve the information asymmetry 
+problem arising from the proposed conduct, and the condition already 
+achieves that purpose. 
+c. Information published under the condition is published with a statement 
+noting the date at which the information is current and a warning that the 
+information is subject to change, which unambiguously represents that 
+the information is accurate at a particular point in time and not 
+necessarily in the future. 
+d. The addition of an updating provision does not resolve any concern or 
+detriment arising from the proposed conduct but instead would impose a 
+quasi-regulatory obligation on the Applicants. 
+e. The authorisation process is not the appropriate forum to discuss or 
+impose requirements that go beyond the scope of the proposed conduct 
+that is the subject of the authorisation.  Such requirements should be 
+(and are being) considered in more appropriate forums (e.g. the AEMC 
+reviews into the east coast gas market). 
+f. Imposing broad information disclosure requirements on the Applicants 
+may make the commercial disadvantages of using the authorisation 
+greater than the benefits of coordinating their maintenance.  Ultimately, 
+this may discourage the Applicants from using the authorisation and 
+instead schedule their maintenance events in isolation. 
+ACCC assessment of issues raised in submissions 
+Expanding the scope of the condition 
+167. As noted above, a number of submissions have called for the proposed condition 
+to cover the broader information disclosure regime envisaged in the AEMC’s draft 
+recommendations. 
+168. Notwithstanding this suggested approach, the condition proposed by the ACCC is 
+aimed at reducing detriment arising as a result of the proposed conduct. 
+169. As noted by ERM in its submissions, the AEMC is currently reviewing the 
+appropriateness of broader information disclosure requirements.  The ACCC 
+
+
+Determination A91516 & A91517 
+27 
+considers that the AEMC is the appropriate body to determine the scope of 
+industry-wide information disclosure requirements, and to implement those 
+reforms. 
+170. Accordingly, the condition proposed by the ACCC is focused on mitigating the 
+information asymmetry problems that the proposed conduct gives rise to.  In this 
+regard, the condition captures only information relating to maintenance dates and 
+schedules, and general information about each maintenance event. 
+Updating of previously published information 
+171. In the draft determination, the ACCC considered that the Applicants would have 
+the incentive to share updated maintenance information between themselves, and 
+therefore that a specific updating provision was not needed.  Since issuing the draft 
+determination, having regard to further submissions received from interested 
+parties and the Applicants, the ACCC considers it appropriate that the condition 
+should require that the Applicants take steps to ensure the continued accuracy of 
+information that they publish pursuant to the condition. This includes where the 
+published information is rendered inaccurate by matters which have not been 
+shared with the other Applicants.  
+172. In reaching this view, the ACCC has had regard to the way in which the condition 
+will work in practice and its broader operation in the market. In particular, the 
+ACCC is concerned to ensure that the requirement to publish information required 
+by the condition to address the detriment caused by information asymmetry does 
+not, itself, give rise to the potential for market participants to be misled.  
+173. Accordingly, the ACCC would be concerned if information published pursuant to 
+the condition ceases to reflect the reasonable expectations of the Applicant that 
+published it, regardless of whether matters which may render the published 
+information inaccurate or misleading have been shared with the other Applicants. 
+174. The ACCC considers that the most appropriate way to achieve this result is to 
+ensure that the Applicants update published information to ensure that it continues 
+to reflect their reasonable expectations about the timing of scheduled maintenance 
+activities, including in respect of matters which have not been shared with the other 
+Applicants. It does not consider that disclaimers provided at the time that 
+information is originally published to be sufficient. 
+175. While the ACCC notes the Applicants’ submission that a condition requiring 
+updating of published information would result in such commercial disadvantage 
+that they may be discouraged from engaging in the proposed conduct, the 
+Applicants have not provided information to explain how any such disadvantage 
+would arise.  Nor have they detailed how maintaining the accuracy of information 
+published pursuant to the condition where the updated information has not been 
+shared with the other Applicants would be impractical or unduly burdensome. 
+176. In any case, such occurrences are unlikely to be regular.  The ACCC remains of 
+the view that the Applicants will have the incentive to share any revised planned 
+maintenance dates to ensure that the revised dates do not clash with the other 
+Applicants’ activities.  This would trigger the requirement to disclose maintenance 
+information and thereby see the previous information updated, in any event. 
+177. The ACCC will have an opportunity to consider and address any concerns arising 
+in relation to the working of the condition at the time of considering any application 
+for reauthorisation. 
+
+
+Determination A91516 & A91517 
+28 
+Other issues 
+178. Some submissions have called for preliminary dates discussed  between the 
+Applicants to either be: 
+a. captured by the condition and published; or 
+b. kept in strict confidence within each Applicant’s maintenance planning 
+team and not shared with their gas trading desks. 
+179. The ACCC considers that, to the extent that the condition provides scope for the 
+Applicants to learn or infer likely maintenance dates earlier than the rest of the 
+market, each Applicant would already likely have this level of information from 
+other sources (e.g. discussions with key contractors over their availability).  In this 
+context, any condition to require the Applicants to maintain the confidentiality of 
+preliminary information exchanged would be impractical and difficult to enforce. 
+180. Regarding the submissions calling for unscheduled maintenance to be disclosed 
+under the condition, the ACCC considers that unscheduled maintenance is difficult 
+to capture as it is, by definition, unscheduled.  However, the ACCC notes that any 
+change to each Applicant’s throughput due to unscheduled maintenance would still 
+need to be disclosed in its seven day outlook on the Gas Bulletin Board.  
+Furthermore, unscheduled maintenance for which the Applicants did share 
+information regarding scope and timing would likely satisfy the definition of 
+‘Scheduled Maintenance Activities’ under the condition and therefore trigger the 
+publication requirement. 
+181. Regarding SENEX’s request for publication of maintenance information to occur 
+contemporaneously with disclosure between the Applicants, the ACCC considers 
+that the current drafting, which requires the Applicants to publish maintenance 
+information ‘as soon as is practicable’ after disclosing it between themselves, is 
+sufficient. 
+182. Similarly, regarding Stanwell’s suggestion to remove the addition of ‘but within 2 
+business days’, the ACCC considers that the condition as currently drafted makes 
+clear that the overriding requirement is to publish the information as soon as is 
+practicable. Including a requirement that information must be published, in any 
+event, within a two day period simply clarifies that periods longer than two days will 
+be not be acceptable and thereby increases the certainty and enforceability of the 
+condition. 
+183. However, in accordance with concerns raised during consultation, the ACCC 
+considers that the termination of the obligation to publish relevant information 
+should be contingent on ACCC consent. 
+ACCC amendments to the condition 
+184. The condition imposed on the Applicants as part of this authorisation reflects 
+amendments to the initial consultation draft of the condition19 to: 
+a. Require the Applicants to ensure that information published under the 
+condition remains accurate. 
+                                                          
+19  The version referred to in paragraph 150.a. 
+
+
+Determination A91516 & A91517 
+29 
+b. Require the Applicants to seek written consent from the ACCC to 
+terminate the obligations of the condition 
+c. Clarify the distinction between sharing information between the 
+Applicants and publishing it (in the draft condition these are both referred 
+to as ‘disclosing’) 
+d. Ensure that information shared between a subset of the Applicants is still 
+captured by the condition 
+e. Incorporate Stanwell’s drafting for specifying shutdowns greater than one 
+full LNG train 
+f. Some minor edits for clarity and simplicity. 
+185. The ACCC considers that the condition will address the potentially significant 
+information asymmetry problems arising from the proposed conduct. This will 
+provide market participants with greater certainty over the timing of impacts on 
+domestic markets caused by maintenance at the Applicants’ facilities.  The ACCC 
+considers that the condition therefore resolves the major public detriment 
+generated by the proposed conduct.  
+186. The condition is provided in full in Attachment A. 
+Length of authorisation 
+187. The CCA allows the ACCC to grant authorisation for a limited period of time.20 This 
+enables the ACCC to be in a position to be satisfied that the likely public benefits 
+will outweigh the detriments for the period of authorisation. It also enables the 
+ACCC to review the authorisation, and the public benefits and detriments that have 
+resulted, after an appropriate period. 
+188. In this instance, the Applicants originally sought authorisation for 20 years. The 
+Applicants submitted this period is appropriate given the long life span of their LNG 
+facilities, and the need for regular maintenance throughout.   
+189. The ACCC’s draft determination proposed to grant authorisation for five years.  
+The draft determination noted that the applications for authorisation are being 
+considered at the outset of the LNG industry on Australia’s east coast, and 
+therefore that the impact of the industry on gas markets across Australia’s east 
+coast will be better understood when the industry is more fully developed. 
+190. In its draft determination, the ACCC concluded that, due to this uncertainty, and 
+alongside the fine balance of public benefits and detriments discussed above (and 
+the related imposition of a condition of authorisation), that five years was an 
+appropriate period of authorisation. 
+191. The ACCC considered five years would allow for the benefits and detriments 
+arising from the proposed conduct to be reviewed, and for the efficacy of the 
+condition of authorisation to be assessed. 
+                                                          
+20  Subsection 91(1). 
+
+
+Determination A91516 & A91517 
+30 
+192. In response to the draft determination, the Applicants lodged a submission 
+requesting that authorisation be granted for at least 10 years.  In support of this 
+request, the Applicants submit: 
+a. No concerns were raised by interested parties about the 20 year period 
+of authorisation initially requested by the Applicants. 
+b. That major maintenance events are likely to occur at the LNG facilities 
+every three years, and therefore a five year period of authorisation would 
+require the authorisation to be re-assessed as the Applicants are in the 
+critical stages of planning their second major shut-down.  The Applicants 
+submit that, should the proposed conduct fail to be reauthorised, their 
+ability to seamlessly undertake maintenance would be compromised. 
+c. That authorisation should be granted for a period at least long enough to 
+allow each Applicant to complete two major maintenance events.  This 
+would allow all parties to develop a more accurate understanding of the 
+impact of maintenance events on related markets, and the benefits and 
+detriments arising from the proposed conduct. 
+d. That no public detriments that are currently unforeseen are likely to 
+emerge during the period of authorisation. 
+193. While no concerns were raised by interested parties regarding the requested 20 
+year period of authorisation, the ACCC generally grants authorisation for a period 
+‘up to five years’, and shorter periods of authorisation are common for new 
+applications.21 
+194. The ACCC considers that the Applicants’ submission does not address the main 
+basis for the ACCC’s proposal in the draft determination to authorise the proposed 
+conduct for five years, being the overarching uncertainty about how the LNG 
+industry on Australia’s east coast will develop. 
+195. The ACCC maintains that the uncertainty about the impact of the proposed 
+conduct on related markets is significant and requires a review of the proposed 
+conduct in the near future to ensure that the ACCC’s assessment of benefits and 
+detriments remains accurate. 
+196. Similarly, the ACCC maintains that the ongoing effectiveness of the condition of 
+authorisation is crucial to minimising the potential for public detriments to arise in 
+the future. 
+197. Should the Applicants fail to have the proposed conduct reauthorised in five years, 
+it would only be because the ACCC concluded that the conduct was likely to result 
+in public detriments that outweigh any public benefits arising from the conduct.  
+The ACCC does not consider it appropriate to grant a period of authorisation 
+longer than five years in order to effectively delay consideration of whether 
+reauthorisation is appropriate. 
+198. It is possible that allowing the Applicants to each undertake two major maintenance 
+events would allow for market participants, and ultimately the ACCC, to better 
+                                                          
+21  The ACCC’s authorisation guidelines set out the approach to length of authorisation in sections 7.11-
+7.16.  The guidelines are available at: https://www.accc.gov.au/publications/authorisation-
+guidelines-2013 
+
+
+Determination A91516 & A91517 
+31 
+ascertain and assess the benefits and detriments arising from the authorised 
+conduct.  However, this would support a period of authorisation of six to seven 
+years, and not the requested 10. 
+199. Similarly, if the Applicants prefer to avoid a coincidence of expiry of authorisation 
+with the lead up to major maintenance events (which the Applicants have 
+submitted take up to18 months to plan), it may be better to schedule reviews of the 
+proposed conduct to commence shortly after major maintenance events are 
+completed (e.g. periods of three, six, or nine years). In this respect, the Applicants 
+are able to apply to the ACCC for a revocation and substitution of a new 
+authorisation before the end of the five-year period of the authorisation. 
+200. The ACCC considers that a review of the proposed conduct and condition of 
+authorisation is necessary sooner than the requested 10 years.  The ACCC 
+maintains that a period of authorisation of five years is appropriate. 
+Determination 
+The applications 
+201. Applications A91516 & A91517 were made using a Form A and a Form B, under 
+subsections 88(1) and (1A) of the CCA.   
+202. The Applicants are seeking authorisation to discuss, make and give effect to 
+arrangements regarding the sequencing and timing of scheduled maintenance 
+works, and associated shutdowns and outages, at each of their LNG facilities.  The 
+Applicants are also seeking authorisation to share information about maintenance 
+techniques and relevant service providers at each of their LNG facilities.  
+203. Authorisation is sought as the proposed conduct may contain a cartel provision or 
+may have the purpose or effect of substantially lessening competition within the 
+meaning of section 45 of the CCA, including as an exclusionary provision within the 
+meaning of section 45 of the CCA.  
+The net public benefit test 
+204. For the reasons outlined in this determination, and subject to the condition set out 
+in Attachment A, the ACCC is satisfied, pursuant to sections 90(5A), 90(5B), 90(6) 
+and 90(7) of the CCA, that in all the circumstances the conduct for which 
+authorisation is sought is likely to result in a public benefit that would outweigh any 
+likely detriment to the public constituted by any lessening of competition arising 
+from the proposed conduct. 
+205. The ACCC is also satisfied pursuant to section 90(8) that, subject to the condition 
+in Attachment A, the conduct for which authorisation is sought is likely to result in 
+such a benefit to the public that the proposed conduct should be allowed to take 
+place. 
+Conduct which the ACCC authorises 
+206. The ACCC grants conditional authorisations A91516 & A91517 to Australia Pacific 
+LNG Pty Ltd, Queensland Curtis LNG Project, and Gladstone LNG to, subject to 
+the condition set out in Attachment A: 
+
+
+Determination A91516 & A91517 
+32 
+a. Make and give effect to arrangements or understandings among the 
+Applicants regarding the sequencing and timing of the conduct of 
+scheduled maintenance at the LNG facilities, including the sequencing 
+and timing of shutdowns and partial plant outages associated with such 
+maintenance by: 
+i. Identifying the maintenance requirements for each of the LNG 
+facilities, including the scope and expected duration of 
+maintenance campaigns and any shutdowns or partial plant 
+outages associated with those maintenance campaigns 
+ii. Classifying maintenance campaigns (e.g. major and minor) 
+iii. Working to identify optimal maintenance windows having regard 
+to factors such as climate, safety considerations and local 
+resource constraints 
+iv. Scheduling maintenance in such a way as to minimise contractor 
+mobilisation and demobilisation 
+v. Developing a process to: 
+A. Nominate preferred dates for planned maintenance 
+B. Negotiate and agree the proposed dates for planned 
+maintenance at each of the LNG facilities 
+C. Inform one another of ad hoc unplanned maintenance 
+requirements 
+D. Consult about variations to any maintenance dates 
+E. Resolve conflicts where maintenance dates overlap 
+F. Prepare and agree a schedule recording the planned 
+maintenance dates for each LNG facility. 
+b. Exchange information for the purpose of making and giving effect to the 
+arrangements and understandings referred to in paragraph (a) – 
+including information about: 
+i. Maintenance techniques and operational processes, including 
+personnel requirements, specialist equipment and the use, 
+storage, and transport and disposal of hazardous chemicals 
+ii. Potential resource constraints associated with particular 
+shutdown windows (e.g. accommodation) and discussing 
+mitigation options 
+iii. Disclosing the names of the maintenance contractors who have 
+been appointed by each of the Applicants to perform the relevant 
+LNG facility maintenance, subject to applicable third party 
+confidentiality restrictions. 
+207. The ACCC grants conditional authorisations A91516 & A91517 until 6 May 2021. 
+
+
+Determination A91516 & A91517 
+33 
+Interim authorisation 
+208. At the time of lodging the applications, the Applicants requested interim 
+authorisation to immediately commence discussions and take steps to agree on 
+the sequencing and timing of scheduled maintenance at the LNG facilities, 
+including the sequencing and timing of associated shutdowns and outages. 22 
+209. On 18 February 2016, the ACCC granted interim authorisation to enable to 
+Applicants to commence discussions about maintenance events in the second half 
+of 2016.  Interim authorisation is subject to a condition that requires the Applicants 
+to publicly disclose maintenance schedule information that they have shared with 
+one another. 
+210. Interim authorisation will remain in place until the date the ACCC’s final 
+determination comes into effect or until the ACCC decides to revoke interim 
+authorisation. 
+Date the authorisation comes into effect 
+211. This determination is made on 14 April 2016. 
+212. If no application for review of the determination is made to the Australian 
+Competition Tribunal it will come into force on 6 May 2016.  
+ 
+                                                          
+22  See section 1.5 (page 3) of the Applicants’ submission in support of their applications for 
+authorisation. 
+
+
+Determination A91516 & A91517 
+34 
+ Attachment A – Condition of authorisation 
+1. 
+The purpose of this condition is to make publicly available "Maintenance Information" 
+(as defined in paragraph 2) that an LNG producer the subject of this condition (an 
+LNG Producer) discloses to another LNG Producer in the course of scheduling 
+maintenance activities pursuant to the authorisation granted by the Australian 
+Competition and Consumer Commission on 14 April 2016 (Authorisation).  
+2. 
+Each LNG Producer must publish the following information (Maintenance 
+Information): 
+(a) 
+the LNG Producer's reasonable expectation of the dates when the 
+Scheduled Maintenance Activities (as defined in paragraph 4) will 
+commence and conclude; 
+(b) 
+whether the Scheduled Maintenance Activities are expected to involve any 
+of the following: 
+(i) 
+Shutdown of one half or less of an LNG train; 
+(ii) 
+Shutdown of greater than one half of an LNG train but not 
+greater than one LNG train; 
+(iii) 
+Shutdown of greater than one LNG train but not greater than 
+one and a half LNG trains; or 
+(iv) 
+Shutdown of greater than one and a half LNG trains. 
+where such Maintenance Information has been disclosed by an LNG Producer to 
+another LNG Producer pursuant to the Authorisation as soon as is practicable after, 
+but within 2 business days of, the disclosure to the other LNG Producer(s). For the 
+avoidance of doubt, the information to be published pursuant to this paragraph does 
+not include preliminary discussions between LNG Producers for the purpose of 
+determining possible dates for Scheduled Maintenance Activities. 
+3. 
+For the purposes of this requirement of publication, an LNG Producer will reasonably 
+expect the occurrence of Scheduled Maintenance Activities when the LNG Producer 
+has undertaken sufficient planning to define the scope of the shutdown of one or 
+more of its LNG trains (including any partial shutdowns) associated with the 
+Scheduled Maintenance Activities and has confirmed the availability of contractors for 
+the proposed shutdown period. 
+4. 
+For the purposes of this requirement of publication, Scheduled Maintenance Activities 
+means the performance of scheduled maintenance activities at an LNG Facility: 
+(a) 
+involving the complete or partial shutdown of an LNG train; and 
+(b) 
+where the shutdown is expected to have a duration of a minimum of 1 day. 
+5. 
+The LNG Producer will satisfy the publication requirement under paragraph 2 if it: 
+(a) 
+provides the Maintenance Information to the Australian Energy Market 
+Operator (AEMO) who accepts receipt of the Maintenance Information and 
+publishes it on the Natural Gas Services Bulletin Board (Bulletin Board) 
+or similar publication; or 
+(b) 
+if the Maintenance Information is not able to be published on the Bulletin 
+Board, publishes the Maintenance Information on its internet website in a 
+manner that is easily accessible to interested parties.  
+
+
+Determination A91516 & A91517 
+35 
+6. 
+It is acknowledged that the Maintenance Information published by the LNG Producer 
+may be subject to change for a number of operational or commercial reasons.  The 
+provision of the Maintenance Information by the LNG Producer may be made subject 
+to the following disclaimer: 
+"[insert name of LNG Producer] provides the Maintenance Information on the basis 
+that the information: 
+ 
+is provided in good faith and is published as a condition of the 
+Authorisation granted by the ACCC; and 
+ 
+is based on [insert name of LNG Producer]'s reasonable expectations and 
+is subject to change." 
+7. 
+Each LNG Producer must, as soon as is practicable, amend and/or update its 
+published Maintenance Information as necessary to ensure that the published 
+Maintenance Information continues to accurately reflect the LNG Producer’s 
+reasonable expectations about Scheduled Maintenance Activities. 
+8. 
+The LNG Producers will comply with the requirements in paragraphs 2 and 7 unless 
+and until:  
+(a) 
+they are required to publish the Maintenance Information or information 
+substantially the same as the Maintenance Information in compliance with 
+another statutory or regulatory obligation including, but not limited to, an 
+obligation of publication arising under the National Gas Law or the National 
+Gas Rules (or any regulation, rule, procedure or instrument made 
+thereunder) and:  
+(i) 
+one or more LNG Producers have notified the ACCC, in writing, 
+of the relevant statutory or regulatory obligation, including 
+details of the publication requirement; and 
+(ii) 
+the ACCC has advised, in writing, that the publication 
+requirement in paragraph 2 of this condition no longer applies; 
+or 
+(b) 
+the ACCC has otherwise advised, in writing, that the requirements in 
+paragraphs 2 and 7 of this condition no longer apply. 
+
+
+Determination A91516 & A91517 
+36 
+Attachment B – Public benefit tests in CCA 
+Subsections 90(5A) and 90(5B) provide that the ACCC shall not authorise a provision 
+of a proposed contract, arrangement or understanding that is or may be a cartel 
+provision, unless it is satisfied in all the circumstances that: 
+ 
+the provision, in the case of subsection 90(5A) would result, or be likely 
+to result, or in the case of subsection 90(5B) has resulted or is likely to 
+result, in a benefit to the public; and 
+ 
+that benefit, in the case of subsection 90(5A) would outweigh the 
+detriment to the public constituted by any lessening of competition that 
+would result, or be likely to result, if the proposed contract or 
+arrangement were made or given effect to, or in the case of subsection 
+90(5B) outweighs or would outweigh the detriment to the public 
+constituted by any lessening of competition that has resulted or is likely 
+to result from giving effect to the provision. 
+Subsections 90(6) and 90(7) state that the ACCC shall not authorise a provision of a 
+proposed contract, arrangement or understanding, other than an exclusionary provision, 
+unless it is satisfied in all the circumstances that: 
+ 
+the provision of the proposed contract, arrangement or understanding in 
+the case of subsection 90(6) would result, or be likely to result, or in the 
+case of subsection 90(7) has resulted or is likely to result, in a benefit to 
+the public; and 
+ 
+that benefit, in the case of subsection 90(6) would outweigh the 
+detriment to the public constituted by any lessening of competition that 
+would result, or be likely to result, if the proposed contract or 
+arrangement was made and the provision was given effect to, or in the 
+case of subsection 90(7) has resulted or is likely to result from giving 
+effect to the provision. 
+Subsection 90(8) states that the ACCC shall not: 
+ 
+make a determination granting: 
+i. 
+an authorisation under subsection 88(1) in respect of a provision of a 
+proposed contract, arrangement or understanding that is or may be 
+an exclusionary provision; or 
+ii. an authorisation under subsection 88(7) or (7A) in respect of 
+proposed conduct; or 
+iii. an authorisation under subsection 88(8) in respect of proposed 
+conduct to which subsection 47(6) or (7) applies; or 
+iv. an authorisation under subsection 88(8A) for proposed conduct to 
+which section 48 applies; 
+unless it is satisfied in all the circumstances that the proposed provision or 
+the proposed conduct would result, or be likely to result, in such a benefit to 
+the public that the proposed contract or arrangement should be allowed to 
+be made, the proposed understanding should be allowed to be arrived at, or 
+the proposed conduct should be allowed to take place, as the case may be; 
+or 
+
+
+Determination A91516 & A91517 
+37 
+ 
+make a determination granting an authorisation under subsection 88(1) 
+in respect of a provision of a contract, arrangement or understanding that 
+is or may be an exclusionary provision unless it is satisfied in all the 
+circumstances that the provision has resulted, or is likely to result, in 
+such a benefit to the public that the contract, arrangement or 
+understanding should be allowed to be given effect to. 
+ 

@@ -1,0 +1,1259 @@
+ 
+ 
+ 
+ 
+Determination 
+ 
+Application for authorisation AA1000476 
+lodged by 
+Battery Stewardship Council 
+in respect of 
+the Battery Stewardship Scheme  
+Authorisation number: AA1000476 
+ 
+4 September 2020 
+Commissioners:  
+Sims 
+Keogh 
+Rickard 
+Court 
+Ridgeway 
+ 
+ 
+ 
+
+
+ 
+ 
+1 
+ 
+Summary 
+The ACCC has decided to grant authorisation to enable the Battery Stewardship 
+Council (BSC) to establish and operate a national stewardship scheme for managing 
+all types of end of life batteries except for lead-acid batteries and batteries that are 
+currently included in a stewardship or recycling scheme.  
+The aim of the proposed voluntary scheme is to provide for the appropriate disposal 
+and re-use of end of life batteries. The scheme will involve the imposition of a levy on 
+imported batteries (to be passed on to consumers in battery prices) which will be 
+used to fund rebates for recyclers at the collection, sorting and processing stages.  
+Members of the scheme would be required to only deal with other members of the 
+scheme (excepting current ongoing arrangements). 
+The ACCC considers the scheme is likely to result in public benefits in the form of 
+significant environmental benefits, increased public awareness of battery disposal 
+and re-use, and supporting increased innovation, research and development. 
+The ACCC considers the scheme is likely to result in some public detriment through 
+the obligation on members of the scheme to only deal with other members. However, 
+this detriment is largely mitigated by the exceptions to the obligation; the ability for 
+businesses to join the scheme without charge; and the likely increase in collection, 
+sorting and recycling service availability over time. There is also likely to be some 
+public detriment through the administrative burden on participating businesses.  
+The ACCC notes that the scheme is generally likely to encourage consumers to hold 
+on to batteries for subsequent collection and recycling. Where this may involve 
+button batteries,1 the ACCC is concerned this may add to the safety hazard of small 
+children ingesting them and conflicts with the ACCC’s advice to consumers to 
+dispose of button batteries immediately. In order to address this issue, the ACCC has 
+imposed a condition of authorisation requiring BSC to develop a Button Battery 
+Safety Strategy within 12 months of this authorisation coming into effect. The 
+condition also requires BSC to form an advisory group and invite the ACCC and 
+relevant industry bodies to provide input to development of the strategy. 
+Overall, the ACCC considers that the public benefits of the scheme are likely to 
+outweigh any public detriment. 
+The ACCC has decided to grant authorisation until 26 September 2025. 
+1. The application for authorisation 
+1.1. On 18 March 2020, the Battery Stewardship Council (BSC) lodged application for 
+authorisation AA1000476 with the ACCC. BSC is seeking authorisation for five years 
+to implement a national stewardship scheme for all types of end of life batteries, 
+except for automotive lead-acid batteries and batteries that are already captured by 
+existing stewardship or recycling schemes (Eligible Batteries).2 This application for 
+                                               
+1  
+For the purpose of this determination, button cell batteries and coin cell batteries are both referred to as ‘button batteries’. 
+2  
+BSC considers that an effective market exists for the recycling of used lead-acid batteries without the need for further 
+subsidy and therefore has excluded these batteries from the Scheme. Batteries that are already subject to pre-existing 
+stewardship schemes include embedded batteries that would fall under the National Television and Computer Recycling 
+Scheme (NTCRS) and MobileMuster recycling scheme (such as those included in mobile phones, portable computers, and 
+televisions). However BSC has indicated that the rebate will be available to participants in existing schemes in order to 
+facilitate rapid expansion of the collection network. 
+
+
+ 
+ 
+2 
+ 
+authorisation AA1000476 was made under subsection 88(1) of the Competition and 
+Consumer Act 2010 (Cth) (the Act). 
+1.2. The ACCC may grant authorisation which provides businesses with legal protection for 
+arrangements that may otherwise risk breaching the law but are not harmful to 
+competition and/or are likely to result in overall public benefits.  
+The Proposed Conduct  
+1.3. BSC proposes to establish a voluntary, industry-led stewardship scheme to enable 
+responsible management of all types of used batteries, to be named the ‘Battery 
+Stewardship Scheme’ (the Scheme). The Scheme is described in detail in the 
+‘Scheme Design’ provided with BSC’s application for authorisation3 and has three 
+essential features:  
+a) a levy imposed on battery imports4, to be passed through the supply chain to the 
+consumer as a visible fee 
+b) enterprise to enterprise agreements to reduce a free rider problem. That is, 
+preventing companies in the supply chain from receiving the benefits of the 
+Scheme without contributing to the cost of it, and  
+c) a rebate to cover the cost of collection, sorting and processing of end of life 
+batteries. 
+1.4. BSC submits that the objectives of the Scheme are to: 
+a) increase resource recovery and recycling and minimise the environmental, health 
+and safety impacts of end-of-life batteries in Australia  
+b) achieve a net benefit for the broader recycling system by removing a potentially 
+significant contaminant  
+c) ensure that the whole supply chain participates in the stewardship of batteries in 
+the Australian market  
+d) develop an efficient and innovative domestic battery recycling industry  
+e) create new job opportunities, including jobs with social outcomes, and 
+f) foster a circular economy where batteries are recovered for recycling and reused to 
+make batteries or other products. 
+1.5. BSC is seeking authorisation to establish and operate the Scheme as described in the 
+Scheme Design and summarised in paragraphs 1.9 to 1.28 (the Proposed Conduct). 
+The Proposed Conduct will be, or is likely to be engaged in, by a range of 
+organisations across the battery supply chain and members of the Scheme will 
+undertake certain commitments as outlined below.   
+Rationale for Scheme design 
+1.6. BSC’s intention is to bring battery supply chain companies together to significantly 
+reduce the volume of batteries being disposed of as waste to landfill and maximise 
+resource recovery by increasing collection and recycling rates and developing a 
+domestic battery reprocessing capacity. 
+                                               
+3  
+The Scheme Design is Attachment A to BSC’s application for authorisation dated 13 March 2020. 
+4  
+There are not substantial quantities of Eligible Batteries manufactured in Australia at this time. 
+
+
+ 
+ 
+3 
+ 
+1.7. The aim of the Scheme is to improve the environment by providing for appropriate 
+disposal and re-use of end of life batteries as well as better education of the industry 
+and research into productive, efficient and effective uses of end of life batteries.  
+1.8. Currently, BSC considers the most significant barrier to an effective battery recycling 
+regime is the cost of the collection and sorting of batteries. The Scheme has been 
+designed to use most of the revenue collected from the levy to fund a rebate to 
+businesses that undertake the collection, sorting and processing of batteries in order to 
+offset the cost of these activities. This system is intended to encourage entities 
+currently involved in collections for other recycling schemes to expand to participate in 
+the Scheme, and for new entrants to become involved in the market. 
+How the Scheme will work 
+1.9. The figure below summarises the obligations that will be imposed under the Scheme, 
+sorted by each relevant stage in the battery supply chain. 
+Figure 1: Summary of Scheme Obligations 
+ 
+Source: BSC, Scheme Design, page 13. 
+1.10. The key aspects of how the Scheme will operate in practice are summarised in the 
+following sections. 
+a) A visible levy imposed on battery imports passed to consumers 
+1.11. The Scheme will primarily be funded by imposing an annual levy on all imported 
+Eligible Batteries which will be reviewed annually. The cost of this levy will be passed 
+through the supply chain to consumers in a transparent manner as a visible fee.5 The 
+levy will be calculated based on the weight of batteries imported. 
+                                               
+5  
+BSC has advised that the specifics of how the levy will be made visible to consumers is a matter requiring further 
+consultation with retailers and importers, and is intended to be settled during the first six months of the implementation of 
+the Scheme. BSC currently envisages that joint BSC and retailer promotions will be made at the point of sale, website 
+promotions and information, product packaging and other marketing means could be used to inform and educate 
+consumers about the levy. (BSC’s response to ACCC request for information, 22 May 2020) 
+
+
+ 
+ 
+4 
+ 
+1.12. For reference, the levy will initially be set at $0.04 per equivalent battery unit (EBU) 6 
+and is expected to raise $22m annually. 7 BSC proposes to review the levy rate 
+annually and make adjustments as necessary to ensure the Scheme is operating on a 
+cost-recovery basis. Changes to the levy would only be implemented following 
+consultation with Scheme members.  
+1.13. Figure 2 sets out the indicative levy payable for common battery types in the first year. 
+Figure 2: Indicative levy payable 
+ 
+Source: BSC, Scheme Design, page 24. 
+1.14. BSC proposes that the levy would initially only apply to companies who import more 
+than 1,000 EBU per annum. Entities that are not importers or do not meet the 
+minimum import threshold can obtain full membership rights by paying an annual fee 
+(which will initially be set at $1,000) or associate membership with no membership fee 
+and no voting rights. The membership fee for full membership is intended for non-levy 
+paying members.8  
+b) Enterprise to enterprise agreements  
+1.15. Members of the Scheme are required to make a series of commitments, including to 
+only contract for the supply of battery-related goods and services with other accredited 
+                                               
+6  
+An EBU is 24 grams, or roughly the weight of a AA battery. 
+7  
+Scheme Design, page 17. 
+8  
+Scheme Design, page 39. 
+
+
+ 
+ 
+5 
+ 
+members to the Scheme (where possible) using enterprise to enterprise contracting 
+(the EtoE Requirement).9  
+1.16. For example, participating battery suppliers would only sell Eligible Batteries to 
+wholesalers that are participating in the Scheme and those wholesalers would only sell 
+the Eligible Batteries to retailers that are also participating in the Scheme. 
+1.17. BSC submits the EtoE Requirement is intended to encourage participation in the 
+Scheme and remove the ability for companies to free-ride.10 The Scheme provides an 
+exception to this requirement in circumstances where members have current 
+contractual arrangements with non-accredited parties; in such circumstances, 
+members can deal with the relevant non-member business(es), but must ensure that 
+all end of life batteries generated are provided to an accredited battery recycler for 
+environmentally sound disposal.11 
+1.18. BSC also submits that some further exceptions to the EtoE Requirement would be 
+applied in the first two years of the Scheme where, due to the circumstances of a 
+member of the Scheme, it is not possible or commercially viable for the member to 
+contract with another member for the required transaction.12 
+c) Other member commitments 
+1.19. To obtain accreditation under the Scheme, each member will be required to make a 
+series of general commitments relevant to all supply chain participants13 and specific 
+commitments relevant to its role in the supply chain (i.e. depending on whether it is a 
+government agency, supplier, retailer, collector or processor).14 A snapshot of these 
+commitments is provided in Figure 1, above.  
+d) Rebate to recyclers  
+1.20. BSC anticipates that approximately 80% of the collected revenue from the levy and 
+membership fees will be returned as a rebate to recyclers.15 The rebate is intended to 
+reduce barriers to entry to the battery recycling market by making battery recycling 
+more profitable at the collection, sorting and processing stages. A full breakdown of 
+BSC’s anticipated expenditures is provided in figure 3 
+Figure 3: Indicative full year expenditure (%) 
+ 
+Administrative 
+costs 
+Marketing 
+costs 
+Accreditation 
+Auditing 
+Collection 
+rebate 
+Sorting 
+rebate 
+Processing 
+rebate 
+7% 
+5% 
+2% 
+6% 
+50% 
+15% 
+15% 
+Source: BSC, Scheme Design, page 22. 
+1.21. BSC proposes to offer $2.50/kg for battery collection in metropolitan areas, $3.50/kg in 
+regional and remote areas (to account for increased costs and logistics), $1/kg for 
+                                               
+9  
+Scheme Design, page 46. 
+10  
+Scheme Design, page 13. 
+11  
+Scheme Design, page 46. 
+12  
+BSC’s response to ACCC’s request for information, 22 May 2020  
+13  
+Scheme Design, Appendix 3. 
+14  
+Scheme Design, Appendix 4. 
+15  
+Scheme Design, page 17. 
+
+
+ 
+ 
+6 
+ 
+sorting, and $1/kg for processing.16 BSC submits that these rebate rates have been set 
+at a level below current program costs (which are based on a 3% collection rate) to 
+recognise that costs per kg are expected to fall as the volumes of batteries increases. 
+Rebate rates will be reviewed annually by BSC.  
+1.22. Rebates will not be payable for the collection, sorting or processing of existing battery 
+stockpiles.  
+e) Initiatives to promote responsible treatment of end of life batteries 
+1.23. BSC considers it essential that consumers be made aware of the Scheme, drop-off 
+options in their area and the importance of battery recycling. In order to raise 
+awareness, it is proposed that co-branding of marketing materials and containers be 
+implemented. BSC also intends to design an education program to inform students 
+and the community about batteries and the risks and benefits of recycling.  
+1.24. BSC proposes that members only use battery collection bins that meet Scheme 
+standards and transport compliance requirements. It is also envisaged that BSC could 
+work with industrial partners to establish a recognisable system of containers that 
+meets designated environmental, health and safety standards.17 
+1.25. BSC submits that its campaign around awareness of battery safety and responsible 
+disposal will be carefully crafted to provide a safe collection regime. 
+f) Market research and development 
+1.26. BSC proposes to undertake market research and development activities to foster 
+innovation and efficiencies as well as facilitating the rapid scaling up of infrastructure 
+necessary to significantly increase the recycling rate for household batteries and 
+facilitate a higher proportion of onshore processing.  
+g) Other operational matters 
+1.27. BSC intends to allocate a portion of its budget towards conducting audits and other 
+compliance activities.18  
+1.28. BSC will develop performance measures for the Scheme and reporting protocols. The 
+Scheme aims to collect as many batteries as possible, rather than a set percentage. 
+However, recyclers will be required to meet a minimum diversion rate from landfill, 
+which will be set at >90% for most types of batteries. 
+2. Background 
+Current state of battery recycling 
+2.1. Batteries (of all types) remain on the priority product list of the Product Stewardship 
+Act 2011 (Cth)19 and the Environment Department has identified that ‘only about 10% 
+of end of life batteries produced each year are recycled in Australia.’20 
+                                               
+16  
+Scheme Design, pages 18 - 21. 
+17  
+Scheme Design, page 16. 
+18  
+Scheme Design, page 28. 
+19   The Product Stewardship Act 2011 requires the Department of the Environment and Energy to publish an annual list of   
+classes of products the Minister has identified as priorities for possible accreditation or regulation. 
+20  
+Department of Agriculture, Water and the Environment, 2020-21 Product list, 
+https://www.environment.gov.au/protection/waste-resource-recovery/product-stewardship/legislation/product-list-2020-21. 
+
+
+ 
+ 
+7 
+ 
+2.2. BSC submits that in 2019 it was estimated that 22,000 tonnes of batteries under 5kg 
+were sold into the Australian market. In the same period, 18,500 tonnes of waste 
+batteries were generated, 90% of which went to landfill, adversely impacting on the 
+environment and public health and safety.21  
+2.3. The 2019 National Waste Policy Action Plan has indicated an intention for all 
+Governments to develop a common approach to restrict the disposal of priority 
+products and materials in landfill, starting with lithium ion batteries and e-waste by 
+2021.22 The Victorian government banned all e-waste, including all batteries, from 
+landfill from 1 July 2019.23 
+3. Consultation 
+3.1. A public consultation process informs the ACCC’s assessment of the likely public 
+benefits and detriments from the Proposed Conduct. 
+3.2. The ACCC invited submissions from a range of potentially interested parties including 
+major industry associations, manufacturers, retailers, recyclers, consumer groups, and 
+state and federal government representatives.24  
+Submissions before the draft determination 
+3.3. The ACCC received ten submissions from interested parties in relation to the 
+application. In addition, BSC’s application included 43 letters of support for the current 
+design of the Scheme from a range of organisations, some of whom also made 
+submissions directly to the ACCC during the public consultation period.25 
+3.4. The ACT Minister for Environment and Waste Reduction (Chris Steel MLA), WA 
+Minister for Environment, disability services and electoral affairs (Stephen Dawson 
+MLC), Woolworths Group Limited (Woolworths), South Australian Environment 
+Protection Agency and Green Industries SA (SAEPA and GISA), Consumers’ 
+Federation of Australia (CFA), and Australian Battery Industry Association (ABIA) all 
+broadly support the Scheme. Broadly speaking, these parties consider the Scheme 
+will: 
+ 
+improve consumer access to safe and responsible options for recycling batteries 
+and awareness of the impacts of end of life battery disposal,  
+ 
+support a circular economy where batteries and their resources are recycled, 
+ 
+increase the use of resources that are currently wasted, and 
+ 
+lead to new job opportunities and reduced contamination. 
+3.5. The Consumer Electronics Suppliers Association (CESA) supports a battery recycling 
+program that has measurable environmental benefits but it did not express a view on 
+the Scheme. 
+                                               
+21  
+Application for Authorisation, page 10. 
+22  
+Australian Government, ‘National Waste Action Plan 2019’, page 14, 
+https://www.environment.gov.au/system/files/resources/5b86c9f8-074e-4d66-ab11-08bbc69da240/files/national-waste-
+policy-action-plan-2019.pdf.  
+23  
+Sustainability Victoria, ‘e-Waste’, https://www.sustainability.vic.gov.au/Campaigns/eWaste. 
+24  
+A list of the parties consulted and the public submissions received is available from the ACCC’s public register 
+www.accc.gov.au/authorisationsregister. 
+25  
+The following interested parties provided a letter of support to BSC and a submission to the ACCC: Consumers’ 
+Federation of Australia, Woolworths Group and the WA Minister for Environment, disability services and electoral affairs. 
+
+
+ 
+ 
+8 
+ 
+3.6. Techtronic Industries Australia (TTI), ‘Marcus’ (who expressed a preference for his 
+surname not to be published) and Lighting Council Australia (LCA) oppose the 
+Scheme and raise the following concerns. 
+(a) The scope of the Scheme is too broad and the following types of batteries should 
+be excluded – lithium ion batteries, embedded batteries, button batteries and all 
+lead acid batteries. 
+(b) The EtoE Requirement is burdensome.26 
+(c) Proprietary Technology - battery cells and electronic circuits designed to manage 
+batteries may contain intellectual property that must be protected.27 
+(d) Safety issues - stockpiling of batteries in anticipation of the Scheme poses a 
+safety risk if those batteries have not been properly handled. 28 
+3.7. BSC lodged submissions on 11 May 2020 and 22 May 2020 responding to issues 
+raised by interested parties. BSC’s key responses are outlined below. 
+(a) Scheme scope and exclusion of battery types - BSC submits that the exclusion of 
+various batteries by chemistry type or technology was opposed by a majority of 
+industry and local governments and at a Meeting of Environment Ministers a 
+policy decision was made that all batteries were to be included in the Scheme. 
+(b) The purpose of the EtoE Requirement is to enable individual companies to give 
+expression to their commitment to the circular economy for batteries by using 
+their market position to influence other companies that they interact with on a 
+regular commercial basis. 
+(c) The primary mechanism to handle protection of propriety technology is the 
+contractual arrangements between manufacturer, retailer and recycler. BSC has 
+included a specific requirement for accreditation under the Scheme that 
+technology be disposed of in a manner agreed between the relevant parties.  
+(d) Safety issues - BSC provided an additional submission on 22 June 2020 in 
+response to a request by the ACCC for a more detailed response on how it 
+proposes to address the potential safety risk of young children ingesting button 
+batteries where the Scheme results in those types of batteries being stored in the 
+home before collection and recycling. BSC’s response is discussed under Public 
+detriments at paragraphs 4.28 - 4.34 below. 
+Submissions after the draft determination 
+3.8. On 14 July 2020 the ACCC issued a draft determination proposing to grant 
+authorisation for five years. A pre-decision conference was not requested following the 
+draft determination.  
+3.9. The ACCC received seven submissions from interested parties in response to the draft 
+determination.  
+                                               
+26  
+Submission from TTI and Marcus.  
+27  
+Submission from TTI. 
+28  
+Submissions from TTI and Chris Steele MLA. 
+
+
+ 
+ 
+9 
+ 
+3.10. Kidsafe, Ecocycle, CESA, Tooltechnic Systems and Australian Battery Recycling 
+Initiative (ABRI) support the application for authorisation although some of these 
+parties raised concerns about specific aspects of the Scheme.  
+3.11. The Australian Toy Association (ATA) and Powercell oppose the application for 
+authorisation.  
+3.12.  The following concerns and issues were raised: 
+(a) The Scheme is unlikely to be successful, particularly if Australia’s major battery 
+suppliers do not sign up (ATA and CESA). There do not appear to be high levels 
+of industry support (ATA). 
+(b) Button batteries should be wholly excluded from the Scheme (ATA and CESA). 
+Alternatively, a condition of authorisation in the final determination should require 
+BSC to develop button battery strategy as a priority and, as a minimum, call for 
+the safe storage, disposal and transportation of button batteries as well as 
+promoting awareness of these dangers (Kidsafe). 
+(c) There are safety issues with the battery collection proposed in the Scheme, 
+particularly relating to increased fire risk (ATA). However, Powercell’s submission 
+also notes that end of life battery collection and storage can be dangerous, and 
+that safety may be an issue, but that they consider that with the correct protocols 
+and processes in place for collection and storage, the dangers should be 
+minimised and the benefits will far outweigh the costs. 
+(d) The administrative costs of complying with the Scheme will be higher than the 
+draft determination suggests (ATA and Powercell). There will be costs associated 
+with collection, pre-sorting (which is a requirement due to chemistry differences), 
+storage and documentation (Powercell). Any ‘branding’ requirements would 
+impact the ability of suppliers to use multi-jurisdictional packaging (ATA). 
+(e) The Scheme is unlikely to achieve high rates of collection because there is no 
+new incentive being offered for consumers to recycle and as a result, collection 
+rates will be low (ATA and Powercell). Battery recycling requires a ‘whole of 
+government’ response including kerbside collection of batteries (ATA). 
+(f) The levy rate being proposed by BSC is too high and is significantly more than 
+has been imposed in similar schemes in Europe (ATA).  
+(g) The Scheme is not well suited to addressing the additional complexities that arise 
+in recycling embedded batteries and earlier conversations with BSC had 
+suggested that the toy industry would be excluded from the Scheme (ATA). 
+(h) The Scheme will not extend to products containing batteries that have been 
+purchased by consumers directly from suppliers outside Australia and, as such, 
+Australian suppliers of those goods will have to charge higher prices than their 
+overseas competitors (ATA). 
+(i) The proposed trade restrictions will be particularly onerous for some groups (ATA 
+and Powercell). Businesses in the middle of the battery supply chain will face a 
+reduced pool of suppliers on both sides of the supply chain (ATA) and battery 
+importers and retailers may find a significantly reduced pool of customers 
+(Powercell). 
+
+
+ 
+ 
+10 
+ 
+3.13. In submissions dated 6 August 2020 and 13 August 2020, ABRI and BSC provided the 
+following responses to the issues raised by the interested parties (with the numbering 
+corresponding to the preceding paragraph). 
+(a) There are in fact high levels of industry support for the Scheme. BSC notes the 
+letters of support that it provided from the BSC initiators and participants, and the 
+submissions in support of the Scheme from businesses operating across the 
+battery product lifecycle, industry, and government. 
+The ACCC acknowledges that there are a number of interested parties who do 
+not support the application for authorisation. However, the ACCC also notes that 
+a large number of businesses, industry groups and government bodies (at 
+Commonwealth, State, Territory and Local Council level) have endorsed the 
+Scheme. The ACCC further notes that the Product Stewardship Act 2011 
+identifies batteries (of all types) as priority products for stewardship and that other 
+regulatory options exist if a voluntary, industry-led stewardship scheme is not 
+successful. 
+(b) BSC is not prepared to accept a situation where there would be no improvement 
+to safe use, storage and disposal of button batteries, and government has 
+indicated that it wants all battery types to be included in the Scheme. BSC also 
+provided submissions about how it will address button battery safety, including a 
+possible condition of authorisation. 
+(c) BSC is aware of these safety concerns and they have been addressed in the 
+Scheme Design. 
+The issues outlined at 3.12 (b) and (c) are discussed further below under Safety 
+issues. 
+(d) BSC submits that responsible management of batteries at end of life does have a 
+cost, however the Scheme enables suppliers to pass this cost on to consumers. 
+The levy/rebate model is intended to stimulate the battery recycling industry by 
+enabling existing companies to grow their business whilst at the same time 
+encouraging new entrants. This issue is discussed further below under 
+Compliance burden. 
+(e) The Scheme will have a significant budget for marketing activities and BSC will 
+build on lessons learned in Europe about incentives and marketing in similar 
+recycling programs. This is discussed further below under Increased public 
+awareness of battery disposal and re-use. 
+(f) The levy arrangement under the Scheme has been set up so that it can be 
+passed to consumers, and so should not be a burden on businesses. The levy 
+rate was determined based on three independent studies examining conditions in 
+Australia and it is inappropriate to compare the proposed rate with charges in 
+Europe (which has a different geography and faces different costs). This issue is 
+discussed further below under Increased Eligible Battery prices. 
+(g) The issue of batteries embedded in toys will be subject to further consultation to 
+determine the most appropriate model. BSC has also confirmed that its 
+operational procedures in relation to all other forms of embedded batteries will be 
+developed with input from industry in the ‘Operational Design Phase’, following 
+authorisation.  
+
+
+ 
+ 
+11 
+ 
+The ACCC sees this as an issue that requires further development with industry 
+but which does not alter the net public benefit analysis below. Accordingly, the 
+ACCC considers it appropriate for BSC to address this issue in its operational 
+design phase. 
+(h) The ability for businesses to identify themselves as participants in the Scheme 
+will make it more likely for consumers to choose their products and the quantities 
+of goods that consumers purchase through direct online sales are likely to be so 
+small that they would fall below the threshold that triggers a liability to pay the 
+levy. This issue is discussed further below under Increased Eligible Battery 
+prices. 
+(i) The trade restrictions in the Scheme are intended to encourage participation in 
+the Scheme and recycling initiatives, not hinder them. In the short to medium 
+term, BSC expect to see more recyclers in the market, not less. And, the Scheme 
+was designed to allow for recognition of alternate schemes, as long as they meet 
+equivalent health and safety and traceability criteria. This issue is discussed 
+further below under Trading restrictions on participating businesses. 
+3.14. On 1 September 2020 a late submission was provided by the New South Wales 
+Environment Protection Authority (NSW EPA) supporting the ACCC’s proposal to 
+authorise the Scheme but proposing: 
+(a) A requirement that BSC promote button battery hazards and mitigation 
+measures. 
+The ACCC notes that these features were suggested in the draft determination 
+and considers that these matters are appropriately addressed in the condition of 
+authorisation in paragraph 5.6. 
+(b) A requirement that BSC annually report the scheme’s governance, finances and 
+collection and processing outcomes to the ACCC, and publicly. 
+As set out at paragraph 1.28 of this determination, the ACCC understands BSC 
+is proposing to develop reporting protocols after authorisation is in place. The 
+ACCC expects BSC to report publicly on an annual basis on the progress of the 
+Scheme, including the matters identified by the NSW EPA. This reporting will 
+inform consideration by the ACCC of any application for re-authorisation of the 
+Scheme. 
+(c) Options to increase the levy if it proves insufficient. 
+The ACCC considers that any levy increase should be the subject of a separate 
+authorisation process. 
+3.15. Public submissions by the Applicant and interested parties are on the Public Register 
+for this matter.  
+4. ACCC assessment  
+4.1. The ACCC’s assessment of the Proposed Conduct is carried out in accordance with 
+the relevant authorisation test contained in the Act.   
+4.2. The Applicant has sought authorisation for Proposed Conduct that would or might 
+constitute a cartel provision within the meaning of Division 1 of Part IV of the Act and 
+may substantially lessen competition within the meaning of section 45 of the Act. 
+Consistent with subsection 90(7) and 90(8) of the Act, the ACCC must not grant 
+authorisation unless it is satisfied, in all the circumstances, that the conduct would 
+
+
+ 
+ 
+12 
+ 
+result or be likely to result in a benefit to the public, and the benefit would outweigh the 
+detriment to the public that would be likely to result (authorisation test).  
+Relevant areas of competition 
+4.3. To assess the likely effect of the Proposed Conduct, the ACCC will identify the 
+relevant areas of competition likely to be impacted. In this case, the ACCC considers 
+that the relevant areas of competition are likely to be: 
+ 
+Importing of batteries (and devices with embedded batteries) 
+ 
+Wholesale sale of batteries 
+ 
+Retail sale of batteries 
+ 
+Collection, logistics, sorting and processing of end of life batteries. 
+Future with and without the Proposed Conduct 
+4.4. In applying the authorisation test, the ACCC compares the likely future with the 
+Proposed Conduct that is the subject of the authorisation to the likely future in which 
+the Proposed Conduct does not occur.  
+4.5. Essential features of the Scheme (as identified by BSC and noted at paragraph 1.3 a) 
+to c), above) require authorisation. As such BSC’s proposed battery stewardship 
+scheme could not be implemented unless the Proposed Conduct is authorised. 
+4.6. BSC submits that without an industry-led scheme for all batteries, a ‘trend toward a 
+fragmented system of state-based approaches will continue [resulting in] higher costs, 
+market confusion, and increased reporting and compliance requirements.’29  
+4.7. BSC also notes that: 
+ 
+batteries may be subject to inclusion in the NTCRS, or a separate government-
+regulated stewardship scheme 
+ 
+there may be new barriers to exporting batteries imposed by the Federal 
+Government by 2030, reduced access to recycling services in China, hesitance of 
+exporters to transport certain types of flammable batteries, and the introduction of 
+e-waste landfill bans by some state governments.30  
+4.8. Submissions from interested parties and BSC suggest that some importers and 
+retailers have commenced their own recycling and collection schemes, however the 
+vast majority of batteries that do not fall under other stewardship schemes are not 
+recycled, and are either dumped in landfill or exported. 
+4.9. The ACCC considers that, without the Proposed Conduct, BSC would not proceed with 
+the Scheme. As a result, signatories to the Scheme, and other related parties would in 
+the short term continue to operate their recycling schemes as they currently do, with 
+some parties offering recycling and end of life services, but the majority of end of life 
+batteries ending up in landfill or otherwise disposed of. 
+                                               
+29  
+Scheme Design, page 10. 
+30  
+Scheme Design, page 11. 
+
+
+ 
+ 
+13 
+ 
+Public benefits 
+4.10. The Act does not define what constitutes a public benefit. The ACCC adopts a broad 
+approach. This is consistent with the Australian Competition Tribunal (the Tribunal) 
+which has stated that the term should be given its widest possible meaning, and 
+includes: 
+…anything of value to the community generally, any contribution to the aims pursued 
+by society including as one of its principal elements … the achievement of the 
+economic goals of efficiency and progress. 31 
+4.11. The ACCC has considered the following public benefits:  
+ 
+environmental benefits, 
+ 
+increased public awareness of battery disposal and re-use, and 
+ 
+supporting increased innovation, research and development. 
+Environmental benefits 
+4.12. BSC submits that the environmental objectives of the Scheme include: increasing 
+resource recovery and recycling rates of end of life batteries, removing a potentially 
+significant contaminant, developing an efficient and innovative domestic battery 
+recycling industry, and fostering a circular economy where batteries are recovered for 
+recycling and reused to make new batteries or other products. 
+4.13. The ACCC recognises that the disposal of batteries to landfill results in long-term 
+leaching of toxic chemicals into soil and water resources. The ACCC accepts that the 
+Scheme seeks to avoid this significant environmental harm to land and water 
+resources and the need for costly remediation. 
+4.14. The ACCC considers that the environmental harm caused by disposing of batteries to 
+landfill and the costs of recycling batteries are not currently reflected in their price. 
+Responsibility for managing disposal of batteries currently fall to local governments. 
+Consequently, there is a lack of commercial incentive for Australian businesses to take 
+adequate steps to promote the environmental disposal of end of life batteries. The levy 
+and rebate system proposed under the Scheme is likely to better align the price of 
+batteries with the cost of their responsible disposal and increase the incentive for 
+businesses to facilitate their recycling.  
+4.15. The ACCC considers that the Proposed Conduct is likely to increase the number of 
+batteries that will be appropriately recycled and as such, is likely to result in significant 
+environmental benefits. 
+Increased public awareness of battery disposal and re-use 
+4.16. BSC considers it essential that consumers be made aware of the Scheme brand, drop-
+off options in their area and the importance of battery recycling. To this end, BSC 
+proposes a number of measures including: 
+ 
+a website that will include a list accredited members, information on the benefits of 
+the Scheme and an easy and accessible on-line accreditation and reporting portal; 
+                                               
+31  
+Queensland Co-operative Milling Association Ltd (1976) ATPR 40-012 at 17,242; cited with approval in Re 7-Eleven 
+Stores (1994) ATPR 41-357 at 42,677. 
+
+
+ 
+ 
+14 
+ 
+ 
+involving participating businesses in co-branding of marketing materials and 
+containers; and 
+ 
+a school education program (leveraging off existing state-based education 
+programs) linked to an incentive program where schools that participate in battery 
+collections could receive credits toward educational materials and possible other 
+infrastructure. 
+4.17. The ACCC notes that BSC proposes to develop its approach to engaging with 
+consumers with reference to the incentive structures and marketing approaches 
+implemented in European and North American battery recycling schemes. BSC also 
+submits that it will raise awareness by directly funding campaigns and initiatives 
+undertaken by members of the Scheme.  
+4.18. The ACCC considers there is likely to be a public benefit from increasing public 
+awareness about the impacts of inappropriate end of life battery disposal and 
+encouraging participation in the Scheme. Increased awareness among consumers in 
+conjunction with the availability of convenient collection facilities is also likely to 
+contribute to the environmental benefits from the Scheme.  
+Supporting increased innovation, research and development 
+4.19. An aim of the Scheme is to increase market research and development in relation to 
+issues such as innovation in collection and processing, health and safety controls, 
+processing efficiencies, technology development and developing recycling solutions for 
+emerging battery chemistries.32  
+4.20. BSC states that governments and industry in Australia are investing in significant 
+innovation activities through research funding with the aim of facilitating a viable 
+circular economy for batteries within Australia.33 In particular, the Commonwealth 
+Government has recently awarded $3,317,500 for a research hub to focus on small-
+scale processing of materials produced from waste batteries and $25,000,000 for a 
+research centre to address industry-identified gaps in the battery industries value 
+chain.34 BSC considers that the Scheme will provide the industry with certainty for 
+investment and encourage innovation. 
+4.21. The ACCC notes that there is considerable scope for research and development 
+concerning recycling of batteries and the development of associated technologies. It is 
+also apparent that these activities are already occurring and would likely continue in 
+the absence of the Scheme.  
+4.22. However, the ACCC accepts that initiatives by BSC to increase the commercial 
+incentive to undertake battery recycling activities and growing public awareness are 
+likely to indirectly increase innovation, research and development activities. 
+4.23. Accordingly, the ACCC considers that the Proposed Conduct is likely to result in a 
+public benefit by supporting increased levels innovation, research and development 
+activities concerning end of life batteries.35 
+                                               
+32  
+Application for Authorisation, page 11. 
+33  
+Scheme Design, page 16. 
+34  
+Scheme Design, page 31. 
+35  
+Scheme Design, pages 5, 14. 
+
+
+ 
+ 
+15 
+ 
+ACCC conclusion on public benefit 
+4.24. The ACCC considers that the Proposed Conduct is likely to result in public benefits in 
+the form of: 
+ 
+significant environmental benefits, 
+ 
+increased public awareness of battery disposal and re-use, and 
+ 
+supporting increased innovation, research and development. 
+Public detriments 
+4.25. The Act does not define what constitutes a public detriment. The ACCC adopts a 
+broad approach. This is consistent with the Tribunal which has defined it as: 
+…any impairment to the community generally, any harm or damage to the aims 
+pursued by the society including as one of its principal elements the achievement of 
+the goal of economic efficiency.36 
+4.26. The ACCC has considered the following public detriments: 
+ 
+safety issues, 
+ 
+trading restrictions for participating businesses, 
+ 
+increased Eligible Battery prices, and 
+ 
+compliance burden. 
+Safety issues 
+4.27. Interested parties note that the Scheme is likely to encourage consumers to hold on to 
+batteries for subsequent collection and recycling. They are concerned that this gives 
+rise to two types of safety risks: 
+ 
+Increased risk of ingestion of button batteries by young children.  
+ 
+Increased risk of fire. 
+Increased risk of ingestion of button batteries by young children 
+4.28. As noted earlier, some interested parties suggest that button batteries should be 
+excluded from the Scheme, or that conditions should be imposed to manage the way 
+in which they would be treated under the Scheme. 
+4.29. BSC makes the following points in relation to button batteries. 
+ 
+The primary intent of the proposed Battery Stewardship Scheme is to ensure safe 
+management and recovery of all battery types, including button batteries. This 
+broad scope has been agreed by all governments in Australia. 
+ 
+BSC is aware of the ACCC’s recent consultation paper on regulatory options to 
+improve button battery safety.37  
+ 
+BSC will not be proposing or endorsing any significant at-home storage of button 
+batteries but rather a preference for immediate disposal through collection for 
+recycling.  
+                                               
+36  
+Re 7-Eleven Stores (1994) ATPR 41-357 at 42,683. 
+37  
+ACCC, Button battery safety – Assessment of regulatory options – Consultation Paper, 
+https://consultation.accc.gov.au/product-safety/button-battery-safety-consultation-paper/  
+
+
+ 
+ 
+16 
+ 
+ 
+BSC intends to further address button battery safety as a priority as it develops its 
+operational procedures and expects to be able to do so within 12 months of 
+authorisation.   
+ 
+While the Scheme’s objectives appear to necessitate the retention of batteries for 
+later recycling, in the case of button batteries BSC would seek to take a risk-based 
+approach. BSC recognises that button batteries present profoundly serious risks 
+for children (highest priority), a risk to households as they can ignite if short 
+circuiting occurs and are still inappropriately stored in the home or disposed of in 
+rubbish bins and recycling receptacles, both of which may be accessible to 
+children. 
+ 
+BSC intends that the Scheme will build on the existing work by regulators and 
+industry to prepare a button battery stewardship strategy to identify safe recovery 
+procedures and increase educational material to increase awareness of button 
+battery hazards and mitigation measures. BSC intends to allocate revenue from 
+the proposed levy to be allocated to, inter alia, community and school education on 
+battery safety and correct disposal of end of life batteries for recycling and 
+research and/or development of child resistant packaging for use in the home.  
+4.30. In its response38 to the ACCC’s draft determination, BSC states that it would not be 
+feasible to finalise operational procedures concerning the treatment of button batteries 
+before the ACCC issues a final determination because its efforts to respond to the 
+issue will depend on funding that will be released after authorisation.  
+4.31. Instead, BSC proposed the following arrangements and confirmed that it would be 
+comfortable for these arrangements to be reflected in a condition of authorisation: 
+(a) Establish a button battery advisory group to inform and guide the design and 
+deployment of button battery operational procedures. Membership would be 
+invited from ACCC, Kidsafe, QLD Injury Surveillance Unit, ABRI, and other 
+industry stakeholders. 
+(b) Benchmark current behaviour and awareness regarding button battery hazards, 
+storage, and control measures. 
+(c) Develop secure storage protocols to reduce risks at all stages of the button battery 
+life cycle. This could include labelling requirements, developing safer packaging 
+and at-home storage solutions and marketing. 
+(d) Develop a consumer education program to increase awareness of Button Battery 
+hazards and mitigation measures. 
+(e) Run a consumer awareness campaign, which would include developing tools and 
+materials to ensure consumers are aware of Button Battery hazards and mitigation 
+measures. 
+(f) Monitoring market outcomes against their initial benchmarks to inform areas for 
+improvement to the Button Battery safety strategy over time. 
+4.32. Button battery safety is a key part of the ACCC’s Product Safety Priorities for 2020 and 
+the ACCC is currently pursuing regulatory options to prevent injuries and deaths to 
+children caused by button batteries.39  
+                                               
+38  
+BSC submission dated 31 July 2020. 
+39  
+ACCC, 2020 Product Safety Priorities, 
+https://www.productsafety.gov.au/system/files/1513_2020%20Product%20safety%20priorities_FA%20WEB.pdf  
+
+
+ 
+ 
+17 
+ 
+4.33. In this context, the ACCC shares the concerns of interested parties that the Scheme 
+may increase the likelihood of all types of end of life batteries being stored in the home 
+before being collected and recycled. This outcome conflicts with the ACCC’s advice to 
+consumers that button batteries should be disposed of immediately to minimise the 
+hazard that they pose to young children.  
+4.34. While BSC has expressed a preference for ‘immediate disposal through collection for 
+recycling’40, it submits that precisely how consumers will be encouraged to dispose of 
+button batteries will not be settled until the Scheme’s operational design stage. 
+4.35. The ACCC considers that the Proposed Conduct has the potential to result in 
+significant public detriment by increasing the safety hazard posed by storing button 
+batteries in the home if BSC did not take adequate steps to address this issue. 
+However, the ACCC also considers that this potential detriment may be addressed by 
+BSC actively dealing with the issue. 
+4.36. The ACCC notes that BSC acknowledges the safety hazard and has outlined 
+proposed steps for addressing it. The ACCC is keen to ensure that BSC progresses 
+these steps as a matter of priority and in a way that ensures safety considerations are 
+given primacy and relevant industry bodies and the ACCC have the opportunity to 
+provide input to the direction that will be taken to address the safety issue. 
+Accordingly, the ACCC considers it appropriate that authorisation be conditional on the 
+following requirements: 
+a) BSC must develop, maintain and implement a ‘Button Battery Safety Strategy’ 
+that will be reflected in operational procedures concerning Button Batteries under 
+the Scheme, and submit a copy of that Button Battery Safety Strategy to the 
+ACCC for publication on its Public Register by no later than 26 September 2021, 
+or such later date as the ACCC agrees in writing. 
+b) The Button Battery Safety Strategy must describe: 
+a. the manner in which consumers will be encouraged to handle end of life 
+Button Batteries 
+b. what secure storage protocols BSC has developed (or is developing, as 
+the case may be) to improve button battery safety  
+c. what consumer education programs will be administered and the subject 
+matter that they will cover, and 
+d. what consumer awareness campaigns will be administered and the 
+subject matter that they will cover. 
+c) BSC must form a button battery advisory group (the Advisory Group) by 31 
+January 2021 to inform and guide the design of the Button Battery Safety 
+Strategy. BSC must:  
+a. invite the ACCC, Kidsafe, QLD Injury Surveillance Unit, Australian Battery 
+Recycling Initiative to be members of the Advisory Group, and 
+b. instruct the members of the Advisory Group to apply the following 
+hierarchy of objectives in the Button Battery Safety Strategy:  
+                                               
+ 
+ 
+
+
+ 
+ 
+18 
+ 
+ 
+4.37. With the condition in place, the ACCC considers that the Proposed Conduct is not 
+likely to result in significant public detriment by increasing the likelihood of the safety 
+hazard posed by storing button batteries in the home. 
+4.38. To support any future application for re-authorisation of the Scheme, the ACCC will 
+expect BSC to provide detailed information about the administration and outcomes of 
+the Scheme during this period of authorisation, including how it addresses the safety 
+issues posed by button batteries and how the number of injuries and deaths caused by 
+button batteries change over the period of authorisation.  
+Increased risk of fire 
+4.39. Some interested parties are concerned about consumers stockpiling batteries in 
+anticipation of the commencement of the Scheme and that the increase in collection of 
+batteries which will occur under the Scheme increases the risk of fires (particularly 
+where lithium ion batteries are involved). 
+4.40. BSC notes the concerns about safety and potential stockpiles with battery collection 
+and recycling and has identified this as an issue to be addressed in the operational 
+procedures for the Scheme to ensure that risks are mitigated. BSC also notes that a 
+core objective of the Scheme is to improve safety by ensuring that lithium batteries (in 
+particular) are properly and safely managed. 
+4.41. ABRI submits that Australia has extensive experience in providing safe solutions for 
+toxic and non-toxic batteries and the failure of Australian industry to manage end of life 
+batteries is itself resulting in a safety risk to consumers, government and waste 
+management businesses. 
+4.42. ABRI also notes that Australian Standard AS 5377 addresses the handling and 
+disposal of electronic waste, including batteries and submits that implementation of the 
+Scheme would foster further innovation in this field. 
+4.43. The ACCC considers that the number of batteries collected in Australia is likely to 
+increase under the Scheme and acknowledges the concerns about stockpiling of 
+batteries. Further, the ACCC recognises the fire risk arising from the storage of 
+batteries, particularly lithium ion batteries in the home. Having regard to BSC’s 
+submission that a core objective of the Scheme is to improve safety by ensuring that 
+batteries (including lithium batteries) are properly and safely managed, the ACCC does 
+not consider that the Proposed Conduct is likely to result in public detriment by 
+materially increasing the risk of fire compared to the status quo. 
+
+
+ 
+ 
+19 
+ 
+4.44. As noted at 4.38 above, the ACCC will expect BSC to provide detailed information in 
+any future application for re-authorisation of the Scheme, and this should include how 
+the Scheme has addressed fire risks and how instances of fires caused by batteries 
+have changed over the period of authorisation. 
+Trading restriction imposed by the Scheme 
+4.45. The Proposed Conduct would enable BSC to impose an obligation on members of the 
+Scheme to only deal with other Scheme members in the battery supply chain. The 
+ACCC has considered whether this trading restriction is likely to result in public 
+detriment by: 
+(a) preventing non-members from competing in the supply of services to members of 
+the Scheme or themselves obtaining Eligible Batteries, or  
+(b) limiting the number of recyclers who can service businesses that do not 
+participate in the Scheme, and/or preventing other battery recycling initiatives 
+from being developed in the future by businesses that do not participate in the 
+Scheme. 
+4.46. BSC submits the following points in relation to these issues. 
+(a) The exclusive dealing requirements are an important element of the proposed 
+Scheme to limit the issue of ‘free riders’ (that is, non-members who benefit from 
+the Scheme but are subsidised by participants who pay the levy). This is an issue 
+identified by both industry and government as being important for the Scheme to 
+address. Businesses that participate in the Scheme will have a means of 
+distinguishing themselves from those that do not.  
+(b) The Scheme design facilitates an expanded network of recyclers. Rather than 
+limiting the recycling role of the supply chain, the leveraging model proposed in 
+the Scheme is specifically designed to encourage and support a rapid expansion 
+in collection, sorting and processing initiatives.  
+(c) By including the recycling sector in the Enterprise-to-Enterprise arrangements the 
+Scheme will be able to ensure that quality, environmental, health and safety 
+requirements are in place and that traceability controls can be used to verify that 
+responsible end-of-life management is actually occurring. 
+(d) The BSC Scheme Design includes recognition of responsible battery stewards in 
+alternative schemes and programs. BSC has designed the Scheme to allow for 
+recognition of alternative schemes, as long as they meet equivalent 
+environmental health and safety and traceability criteria. 
+4.47. BSC also submits that any public detriments resulting from the Scheme are not 
+significant because participation in the Scheme is voluntary and some exceptions to 
+the EtoE Requirement will be available to members.  
+4.48. Given the wide range of Eligible Batteries (i.e. all batteries except for lead-acid 
+batteries) and extensive list of battery retailers and suppliers who are likely to be 
+involved in the Scheme, the ACCC considers that the trading restriction imposed by 
+the Scheme is likely to result in some public detriment by preventing non-members 
+from competing in the supply of services to members of the Scheme or themselves 
+obtaining Eligible Batteries. 
+
+
+ 
+ 
+20 
+ 
+4.49. However, the ACCC accepts that the extent of this public detriment is largely mitigated 
+by the exceptions to the trading restriction, namely: 
+ 
+Scheme members will be permitted to complete existing contracts that they may 
+hold with non-members,  
+ 
+there is no fee for obtaining accreditation under the Scheme, and 
+ 
+in the event that an accredited member is unable to contract with members due to 
+practical difficulties (such as a lack of members in their area) an exception to the 
+restrictive dealing provisions would be provided.41  
+4.50. The ACCC also considers that the trading restriction imposed by the Scheme is likely 
+to result in some public detriment by limiting the number of recyclers who can service 
+businesses that do not participate in the Scheme, and this may impact the ability of 
+non-participating businesses to establish alternative battery recycling initiatives. 
+4.51. Importantly, BSC notes that the Scheme is expected to encourage recycling initiatives, 
+rather than hinder them and the Scheme Design includes a provision for the 
+development of agreements with other battery recycling schemes. As such, the ACCC 
+considers that there continues to be scope for businesses that do not participate in the 
+Scheme to operate their own battery recycling initiatives.  
+4.52. Further, the ACCC expects that the Scheme’s rebate system is likely to lead to a larger 
+overall pool of businesses offering battery collection, sorting and recycling services, 
+and increase competition between businesses in these industries. The ACCC 
+considers that over time these outcomes are likely to offset the effect of any reduction 
+in the pool of recyclers available to contract with businesses that do not participate in 
+the Scheme. 
+Increased Eligible Battery prices 
+4.53. Generally, an agreement by competitors to charge a uniform fee is likely to lessen 
+competition relative to a situation where each business individually makes its own 
+pricing decisions. In this case, the Scheme involves a levy which is factored in to 
+supply costs and results in an increased cost to consumers purchasing batteries. BSC 
+intends that the levy is clearly identified to consumers, rather than silently incorporated 
+into the cost by importers or retailers. 
+4.54. The ACCC considers that battery importers do not have an incentive to act unilaterally 
+to impose a levy to fund the collection of end of use batteries. Therefore to achieve the 
+public benefits identified there is a need for importers to reach an agreement to impose 
+a levy. The ACCC does not consider that agreement to impose the levy increases the 
+likelihood of co-ordination among importers, wholesalers and retailers on price and 
+other areas in which they currently compete. 
+Size of the levy 
+4.55. Some interested parties have suggested that BSC’s proposed levy is too high, noting 
+that Europe’s battery recycling scheme costs suppliers approximately 50 Euro cents 
+(approximately $A0.82) per kilo, in contrast to A$1.67 per kilo under the Scheme.  
+                                               
+41  
+BSC Response to ACCC request for information, 15 May 2020, https://www.accc.gov.au/system/files/public-
+registers/documents/ACCC%20to%20Applicants%20requesting%20further%20information%20-%2015.05.20%20-
+%20PR%20-%20AA1000476%20BSC.pdf   
+
+
+ 
+ 
+21 
+ 
+4.56. BSC and ABRI note that Australia is at an earlier (and more expensive) stage in the 
+development of its battery recycling scheme and has a far larger geography, leading to 
+higher transportation costs. 
+4.57. BSC suggests that at a rate of $0.04 per EBU the levy will represent a very small 
+proportion of the sale price of Eligible Batteries. Based on BSC’s list of batteries and 
+equivalent battery units (Figure 2)42 an Eveready Gold 20 Pack would increase by 
+$0.80, an approximate 6% increase in cost,43 while an e-bike with a 3.8kg battery 
+would increase in cost by $6.35, an approximate 1% increase in cost.44 
+4.58. BSC also submits that the Scheme is designed to put downwards pressure on the 
+$0.04 per EBU levy amount by providing industry certainty for investment and by 
+encouraging innovation. BSC proposes to conduct annual reviews of the levy and set 
+the levy rate on a cost-recovery basis with any excess revenue accruing to BSC to be 
+taken into account in adjustments to the levy rate. 
+4.59. The ACCC considers that it is appropriate for the levy proposed for Eligible Batteries in 
+Australia to be set with reference to Australian conditions and circumstances and 
+therefore it was appropriate for BSC to use independent studies focused on Australia 
+to determine the initial levy rate. 
+4.60. The ACCC notes that the levy will result in an increase of up to 6% in the price of 
+certain batteries to consumers. However, as discussed earlier, the ACCC considers 
+that to the extent that consumers pay closer to the full cost of the use and disposal of 
+batteries, the price increase that may occur due to the levy is likely to signal a more 
+(rather than less) efficient allocation of resources in the economy.  
+4.61. Further, the ACCC notes BSC’s submissions that the Scheme is designed to put 
+downwards pressure on the levy amount, which will be subject to annual reviews. 
+4.62. Overall, the ACCC accepts that the levy is likely to represent a relatively small 
+increase in the overall retail price for most Eligible Batteries. The ACCC considers that 
+this limited increase in Eligible Battery prices, directed at providing for the appropriate 
+disposal and re-use of end of life batteries, is unlikely to constitute a material public 
+detriment. 
+Impact of the levy on participating businesses 
+4.63. Some interested parties have suggested that the Scheme could place participating 
+businesses at a disadvantage when selling goods (containing batteries) that 
+consumers could purchase directly from overseas suppliers because the Australian 
+businesses would have to incorporate the levy and foreign suppliers would not.  
+4.64. BSC submits that it is very unlikely that significant quantities of goods would be 
+purchased in this manner, and, as such, would be unlikely to meet the minimum import 
+volume that triggers the levy obligation in any event. 
+4.65. The ACCC considers that any loss of sales faced by participating businesses due to 
+higher prices (incorporating the levy) is likely to be offset by the ability for businesses 
+to signal their environmental credentials by participating in the Scheme and therefore, 
+does not constitute a public detriment.  
+                                               
+42  
+Scheme Design, pages 41-45. 
+43  
+Based on an indicative sale price of $14.82 per pack from Big W, Officeworks and Chemist Warehouse. The RRP is 
+$19.99. 
+44  
+Based on an indicative price of $590.00 for a generic 36V/15.4AH battery pack.  
+
+
+ 
+ 
+22 
+ 
+Administrative burden 
+4.66. Interested parties have raised concerns about the costs of becoming members of the 
+Scheme and the administrative burdens it imposes, particularly in relation to reporting 
+and audits. 
+4.67. BSC submits that participation in the Scheme occurs via accreditation, which does not 
+involve payment of fees and is independent of membership of BSC.  
+4.68. However, BSC acknowledges that most accredited parties will seek membership and 
+BSC will be actively encouraging them to join. The scheme design details two 
+categories of membership for BSC – financial membership ($1,000 per annum or 
+payment of the levy by liable parties) or associate membership (which has no fee). 
+4.69. BSC also acknowledges that accreditation involves a commitment to the proposed 
+safety, tracking and audit programs so that their activities can be verified, and data 
+gathered to understand the manner in which the recycling industry evolves.  
+4.70. As noted at paragraph 1.21, BSC proposes to offer a rebate of $2.50/kg for battery 
+collection in metropolitan areas, $3.50/kg in regional and remote areas (to account for 
+increased costs and logistics), $1/kg for sorting, and $1/kg for processing. 
+4.71. The ACCC is mindful that the Scheme only provides for a rebate to be made available 
+for businesses involved in the collection, sorting and recycling of batteries. As such it is 
+likely that there will be some cost to businesses outside these sectors (such as 
+retailers and importers) for activities required by the Scheme. However, the ACCC 
+understands that BSC has taken steps to reduce the administrative burden of 
+calculating levy obligations, such that the key details required from importers will be 
+the chemistry and volume of batteries imported.  
+4.72. While efforts have been made by BSC to reduce the administrative burden of 
+complying with the Scheme, the ACCC recognises that battery tracking, reporting 
+requirements and complying with audits impose some administrative burden on 
+participants on the Scheme, particularly smaller businesses.  
+4.73. Accordingly, the ACCC considers that the Scheme is likely result in some public 
+detriment through the administrative burden on participating businesses. 
+ACCC conclusion on public detriment 
+4.74. The ACCC considers that the Proposed Conduct is likely to result in some public 
+detriment through the trading restriction imposed by the Scheme which is likely to: 
+ 
+prevent non-members from competing in the supply of services to members of the 
+Scheme or themselves obtaining Eligible Batteries and  
+ 
+limit the number of recyclers who can service businesses that do not participate in 
+the Scheme  
+4.75. However, these detriments are likely to be largely mitigated by the exceptions to the 
+obligation on members of the Scheme to only deal with other Scheme members, the 
+ability for businesses to join the Scheme without charge, and the likely increase in 
+collection, sorting and recycling service availability over time. 
+4.76. The Scheme is also likely to result in some public detriment through the administrative 
+burden on participating businesses. 
+
+
+ 
+ 
+23 
+ 
+4.77. Subject to the condition at paragraph 5.6, the ACCC considers that the Proposed 
+Conduct is not likely to result in significant public detriment by increasing the likelihood 
+of a safety hazard in the form of an increased risk of ingestion of button batteries by 
+young children. 
+Balance of public benefit and detriment  
+4.78. For the reasons outlined in this determination, the ACCC is satisfied that the Proposed 
+Conduct is likely to result in a significant public benefit and that this public benefit 
+would outweigh any likely detriment to the public from the Proposed Conduct.  
+Length of authorisation   
+4.79. The Act allows the ACCC to grant authorisation for a limited period of time.45  This 
+enables the ACCC to be in a position to be satisfied that the likely public benefits will 
+outweigh the detriment for the period of authorisation. It also enables the ACCC to 
+review the authorisation, and the public benefits and detriments that have resulted, 
+after an appropriate period. 
+4.80. In this instance, the Applicant seeks authorisation for five years. BSC submits that they 
+expect it will take three years for the Scheme to become fully operational, and a five 
+year authorisation will allow time to observe the impact of the Scheme.  
+4.81. The ACCC considers that BSC’s time estimates are realistic and agrees that it is 
+appropriate for the period of authorisation to allow time for the Scheme to be 
+implemented and its effects observed. As such, the ACCC has decided to authorise 
+the conduct for five years. 
+5. Determination 
+The application 
+5.1. On 18 March 2020, the Applicant lodged application AA1000476 with the ACCC, 
+seeking authorisation under subsection 88(1) of the Act.  
+The authorisation test  
+5.2. Under subsections 90(7) and 90(8) of the Act, the ACCC must not grant authorisation 
+unless it is satisfied in all the circumstances that the Proposed Conduct would result or 
+be likely to result in a benefit to the public and the benefit would outweigh the 
+detriment to the public that would result or be likely to result from the Proposed 
+Conduct.  
+5.3. For the reasons outlined in this determination, and subject to the condition below, the 
+ACCC is satisfied, in all the circumstances, that the Proposed Conduct would be likely 
+to result in a benefit to the public and the benefit to the public would outweigh the 
+detriment to the public that would result or be likely to result from the Proposed 
+Conduct, including any lessening of competition.  
+5.4. Accordingly, subject to the condition below, the ACCC has decided to grant 
+authorisation AA1000476 until 26 September 2025. 
+                                               
+45  
+Subsection 91(1) 
+
+
+ 
+ 
+24 
+ 
+Conduct which the ACCC has decided to authorise  
+5.5. The ACCC has decided to grant conditional authorisation AA1000476 to enable BSC 
+to establish and operate a voluntary, industry-led stewardship scheme to enable 
+responsible management of all types of used batteries and for current and future 
+members of that scheme to implement it. The ACCC has decided to grant 
+authorisation in relation to the Scheme as described in the Scheme Design attached to 
+the application for authorisation and summarised in paragraphs 1.9 to 1.28. The ACCC 
+has decided to grant authorisation in relation to Division 1 of Part IV of the Act and 
+section 45 of the Act.  
+5.6. Authorisation AA1000476 is conditional on the following requirements: 
+a) BSC must develop, maintain and implement a ‘Button Battery Safety Strategy’ 
+that will be reflected in operational procedures concerning Button Batteries under 
+the Scheme, and submit a copy of that Button Battery Safety Strategy to the 
+ACCC for publication on its Public Register by no later than 26 September 2021, 
+or such later date as the ACCC agrees in writing. 
+b) The Button Battery Safety Strategy must describe: 
+a. the manner in which consumers will be encouraged to handle end of life 
+Button Batteries 
+b. what secure storage protocols BSC has developed (or is developing, as 
+the case may be) to improve button battery safety  
+c. what consumer education programs will be administered and the subject 
+matter that they will cover, and 
+d. what consumer awareness campaigns will be administered and the 
+subject matter that they will cover. 
+c) BSC must form a button battery advisory group (the Advisory Group) by 31 
+January 2021 to inform and guide the design of the Button Battery Safety 
+Strategy. BSC must:  
+a. invite the ACCC, Kidsafe, QLD Injury Surveillance Unit, Australian Battery 
+Recycling Initiative to be members of the Advisory Group, and 
+b. instruct the members of the Advisory Group to apply the following 
+hierarchy of objectives in the Button Battery Safety Strategy:  
+ 
+
+
+ 
+ 
+25 
+ 
+5.7. The ACCC may authorise the ACCC Adjudication Committee, a member of the ACCC 
+or a member of the ACCC staff, to exercise a decision making function under these 
+conditions on its behalf and that authorisation may be subject to any conditions which 
+the ACCC may impose.  
+5.8. The ACCC has decided to grant conditional authorisation AA1000476 for five years 
+until 26 September 2025. 
+6. Date authorisation comes into effect 
+6.1. This determination is made on 4 September 2020. If no application for review of the 
+determination is made to the Australian Competition Tribunal it will come into force on 
+26 September 2020. 

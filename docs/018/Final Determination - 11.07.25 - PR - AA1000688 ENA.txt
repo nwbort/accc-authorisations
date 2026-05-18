@@ -1,0 +1,3221 @@
+ 
+ 
+1 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Determination  
+Application for authorisation AA1000668 
+lodged by 
+Energy Networks Association Limited (trading as Energy Networks 
+Australia) and Electricity Generation and Retail Corporation (trading 
+as Synergy) 
+in respect of 
+national public key infrastructure for the management of consumer 
+energy resources 
+Authorisation number: AA1000688 
+ 
+11 July 2025 
+ 
+ 
+ 
+
+
+ 
+ 
+2 
+Summary 
+The ACCC has decided to grant authorisation with conditions, to enable the Applicants 
+and other specified parties to procure and implement a national ‘public key 
+infrastructure’ service for managing secure communication between consumer energy 
+resources (such as rooftop solar cells, batteries and electric vehicles) and parties in the 
+energy grid. The conditions impose governance representation and reporting 
+requirements. 
+The proposed conduct is intended to give effect to a national reform priority that was 
+agreed in 2024 by the Australian, State, and Territory governments in their ‘National 
+Consumer Energy Resources Roadmap’. As part of the proposed conduct, distribution 
+network service providers will be able to utilise the national public key infrastructure for 
+communications with devices to remotely limit or prevent devices’ electricity export into 
+the grid in times of significant excess production (known as an ‘emergency backstop’ 
+mechanism), rather than procuring individual, bespoke solutions for public key 
+infrastructure. The ACCC recognises that the proposed conduct is intended to address a 
+pressing need for energy grid stability and security, including in light of forecast system 
+stability issues in spring 2025. 
+As outlined below, the ACCC is satisfied that the proposed conduct is likely to result in 
+material near and medium-term public benefits, although it is also likely to result in 
+material longer-term public detriments, the exact nature and extent of which is unclear. 
+It is therefore not satisfied that the proposed conduct as described in the application is 
+likely to result in a public benefit that would outweigh any likely detriment to the public 
+from the proposed conduct. However, the ACCC considers that the risk of public 
+detriments arising is sufficiently mitigated such that it can be satisfied that the net 
+public benefit test is met if:  
+• 
+the conduct to be authorised is limited to the provision of PKI services to securely 
+manage communications using CSIP-AUS 
+• 
+authorisation be made with: 
+o a governance condition ensuring independent directors on NEPKI’s board 
+include a breadth of significant experience from the CER sector, electricity 
+market sector and OEM sector, and 
+o a reporting condition. 
+Public benefits  
+The proposed conduct is likely to result in a public benefit in the form of interoperability 
+of CER devices because, while it is possible interoperability could be achieved without 
+the proposed conduct, it is more likely to occur with the proposed conduct and more 
+quickly. Although this benefit has the potential to be significant, there is insufficient 
+material before us to determine its magnitude. 
+The ACCC considers that the proposed conduct is likely to result in cost savings through 
+removed duplication of costs for distribution network service providers and Synergy (if it 
+opts in). To the degree this results in distribution network service providers and Synergy 
+allocating saved resources more efficiently and/or passing those savings through to 
+consumers, this is likely to result in a public benefit. However, given the lack of 
+information supporting or quantifying what these ‘material’ cost savings would be, or 
+
+
+ 
+ 
+3 
+how they compare to the costs incurred in the future without the proposed conduct, the 
+size of this public benefit is unclear.  
+The ACCC also considers that the proposed conduct is likely to result in:  
+• 
+a small public benefit in the form of lower compliance costs and complexity for 
+manufacturers and installers 
+• 
+some marginal public benefit in the form of increased consumer choice and 
+device mobility.  
+The ACCC considers that the proposed conduct has the potential to result in a public 
+benefit in the form of increased system security and reliability occurring more quickly 
+than may otherwise occur in the future without the proposed conduct; and also the 
+potential to result in a public benefit in the form of higher-quality, more flexible and 
+scalable public key infrastructure. However, it does not have information before it such 
+that it can be satisfied that these public benefits are likely to result from the proposed 
+conduct. 
+Public detriments  
+The ACCC considers that the proposed conduct is likely to result in public detriment in 
+the form of some reduction or removal of competition for the acquisition and supply of 
+public key infrastructure services. 
+The ACCC considers that the proposed conduct has the potential to result in a public 
+detriment in the form of lack of sufficient industry representation, but that this would be 
+mitigated by a condition requiring that the independent directors appointed to NEPKI’s 
+board include a breadth of significant experience from the CER sector, electricity market 
+sector and OEM sector.  
+The ACCC also considers that the proposed conduct has the potential to result in public 
+detriment due to a lack of formal external oversight. However, it considers that the 
+likelihood of public detriment arising from the lack of oversight would be reduced by a 
+condition to increase transparency of the operations of NEPKI with regular reporting. 
+The ACCC also considers that the scope of the proposed conduct has the potential to 
+result in public detriment if it facilitates coordination or exclusive dealing associated 
+with future use cases. To mitigate this potential for public detriment to arise, the ACCC 
+has decided to grant authorisation for the proposed conduct only insofar as it relates to 
+‘the provision of PKI services to securely manage communications using CSIP-AUS’, as 
+proposed by the Applicants. Further (as is the case with all authorisations), should it 
+become apparent that unrelated coordination or exclusive dealing was occurring the 
+ACCC will consider its power to revoke the authorisation. 
+The ACCC does not have sufficient information before it to conclude that the proposed 
+conduct is likely to result in a public detriment in the form of higher prices for certain 
+industry participants, as compared to the future without the proposed conduct.  
+Lastly, the ACCC considers that the proposed conduct is unlikely to result in public 
+detriment with regard to governance, transparency and oversight in relation to:  
+• 
+potential conflicts of interest for distribution network service providers  
+• 
+ineffective dispute resolution mechanisms.  
+The ACCC has decided to grant authorisation until 30 June 2030.  
+
+
+ 
+ 
+4 
+1. The application for authorisation  
+1.1. On 26 November 2024, Energy Networks Association Limited (trading as Energy 
+Networks Australia) and Electricity Generation and Retail Corporation (trading as 
+Synergy) (the Applicants) lodged application for authorisation AA1000688 with the 
+Australian Competition and Consumer Commission (the ACCC). The Applicants are 
+seeking authorisation to enable themselves, and the other parties described at 
+paragraph 1.5 below, to engage in 4 phases of activity required to establish, and give 
+effect to, national energy Public Key Infrastructure (PKI) for the management of 
+consumer energy, until 30 June 2030 (the Proposed Conduct, as defined in paragraph 
+1.16 below).  
+1.2. This application for authorisation was made under subsection 88(1) of the 
+Competition and Consumer Act 2010 (Cth) (the Act). If granted, an authorisation 
+provides the relevant parties with protection from legal action under the specified 
+provisions in Part IV of the Act in respect of the specified conduct. The ACCC has a 
+discretion to grant authorisation, but must not do so unless it is satisfied in all the 
+circumstances that the conduct would result, or be likely to result, in a benefit to the 
+public and that benefit would outweigh the detriment to the public that would result, or 
+be likely to result, from the conduct (ss 90(7) and 90(8) of the Act (the authorisation 
+test)). 
+1.3. The Applicants also requested interim authorisation to enable them to engage in 
+phases 1, 2 and 3 of the Proposed Conduct while the ACCC considered the substantive 
+application. On 19 May 2025, interim authorisation was granted under subsection 
+91(2) of the Act.1 Interim authorisation will remain in place until the date the ACCC’s 
+final determination comes into effect, the application for authorisation is withdrawn, or 
+until the ACCC decides to revoke interim authorisation. 
+The Applicants  
+1.4. The Applicants are: 
+• 
+Energy Networks Association Limited (trading as Energy Networks Australia) 
+(ENA). ENA is a national industry body representing electricity transmission and 
+distribution network providers (DNSPs) and gas distribution network providers in 
+all states and territories 
+• 
+Electricity Generation and Retail Corporation (trading as Synergy) (Synergy). 
+Synergy is a Government of Western Australia state-owned corporation that both 
+generates electricity, and retails electricity and gas, in Western Australia. Synergy, 
+as a gentailer,2 is not a DNSP or a member of ENA, but holds responsibilities 
+around connection of consumer energy resources to the grid3 and as a potential 
+future user, would use the national energy PKI for similar purposes as the DNSPs 
+ 
+1  
+ See ACCC, Draft determination and Interim Authorisation, 19 May 2025. 
+2  
+A gentailer is a vertically integrated generator and retail business. 
+3  
+Synergy holds these responsibilities in collaboration with its sister Government of Western Australia state-owned 
+corporation, Western Power, which is a DNSP (and a party to the Proposed Conduct and member of ENA). These 
+responsibilities are typically held solely by a DNSP in the National Energy Market on the east coast: Application for 
+authorisation, 26 November 2024, at paragraph 1.3. 
+
+
+ 
+ 
+5 
+due to the unique responsibilities it holds under the Western Australian energy 
+system  
+ 
+         (the Applicants). 
+1.5. The Applicants seek authorisation on behalf of themselves and the following parties 
+who may engage in the Proposed Conduct:  
+• 
+ENA members, being: AusNet Electricity Services Pty Ltd, Citipower Pty Ltd, 
+Energex Limited, Ergon Energy Corporation Limited, Electricity Networks 
+Corporation (trading as Western Power), Jemena Electricity Networks (Vic) Ltd, 
+PowerCor Australia Limited, SA Power Networks and United Energy Distribution 
+Pty Limited 
+• 
+the Australian National University (ANU). The ANU will not enter into contracts for 
+PKI services, but will be closely involved in aspects of the Proposed Conduct 
+including by providing technical insight and advice which may be used in 
+evaluating tender responses and the design, build, and operation of the PKI4 
+• 
+future parties to the Proposed Conduct, being:  
+o National Energy PKI Limited (NEPKI), the not-for-profit company limited by 
+guarantee being established by ENA. NEPKI will be responsible for 
+procuring the PKI services from a single provider (via a request for tender 
+(RFT) process) and contracting with that provider, and supplying and 
+managing the operation of the PKI services to PKI consumers (including 
+facilitating the provision of PKI certificates through Certificate 
+Authorities5) 
+o any other DNSPs, gentailers and retailers which wish to engage in the 
+Proposed Conduct in the future and which meet certain technical, 
+governance and financial requirements which are to be determined by 
+NEPKI. DNSPs wishing to participate will need to comply with the 
+Certificate Practice Statement6 and other PKI policies relating to the 
+appropriate use of and reliance on PKI certificates.  
+Background  
+Policy rationale  
+1.6. The Applicants submit that the Proposed Conduct takes place in the context of 
+governments recognising that there is a policy need to manage the significant increase 
+in uptake of Consumer Energy Resources (CER) devices (such as rooftop solar panels, 
+ 
+4  
+The ANU, represented by the College of Engineering, Computing and Cybernetics, has expertise in the communication 
+standards for CER integration. ANU employees also chair and participate in the Distributed Energy Integration Program 
+Interoperability Steering Committee (alongside representatives from industry, government, and academia) to support the 
+development of industry standards underpinning interoperability capabilities for CER: Application for authorisation, 26 
+November 2024, at paragraph 3.2. 
+5  
+An entity which creates and issues digital certificates signed by the Certificate Authority binding the subscriber (PKI 
+Consumer) to the Public Key. 
+6  
+A statement of the practices that a Certificate Authority employs in issuing, managing, revoking, and renewing or re-keying 
+certificates. 
+
+
+ 
+ 
+6 
+solar batteries and electric vehicles) and the resultant risks to electricity grid stability. 
+In particular, where power exports from CER are high and general energy consumption 
+is low, there is risk of the energy system operating outside of secure operating 
+parameters (such as minimum system load limits), which could lead to localised or 
+wider blackouts.7  
+1.7. In recognition of this, several state and territory governments (in Victoria,8 
+Queensland,9 South Australia10 and Western Australia11) have implemented 
+‘emergency backstop requirements’ for solar CER; while NSW and the ACT are 
+currently consulting on the development of such requirements.12 As a result of the 
+emergency backstop rules that are already in place, some DNSPs have sourced their 
+own technical solutions for the communications necessary to facilitate their 
+emergency backstop capabilities. The status of each jurisdictions’ arrangements for 
+PKI for emergency backstop is discussed further in the Future with and without the 
+Proposed Conduct.  
+1.8. An emergency backstop is a capability for DNSPs, and Synergy (in Western Australia), 
+to remotely limit or prevent electricity export into the grid by CERs in times of 
+significant excess production. AEMO has stated that an emergency backstop includes 
+the capability to temporarily dial down or disconnect rooftop solar as a last resort in 
+emergency situations.13 AEMO has recommended that governments introduce 
+regulatory frameworks for emergency backstop mechanisms in all NEM mainland 
+regions by spring 2025, which is when AEMO is forecasting potential system stability 
+issues.14  
+1.9. In July 2024, energy and climate change ministers from the Australian, state and 
+territory governments agreed to publish a ‘National CER Roadmap’ (CER Roadmap). 
+The CER Roadmap identifies that a national reform priority is to ‘establish a secure 
+communication system for CER devices’ through establishing ‘a national not-for-profit 
+entity to manage PKI to operate and manage authentication of communications with 
+CER for backstops’. The CER Roadmap lists the Applicants’ ‘National PKI for Energy 
+project’ as a ‘dependency’ for this reform priority.15 The Applicants – noting that the 
+ 
+7  
+Applicants, Application for authorisation, 26 November 2024, p 5. 
+8  
+See the Ministerial Order Specifying Licence Condition 2024, made under ss 33AB(1)(a) and (c) of the Electricity Industry 
+Act 2000 (Vic): Applicants, Application for authorisation, 26 November 2024, p 17. 
+9  
+See the Queensland Electricity Connection Manual, which requires compliance with IEEE 2030.5 using CSIP-AUS: 
+Applicants, Application for authorisation, 26 November 2024, p 17. 
+10  
+The Electricity (General) Regulations 2012 (SA) reg 55E(4) permits the South Australian Technical Regulator to set 
+guidelines for ensuring that an inverter is “remote communications capable”. In turn, the Guideline for Remote Communications 
+Capabilities for Inverters requires that an inverter be compliant with the CSIP-AUS implementation guide: Applicants, 
+Applicants, Application for authorisation, 26 November 2024, p 17. 
+11  
+The Western Power Basic Embedded Generation Technical Requirements for emergency solar management provide 2 
+methods for compliance: API cloud control and a metering solution: Applicants, Application for authorisation, 26 November 
+2024, p 17. 
+12  
+NSW Government, New measures to manage rooftop solar exports during grid emergencies, 7 February 2025, accessed 12 
+May 2025 and NSW Government, NSW Emergency Backstop Mechanism and CER Installer Portal: Consultation Summary (May 
+2025), accessed 2 July 2025; ACT Government, Introducing Emergency Solar Backstop capability in the ACT, 17 March 2025, 
+accessed 12 May 2025. 
+13  
+Australian Energy Market Operator, Fact sheet: Operating electricity grid with rooftop solar, 1 November 2024; Applicants, 
+Application for authorisation, 26 November 2024, p 9, accessed 12 May 2025. 
+14  
+Australian Energy Market Operator, Supporting secure operation with high levels of distributed resources: A report for the 
+National Electricity Market, Q4 2024, p 10, accessed 12 May 2025. 
+15  
+The Department of Climate Change, Energy, the Environment and Water, National Consumer Energy Resources Roadmap 
+Powering Decarbonised Homes and Communities (July 2024), accessed 12 May 2025.  
+
+
+ 
+ 
+7 
+initial PKI service will be designed for emergency backstop, and the initial users will be 
+DSNPs – submit that the Proposed Conduct is necessary to give effect to this project. 
+1.10. The Department of Climate Change, Energy, the Environment and Water (DCCEEW) 
+(which prepared the CER Roadmap) submits that a key objective of the proposed PKI 
+entity is to provide a single, industry-wide solution and drive national consistency 
+among electricity network service providers, retailers and industry.16 The Independent 
+Chair of the Distributed Energy Integration Program Interoperability Steering 
+Committee (DEIP Interoperability Steering Committee) notes that the creation of a 
+national PKI approach has been well explored at a policy level and the Applicants’ 
+proposal is in line with previous recommendations, including from the Energy Security 
+Board.17  
+The Applicants’ project  
+1.11. The Proposed Conduct involves the procurement and delivery of a single, national PKI 
+service for managing secure communication with CER devices – rather than having a 
+patchwork of individual communication systems – in order to avoid risks to electricity 
+network system load.  
+1.12. State and territory governments’ requirements for emergency backstop require (or are 
+expected to require) that DNSPs and Synergy implement backstop mechanisms that 
+adopt and comply with the CSIP-AUS communication standard (‘Common Smart 
+Inverter Profile-Australia’18) – a standard that establishes the shared language (or 
+‘communications protocol’) that enables communications between CER devices and 
+DNSPs.19 
+1.13. Public Key Infrastructure is a cybersecurity technology that helps secure CSIP-AUS 
+communications between a party (such as a utility, retailer or aggregator) and a CER 
+device. PKI is one means of securing CSIP-AUS communications, using authentication 
+and encryption processes carried out over the internet. PKI utilises digital ‘certificates’ 
+installed within CER devices and public-private key pairs to verify the ‘identity’ of a CER 
+device and encrypt communications with it. A CER device responds to the 
+communication because the certificate – which is issued by a Certificate Authority – 
+acts like a digital passport, that helps it be recognised as a trusted device. This creates 
+a trust relationship to manage with hardware, software, people, policies, and 
+procedures.20 
+1.14. Under a single, national PKI, there would be one Certificate Authority rather than 
+multiple (see the ‘Smart Energy Root Certificate Authority’ shown in Figure 1) which 
+would issue digital certificates for use by other entities (that is, for deployment on 
+CERs by Original Equipment Manufacturers (OEMs), and for management by DNSPs 
+and Synergy). The Applicants submit that this would mean that devices secured under 
+a national PKI would trust and decrypt communications from other devices because 
+ 
+16  
+Department of Climate Change, Energy, the Environment and Water, Submission on initial consultation, 13 December 2024, 
+p 1. 
+17  
+Applicants, Application for authorisation, 26 November 2024, Annexure 3. 
+18  
+CSIP-AUS is based on the international standards (IEEE 2030.5), adapted for needs within the NEM. 
+19  
+See for example: NSW Government, NSW Emergency Backstop Mechanism and CER Installer Portal: Consultation 
+Summary (May 2025), accessed 2 July 2025, p 5. 
+20  
+Applicants, Application for authorisation, 26 November 2024, at paragraph 3.2; Energy Networks Australia, Securing the 
+future of customer energy resources through PKI, 14 November 2024, accessed 12 May 2025.  
+
+
+ 
+ 
+8 
+they would have trusted ‘roots’, and CER devices could therefore move from one 
+DNSP’s management to another’s.21  
+ 
+Figure 1: Multiple SERCAs versus Single SERCA22 
+ 
+1.15. NEPKI – of which ENA, but not Synergy, will be the founding member – will be 
+responsible for procuring the PKI from a single PKI service provider (via an RFT 
+process) and contracting with that provider; and implementing and managing the 
+operation of the PKI services to PKI consumers, including through facilitating the 
+provision of PKI certificates to users through Certificate Authorities.23 NEPKI’s other 
+objects include:  
+• 
+establishing arrangements for, and providing access to, PKI Consumers (as 
+defined below), on a fair and non-discriminatory basis 
+• 
+owning and controlling computer systems, data, and security devices used in 
+connection with the operation of PKI 
+• 
+developing and promoting cyber safety and asset interoperability in support of 
+the principle of lowest cost for electricity consumers 
+ 
+21  
+Applicants, Application for authorisation, 26 November 2024, at paragraph 3.2. 
+22  
+Applicants, Applicants’ response to ACCC request for further information, 24 January 2025, at paragraph 2.2. 
+23  
+An entity which creates and issues digital certificates signed by the Certificate Authority binding the subscriber (PKI 
+Consumer) to the Public Key. 
+
+
+ 
+ 
+9 
+• 
+developing and managing the certification framework for CERs.24 
+The Proposed Conduct  
+1.16. The Applicants are seeking authorisation for themselves and the other parties 
+described in paragraph 1.5 to propose, discuss, enter into, or give effect to any 
+contract, arrangement or understanding necessary to carry out the following 4 phases 
+of activity: 
+1. Phase 1 – collaborative evaluation of PKI service providers’ responses to NEPKI’s 
+RFT for the provision of PKI and related services which will be provided by NEPKI 
+to ‘PKI Consumers’ through ‘PKI Consumer Agreements’ 
+2. Phase 2 – the entry by NEPKI into a ‘PKI Service Deed’ with a selected PKI service 
+provider for the design, build, and operation of PKI and related services to be 
+supplied by NEPKI to PKI Consumers (PKI Service Deed) 
+3. Phase 3 – the delivery of the PKI Service Deed between NEPKI and the contract PKI 
+service provider, beginning with the design and build of the PKI and its associated 
+items, and 
+4. Phase 4 – operational ‘go live’ delivery of PKI services by NEPKI to PKI Consumers 
+and the associated usage of the PKI services by PKI Consumers for a term up to 5 
+years 
+(the Proposed Conduct). 
+1.17. Authorisation is sought until 30 June 2030.  
+1.18. The Applicants requested interim authorisation to carry out Phases 1, 2 and 3 of the 
+Proposed Conduct. 
+1.19. The Applicants submit that DNSPs and Synergy will continue to have the option to 
+individually procure their own PKI.25  
+1.20. The Applicants submit that the initial PKI use case is emergency backstop services for 
+CER for DNSPs and Synergy. The Application defines CER as small-scale resources 
+that generate/store energy owned by consumers, and which are capable of being 
+connected to electricity networks (including rooftop solar cells, batteries, and electric 
+vehicles). These resources may change over time as technology develops. However, 
+the Applicants submit that a national PKI will also provide the framework for 
+implementation of additional use cases identified in the CER Roadmap (such as 
+electric vehicle charging and virtual power plants).26  
+ 
+24  
+Applicants, Applicants’ response to ACCC request for further information, 24 January 2025, Annexure 2. 
+25  
+Applicants, Applicants’ response to ACCC letter, 16 April 2025, page 20. 
+26  
+Applicants, Application for authorisation, 26 November 2024, pp 7, 24. In a virtual power plant, a collection of batteries 
+operate as a network for energy generation. Small amounts of energy stored in many individual home solar batteries add 
+up to large amounts that can be used to help balance out supply and demand on the electricity grid: see Solar Victoria, 
+How does a virtual power plant work?, 23 April 2025, accessed 12 May 2025. 
+
+
+ 
+ 
+10 
+1.21. The Applicants submit that the organisations within the Australian energy sector that 
+will use the PKI services (PKI Consumers) include:27 
+• 
+DNSPs, who manage the distribution of electricity and integrate CERs into the 
+energy grids. They will utilise PKI to implement the emergency backstop in 
+accordance with AEMO guidance and state requirements; and will authorise 
+access for their OEMs and Aggregators to the PKI system and undertake ongoing 
+monitoring  
+• 
+OEMs, the manufacturers of CER devices who install the certificates at the point 
+of manufacture. The ACCC notes that OEMs are competing to supply CER to 
+wholesalers and consumers, and these are then physically installed by installers 
+• 
+Cloud Aggregators (Aggregators), who remotely manage groups of CERs 
+including for export into the grid, to provide services to DNSPs, retailers or to 
+participate in the energy market 
+• 
+Retailers and gentailers: Synergy (a gentailer) will use the PKI for similar purposes 
+as DNSPs and Aggregators (if it opts in). Retailers may also seek to use CER in 
+‘virtual power plants’ to manage their financial exposures in energy markets. The 
+ACCC notes that retailers are involved in the two-way supply of electricity from 
+CER to and from the grid. 
+1.22. The governance arrangements for the Proposed Conduct are discussed in detail under 
+the public detriments related to governance, transparency and oversight. 
+1.23. The Applicants provide the following further detail on the 4 Phases of activity under 
+the Proposed Conduct, summarised below (and outlined in full at section 4.3 of the 
+Application). 
+1.24. Under Phase 1 (RFT response evaluation, ~ 1 month), the Applicants will coordinate 
+the joint evaluation of responses to the RFT through an assessment panel. The 
+assessment panel will provide guidance to NEPKI’s decision-making in the 
+procurement process and will comprise of the Applicants, ANU, and DNSPs who are 
+parties to the Proposed Conduct. This is necessary to ensure that key issues of 
+stability and technical compatibility, governance and other capabilities are effectively 
+considered by the parties who will ultimately be PKI Consumers, as it is not feasible for 
+the Applicants alone to make fully informed assessments regarding the highly 
+technical nature of the PKI needed to effectively cater for PKI Consumers’ needs. 
+1.25. Under Phase 2 (contract negotiation and entry into PKI Service Deed, ~ 3 weeks), 
+NEPKI will select a single provider of the PKI Solution, enter into commercial 
+negotiations with that provider and (after briefing the Working Group28 on its decision), 
+enter into the PKI Service Deed. The Applicants submit that:  
+• 
+The PKI Service Deed will set out 3 delivery stages (the design, build and 
+operation of PKI services) and include other key provisions relating to security, 
+confidentiality, IP, insurance, dispute resolution and governance. 
+ 
+27  
+Applicants, Application for authorisation, 26 November 2024, at 5.3. 
+28  
+The group of parties (ENA, Synergy, ANU and certain DNSPs) who in 2024 began undertaking initial work on this national 
+PKI project, which included assisting with and providing input into the establishment of NEPKI and the procurement process for 
+the PKI Solution. 
+
+
+ 
+ 
+11 
+• 
+The term of the PKI Service Deed is expected to be up to 5 years. Following this, 
+dependant on the success and ongoing need for the service, NEPKI will place a 
+new RFT for the provision of the required services.  
+• 
+NEPKI will pay the PKI service provider, per the PKI Service Deed terms. 
+• 
+PKI users will pay NEPKI costs for the establishment and ongoing management 
+of the PKI services (subject to any subsidisation through grant funding).   
+1.26. Under Phase 3 (contract delivery: design and build, ~ 8 weeks), the parties to the 
+Proposed Conduct and the PKI service provider will engage on the further tailored 
+design of the PKI and Certificate Policies.29 It will define a PKI service delivery model 
+which creates PKI certificates, including designing/implementing a ‘root certificate 
+authority’, the Manufacturer Issuing Certificate Authority(ies) used by OEMs to issue 
+CER certificates, a test environment and support services. 
+1.27. Under Phase 4 (contract delivery: operational stage), NEPKI will implement and 
+manage the operation of the PKI, including by providing PKI certificates through 
+Certificate Authorities (controlled by NEPKI) to PKI Consumers. To give effect to the 
+operation of the PKI:  
+• 
+NEPKI will enter contracts with each PKI Consumer (being DNSPs who are parties 
+to the Proposed Conduct, OEMs and Aggregators) for the provision of PKI 
+services (PKI Consumer Agreements). These will govern the relationship between 
+NEPKI (as the entity controlling the Certificate Authorities) and the PKI Consumer 
+as holder of the Certificate, including by incorporating the Certificate Policies and 
+Certificate Practice Statements. 
+• 
+PKI Consumers will be required to provide NEPKI with certain information 
+regarding the CERs connected to their network and technical requirements of 
+DNSP servers. 
+1.28. The Applicants submit that the operational stage cannot take place unless the ACCC 
+grants final authorisation. DNSPs who are currently using self-sourced PKI services to 
+meet their emergency backstop requirements (as well as Synergy, if it chooses to 
+participate, which may have a self-sourced temporary solution in place before 
+transitioning) would transition away from those services upon acquiring the national 
+PKI services from NEPKI. 
+1.29. The Applicants submit that DNSPs will only have access to data or information they 
+provide to NEPKI, and the technical data/information they need from NEPKI to enjoy 
+the benefit of the services (that is, to use the certificates). The certificate policy for 
+each certificate will treat each certificate holder equivalently and (subject to any 
+necessary audit rights required to demonstrate this) PKI Consumers will not have 
+details of certificates issued to other PKI Consumers.30 
+ 
+29  
+A set of rules that indicate the applicability of the Certificate to a particular community and/or class of applications with 
+common security requirements. 
+30  
+Applicants, Applicants’ response to ACCC letter, 16 April 2025, page 21. 
+
+
+ 
+ 
+12 
+2. Consultation 
+2.1. The ACCC invited submissions from a range of potentially interested parties including 
+major energy competitors, network providers, retailers, industry peak bodies, state and 
+federal government and relevant regulatory bodies. 
+2.2. Public submissions by the Applicants and interested parties are on the public register 
+for this matter.  
+Initial consultation  
+2.3. As part of its initial consultation, the ACCC received 8 submissions from interested 
+parties in relation to the application.  
+2.4. The following parties provided submissions in support of the application for 
+authorisation:  
+• 
+Department of Climate Change, Energy, the Environment and Water (DCCEEW) 
+noted that establishing a not-for-profit entity to support the delivery of PKI is a 
+priority under the CER Roadmap, and that a single industry-wide approach is 
+preferable to a competitive market where multiple PKI service providers produce 
+similar but different authentication certificates. DCCEEW submitted that it 
+anticipates manufacturers, installers and consumers can benefit from a single 
+PKI solution through better efficiency, lower compliance costs and the ability to 
+accommodate emerging CER technologies. DCCEEW also submitted that it does 
+not expect that a single not-for-profit entity establishes competition risk and that 
+the Proposed Conduct will not preclude additional future providers. 
+• 
+Australian Energy Market Operator (AEMO), as the entity responsible for 
+operating Australia’s energy market, submitted that the Proposed Conduct is of 
+national importance and aligned with the government objectives set out in the 
+CER Roadmap. AEMO stated it considers the provision of a nationally consistent 
+approach will provide significant public benefits to the Australian energy market 
+and energy consumers. AEMO accepted the Applicants’ claimed public benefits 
+of lower network costs, a faster uptake of PKI in the Australian energy sector, 
+improved compliance through lower costs and reduced complexity for 
+manufacturers and installers, interoperability through a single PKI solution, and 
+improved cyber security. 
+• 
+Tesla Motors Australia Pty Ltd (Tesla) submitted that authorisation is a step 
+towards national consistency. Tesla submitted that a harmonised 
+implementation of CSIP-AUS supported by a single PKI technology for the energy 
+sector, is critically important in reducing the complexity and cost in connecting 
+devices (including costs for consumers) and increasing efficiency in future 
+energy systems. The current fragmented solutions of individual networks 
+increase costs and complexity with deploying assets in Australia. 
+
+
+ 
+ 
+13 
+• 
+ENGIE Australia & New Zealand (ENGIE), a global operator in the business of 
+electricity, natural gas and energy services,31 submitted that it supports initiatives 
+that will more efficiently integrate CER devices into the system and facilitate 
+interoperability; and that a centralised service that drives standardisation across 
+distribution networks would help to lower costs and result in more value that can 
+be provided to consumers. ENGIE also noted that a centralised service could 
+support the communication of price signals between networks and retailers, and 
+enhance the energy services that could be provided via virtual power plants. 
+• 
+The Clean Energy Council (CEC) submitted that a single and national PKI is an 
+important and necessary requirement to achieving CER benefits. Specifically, CEC 
+submitted that a national PKI framework will minimise complexity and costs for 
+the upstream side of the market in developing, retailing and installing 
+orchestrated CER. 
+Australian Energy Council 
+2.5. The Australian Energy Council submitted that authorisation should be conditional on a 
+requirement that NEPKI’s Constitution be amended to provide for representation, at the 
+ownership and director level, from other industry bodies capable of representing other 
+industry stakeholders (such as AEMO, OEMs and retailer representatives). 
+Alpha ESS 
+2.6. Alpha ESS, an OEM involved in the energy sector, provided a submission that 
+recognised both potential benefits and concerns with the application. Alpha ESS 
+submitted that the PKI system in the Applicants’ Proposed Conduct has significant 
+implications for its role in supporting CER. 
+2.7. In support, Alpha ESS submitted that the Proposed Conduct could promote 
+standardisation for equipment design, enabling OEMs to develop interoperable 
+equipment, and streamline market entry; facilitate deployment of advanced 
+technologies; and that it could encourage collaborative innovation between OEMs, 
+utilities, and other stakeholders. 
+2.8. However, Alpha ESS considered that there needs to be clear guidelines and 
+transparency for OEMs and that the initial implementation costs for OEMs should not 
+outweigh the long-term benefits. Alpha ESS also submitted that smaller OEMs may 
+face challenges in meeting the technical or financial requirements of PKI compliance, 
+and that anti-monopolistic policies must be imbedded in the PKI framework so it does 
+not inadvertently favour large manufacturers or incumbents. Alpha ESS further 
+submitted that periodic reviews should be included throughout authorisation to allow 
+for adjustments based on market and technological developments. 
+The Tech Council of Australia (TCA) 
+2.9. The TCA provided a submission opposing the application for authorisation. The TCA 
+submitted the proposed public benefits of the application cannot be realised without 
+an independent authority with demonstrated expertise in managing PKI infrastructure. 
+It submitted that the Applicants lack the technical experience in delivering a 
+ 
+31  
+In Australia, ENGIE provides electricity and gas to retail customers across Victoria, South Australia, New South Wales, 
+Queensland, and Western Australia, through access to innovative products that have a focus on CER (such as residential virtual 
+power plants and electric vehicle charging): see ENGIE, Submission on initial consultation, 13 December 2024. 
+
+
+ 
+ 
+14 
+nationwide PKI for CER. The TCA further submitted that the ENA will not be an 
+impartial administrator of PKI, given its conflicting priorities of representing its 
+members and making CER certification decisions. 
+2.10. The TCA acknowledged the critical need for better coordination of CER across 
+Australia’s energy grid, however, the TCA submitted the ACCC should reject the 
+application until a more qualified and impartial PKI vendor emerges to ensure it drives 
+CER coordination, integration, and innovation while aligning with Australia’s 
+sustainability goals. 
+ACCC’s request for information and Applicants’ submission in response 
+2.11. On 20 December 2024, the ACCC sought further information from the Applicants about 
+the potential PKI providers, the governance and structure of NEPKI, and arrangements 
+for ensuring that decisions are non-discriminatory and take account of wider public 
+interest considerations. 
+2.12. On 24 January 2025, the Applicants provided a response to interested party 
+submissions and the ACCC’s request for information.32 This submission is discussed 
+in the Assessment below, but broadly:  
+• 
+The Applicants outlined their initial proposed governance arrangements for NEPKI 
+(which they were still working with government on); and explained that the 
+specifics of several matters (such as pricing, dispute resolution, and the specific 
+mechanisms and operations of NEPKI) cannot be determined until Phase 2 of the 
+Proposed Conduct.  
+• 
+In response to interested parties’ submissions, the Applicants submitted that ENA 
+will not be the party delivering the PKI service; that NEPKI’s board will have a 
+majority of stakeholder/independent directors, bound by the objects in its 
+Constitution; and that there is no intention or incentive for NEPKI to discriminate 
+against any PKI Consumer or class. 
+Subsequent consultation 
+2.13. On 27 February 2025, the ACCC wrote to the Applicants33 raising concerns in relation 
+to the Proposed Conduct arising from the fact that a number of aspects of the 
+arrangements were yet to be finalised or proposed to be dealt with in a way that 
+appeared likely to significantly affect the ACCC’s application of the authorisation test. 
+Broadly, the ACCC was concerned that:   
+• 
+The governance arrangements, which were in draft form or yet to be determined, 
+were not sufficiently established for the ACCC to make a proper assessment. 
+• 
+In any event, the governance arrangements may not be sufficient to ensure that 
+decision making is representative of industry stakeholders, ensures non-
+discriminatory access, and adequately takes into account the wider public interest. 
+Particular concerns included the potential for conflicts of interest to arise; a lack of 
+independence and industry representation from the outset; and a lack of clarity as 
+to whether oversight and transparency would be sufficient, whether dispute 
+ 
+32  
+See Applicants, Applicants’ response to ACCC request for further information, 24 January 2025. 
+33  
+See ACCC, Letter to the Applicants,  27 February 2025. 
+
+
+ 
+ 
+15 
+resolution would be effective, or concerning how NEPKI’s role/governance would 
+evolve with future use cases. 
+• 
+Additional concerns, including that it is unclear whether public detriment might 
+arise from the pricing framework or guidelines on integration for PKI Consumers 
+(neither of which were finalised) or from DNSPs’ access to data and information 
+generated under the PKI; and the apparent risk associated with having a single 
+point of failure due to having only one PKI services provider.  
+2.14. On 16 April 2025, the Applicants provided a response to the ACCC’s letter, which: 
+• 
+outlined revised governance arrangements, under which NEPKI will have a majority 
+independent board and open company membership, with voting rights distributed 
+proportionately amongst classes to ensure industry-wide representation  
+• 
+submitted that many of the concerns raised would also arise in the absence of the 
+Proposed Conduct (that is, individually sourced PKI solutions), or are not 
+addressed through individual PKI arrangements but are now addressed through the 
+revised governance arrangements 
+• 
+submitted that the future without cannot result in the public benefits accruing to a 
+national PKI, including superior system security and stability and avoiding the 
+compounding effect of multiple onboarding, validation and compliance processes 
+for OEMs and Aggregators 
+• 
+stated that Synergy will no longer be a founding member of NEPKI (forgoing a seat 
+on the Board), although it may elect to become a member in due course 
+• 
+reaffirmed the Applicants’ request for interim authorisation 
+• 
+stated that should the ACCC make a request to extend the current statutory 
+timeframe for its determination, an extension to 14 July 2025 will be agreed. 
+2.15. The ACCC sought further views from interested parties on the Applicants’ response 
+and received 14 submissions. 
+2.16. The TCA (jointly with the Consumer Energy Tech Alliance, an initiative of the TCA), 
+provided an additional submission opposing the application for authorisation and the 
+Applicants’ revisions. The TCA submitted ongoing concerns with the Applicants’ 
+revised governance framework and outlined a series of recommendations and 
+proposed amendments. In response, the Applicants provided a submission 
+disagreeing with these recommendations.34 Both submissions are discussed in the 
+ACCC’s Assessment below. 
+2.17. The ACCC received a further late submission from the TCA very shortly before making 
+its draft determination. This submission clarified or reinforced the points made in the 
+TCA’s previous submissions. The ACCC has had further regard to this submission in 
+making its final determination. 
+ 
+34  
+Applicants, Applicants’ response to interested party submissions, 7 May 2025. 
+
+
+ 
+ 
+16 
+2.18. The other 13 submissions were supportive of the application, with 9 expressing their 
+support for the revised governance model.35 In addition, the following points were 
+made:   
+• 
+Essential Energy submits a single, national PKI solution in NEPKI will be the most 
+technically and economically efficient solution for the industry.  
+• 
+CitiPower, Powercor and United Energy (3 of the 5 DNSPs in Victoria) provided a 
+joint submission noting that they have heard from the industry that there should 
+be greater alignment and harmonisation at a national level. 
+• 
+AusNet submits support for the NEPKI initiative to deliver value for customers 
+and help progress the transition to a net-zero energy system in Australia. 
+Similarly, Ausgrid and CEC both submit the Proposed Conduct is an important 
+stepping stone to a customer-led renewable energy future for Australia and that 
+the proposed changes represent pragmatic and necessary steps for an efficient 
+and equitable energy market. 
+• 
+NSW Department of Climate, Change, Energy, the Environment and Water 
+submits the development of a consistent PKI is a key enabler for the 
+establishment of an effective emergency solar backstop mechanism in NSW. 
+• 
+The ACT Government Environment, Planning and Sustainable Development 
+Directorate expresses support for the timely availability of a national PKI option 
+with an independent board, open membership, and commitment to cyber safety 
+and interoperability. It further comments that national harmonisation in a PKI 
+approach will maximise Australia’s adaptive response to grid challenges. 
+• 
+Jemena Limited submits the proposal for a single, industry-wide PKI solution 
+addresses both a current and emerging need for national consistency, security, 
+and operational efficiency in managing distributed energy resources. Jemena 
+Limited further submits the request for interim authorisation is reasonable and 
+necessary to enable timely development of infrastructure in line with AEMO 
+timelines.  
+Consultation following the draft determination 
+2.19. On 19 May 2025, the ACCC issued a draft determination proposing to grant 
+authorisation for 5 years. On 20 May 2025, the Applicants agreed to an extension of 
+the statutory timeline until 14 July 2025. A pre-decision conference was not requested 
+following the draft determination.  
+2.20. The ACCC received 6 interested party submissions in response to the draft 
+determination. The Applicants provided a response to the draft determination, as well 
+as a response to interested party submissions.  
+2.21. In their response to the draft determination, the Applicants submitted that:  
+• 
+In relation to the proposal in the draft determination to grant authorisation for the 
+proposed conduct only insofar as it relates to the ‘initial use case’ (that is, solar cell 
+ 
+35  
+See submissions from Ausgrid, CEC, NSW DCCEEW, AEC, Ausnet, Essential Energy, Endeavour Energy, SA Power 
+Networks, and CitiPower Powercor and United Energy, all available on the ACCC’s public register. 
+
+
+ 
+ 
+17 
+and battery orchestration via CSIP-AUS for emergency backstop and dynamic 
+operating envelopes), the Applicants raised concerns about the impracticality of 
+doing so and likelihood this would limit uptake of the PKI solution. The Australian 
+Energy Council, Smart Connect and DCCEEW raised similar concerns. This is 
+discussed under the Public detriment regarding Risks of expanding PKI to future 
+use cases.   
+• 
+They have no concerns in principle with the reporting condition proposed in the 
+draft determination, but do raise a few matters regarding the particular information 
+required to be included in the reports (discussed further under Conditions of 
+authorisation). 
+• 
+Certain references in the draft determination inaccurately represent Synergy’s role, 
+given it is no longer a founding member of NEPKI. The ACCC has corrected the 
+references identified by the Applicants in its final determination.  
+2.22. The following parties provided submissions that supported the conclusion in the draft 
+determination, with some caveats:  
+• 
+The Australian Energy Council, Smart Connect and DCCEEW do not support the 
+proposed limitation to the initial use cases only. DCCEEW submits the potential 
+limitation may curtail DNSPs from efficient development of PKI solutions to meet 
+current use case needs and initial authorisation for additional use cases would be 
+preferred. The Australian Energy Council also notes that authorisation is not the 
+appropriate mechanism to address concerns the ACCC has raised around the roles 
+and responsibilities that energy sector participants are allowed to undertake; rather 
+that this issue should be addressed through the CER Taskforce.  
+• 
+Anchoram Consulting, a consulting firm advising the energy market, expresses full 
+support for the establishment of NEPKI. It endorses NEPKI’s not-for-profit structure 
+and inclusive governance model and considers that support for CER integration will 
+advance Australia’s transition to a more decentralised and sustainable energy grid.  
+2.23. Two interested parties raised concerns with the draft determination and/or 
+application:  
+2.24. The Tech Council of Australia provided a submission opposing the draft 
+determination. It considers that the ACCC should defer authorisation as it risks locking 
+in governance arrangements, which it considers deficient, that a future statutory 
+authority may need to revisit or unwind. Should the ACCC grant authorisation, the TCA 
+recommends only granting with the following adjustments:   
+1. Limiting authorisation to the emergency backstop use-case (digital operating 
+envelopes for rooftop solar and batteries during grid contingency events).  
+2. Granting authorisation for no more than 2 years, allowing time for the 
+establishment of the CER Technical Regulator and for meaningful governance 
+reforms to be implemented.  
+3. Mandating a designated CER representative on the NEPKI board (this being the 
+minimum structural safeguard). 
+2.25. Ross De Rango, founder of Vehicle Charging Solutions Australia, submits that it is 
+reasonable for the proposal to proceed for the purposes of limitation of export from 
+assets in consumer homes (including possibly home batteries and vehicle-to-grid in 
+
+
+ 
+ 
+18 
+future. However, he raises concerns with the PKI being used as a singular backend of 
+electric vehicle roaming arrangements across public electric vehicle charging 
+equipment, which he submits DNSPs are not the right entities to own and govern. 
+2.26. The Applicants provided a response to interested party submissions that:  
+• 
+made a number of observations in response to TCA’s submissions about NEPKI’s 
+governance arrangements and DNSP’s roles and incentives  
+• 
+explained why Mr De Rango’s reasons do not apply to what the NEPKI PKI will or 
+can do, or the scope of activity for which authorisation is sought  
+• 
+explained why it considers authorisation for 5 years is appropriate and a 2-year 
+term is not workable.  
+2.27. Submissions received from interested parties and the Applicants are discussed in the 
+Assessment section where relevant. 
+3. ACCC assessment 
+3.1. The Applicants have sought authorisation for Proposed Conduct in relation to Division 
+1 of Part IV of the Act (cartel conduct) and section 45 of the Act (contracts, 
+arrangements or understandings that restrict dealings or affect competition). 
+Consistent with subsections 90(7) and 90(8) of the Act, the ACCC must not make a 
+determination granting authorisation unless it is satisfied, in all the circumstances, 
+that the conduct would result, or be likely to result, in a benefit to the public and that 
+benefit would outweigh the detriment to the public that would result, or be likely to 
+result, from the conduct. 
+Relevant areas of competition 
+3.2. To assess the likely effect of the Proposed Conduct, the ACCC identifies the relevant 
+areas of competition likely to be impacted.   
+3.3. The Applicants submit that the Proposed Conduct involves participants in a range of 
+sectors such as electricity distribution services, electricity retail services, OEM 
+manufacturing and installation, and PKI services. However, the Applicants submit that 
+the Proposed Conduct does not affect how DNSPs and Synergy supply electricity 
+services downstream or the acquisition of power upstream, or how OEMs compete for 
+the supply of CER to wholesalers and consumers. 
+3.4. The Applicants submit that the relevant market or markets for the purposes of the 
+application are for the provision of a national PKI to facilitate effective management of 
+CER including for compliance with emergency backstop requirements. The Applicants 
+submit that ‘In the context of the Proposed Conduct, the RFT will seek specific, tailored 
+PKI services for a unique need: the provision of a national energy PKI to create a trusted 
+mechanism in which CERs can be managed in compliance with emergency backstop 
+
+
+ 
+ 
+19 
+requirements. The Applicants submit that this ‘service’ does not exist within a market in 
+which other services are readily substitutable’.36 
+3.5. The ACCC considers that precise parameters of the market may not be determinative, 
+but that the area of competition likely to be relevant to its assessment of the Proposed 
+Conduct is the acquisition and supply of PKI services for the management of CER in 
+Australia. 
+3.6. The ACCC considers that the Proposed Conduct may also affect competition for the 
+supply of services relating to the provision and/or management of CER to electricity 
+consumers.  
+Future with and without the Proposed Conduct 
+3.7. In applying the authorisation test, the ACCC compares the likely future with the 
+Proposed Conduct that is the subject of the authorisation to the likely future in which 
+the Proposed Conduct does not occur. 
+Applicants’ submission 
+3.8. The Applicants submit that DNSPs and Synergy will implement PKI for the 
+management of CER regardless of whether the Proposed Conduct is authorised. While 
+the future with the Proposed Conduct means there will be a national PKI available (but 
+not mandated), in the future without the Proposed Conduct, DNSPs and Synergy will 
+implement their own individual PKI solutions as a means of managing CER.37  
+3.9. The Applicants submit that the implementation of individual PKI solutions is already 
+underway by DNSPs in Victoria, Queensland, South Australia (South Australia Power 
+Networks), Western Australia (Synergy) and New South Wales (Endeavour Energy) on 
+an interim basis pending the establishment of a national PKI through the Proposed 
+Conduct. To ENA’s understanding, these interim solutions have been put in place due 
+to timing pressures, and those DNSPs intend to move to the national PKI delivered by 
+NEPKI once in place.38 The Applicants have confidentially provided details of the 
+individual solutions already (or in the process of being) procured and implemented by 
+DNSPs and Synergy.  
+3.10. The Applicants submit that DNSPs and Synergy will be able to implement their own PKI 
+in the future with the Proposed Conduct (that is, the use of the NEPKI PKI is not 
+mandatory and there is no mechanism through which the Applicants could make it 
+mandatory). Given the benefits of a national PKI, it is expected that most DNSPs will 
+use the NEPKI PKI.39 
+ 
+36  
+Applicants, Application for authorisation, 26 November 2024, p 20. 
+37  
+The Applicants submit that the likely counterfactual is therefore limited to the first of the 2 scenarios described in their 
+application. However they submit that in any event, the second scenario canvassed in the application – that there would be a 
+degree of collaboration between industry participants in relation to the development and implementation of PKI for the 
+management of CER – would not result in the benefits of the Proposed Conduct and would be likely to result in detriments 
+which are addressed by the revised NEPKI governance model. As discussed in paragraph 3.27, the ACCC has no information 
+before it to suggest that this is a likely counterfactual.  
+38  
+Applicants, Applicants’ response to ACCC letter, 16 April 2025, p 4. 
+39  
+Applicants, Applicants’ response to ACCC letter, 16 April 2025, footnote 2. 
+
+
+ 
+ 
+20 
+3.11. The Applicants submit that the factual and counterfactual differ in relation to a range 
+of key matters. In summary, they submit that in the factual:40  
+• 
+There is oversight from a PKI representative body (the PMA and ultimately the 
+NEPKI board), which does not exist in the counterfactual.  
+• 
+There is a requirement for non-discriminatory access to the PKI (per the NEPKI 
+Constitution) and for pricing to be non-discriminatory, which does not exist in the 
+counterfactual.  
+• 
+The NEPKI board will choose the PKI provider, although DNSPs can still choose to 
+select their own PKI provider. In the counterfactual, each DNSP and Synergy 
+chooses its own PKI provider with no requirement for external input.  
+• 
+OEMs will be involved as NEPKI company members and the NEPKI board will be 
+required to operate for the benefit of PKI Consumers, including OEMs. In the 
+counterfactual, the Applicants are not aware of any formal arrangements for an 
+OEM or Aggregator to influence the PKI. 
+• 
+As the NEPKI board is the decision maker on selecting the PKI provider, and 
+implementing and operating the PKI, broader stakeholder input is embedded into 
+decision making. In the counterfactual, DNSPs and Synergy are the decision 
+maker and are not required to seek input or consent from the broader CER 
+industry. 
+• 
+For inverter OEMs – instead of having to build the inverter systems to comply with 
+different requirements and certificate authorities for each DNSP’s and Synergy’s 
+PKI (which is expected to be more costly), they can build to a single set of 
+requirements for the NEPKI PKI. 
+• 
+DNSPs will require that only compatible CER assets can be installed (as they are 
+already licensed by government to manage and make decisions about CER within 
+their network areas), and this will remain the case in the counterfactual. 
+• 
+For broader stakeholders – a nationally harmonised PKI will reduce barriers to 
+entry and the ongoing cost to serve for all parts of the supply chain. In the 
+counterfactual, a jurisdictional approach will result in multiple chains of trust 
+needing to be managed by OEMs in their devices and cloud system, which creates 
+compounding cost and complexity in addition to the risk for diverging 
+requirements which can further exacerbate these issues. 
+• 
+PKI Consumers will not be locked into their partnership with NEPKI, but can exit 
+the service at their discretion (subject to paying a termination fee). It is unclear if 
+this will be the case in the counterfactual, as contractual arrangements will be at 
+the specific DNSP’s or Synergy’s discretion.  
+• 
+DNSPs (and Synergy if it opts in) will collectively pay for the PKI service (for CSIP-
+AUS) – whereas they would pay individually under the counterfactual.  
+ 
+40  
+Applicants, Applicants’ response to ACCC letter, 16 April 2025, Annexure 3. 
+
+
+ 
+ 
+21 
+• 
+NEPKI is required to be run on a non-for-profit basis – which is not a requirement 
+in the counterfactual.  
+• 
+The NEPKI board determines any changes to the PKI over time (which would in 
+practice require industry consultation given the proposed users of the PKI). In the 
+counterfactual the relevant DNSP or Synergy has sole discretion to determine and 
+implement any changes to the PKI. 
+3.12. The Applicants submit that they understand that the Australian Government is 
+currently not in a position to establish a Commonwealth body to provide the NEPKI 
+services. They also state there is no alternative impartial or independent authority able 
+to provide the PKI service; however if the Australian Government were to establish 
+such a body, the Applicants would be open to transferring NEPKI’s members to it.41 
+The Applicants note that the Australian Government does have an existing PKI 
+framework for accrediting platform providers as ‘Certificate Authorities’, called the 
+Gatekeeper PKI framework. However, even if a similar framework were imposed on 
+DSNPs, it would not facilitate interoperability or mobility of CER; and it would take 
+significant government investment to develop this over a number of years – the final 
+result of which would not achieve the same benefits as the current government policy 
+and NEPKI project.42 
+Interested party submissions 
+3.13. AEMO submits that in the absence of a single PKI provider, each DNSP provider will be 
+required to adopt their own PKI solution to meet the various emergency backstop 
+regulatory requirements that are being introduced across jurisdictions. 
+3.14. Tesla submits that currently each distribution network in Australia has or is looking to 
+implement CSIP-AUS integration in slightly different ways. 
+3.15. The Australian Energy Council submits it acknowledges the importance of a national 
+approach to PKI for CSIP-AUS to support the implementation of emergency backstops, 
+to reduce the need for bespoke solutions by individual networks, and for cyber 
+security. 
+3.16. Essential Energy, Ausgrid and NSW DCCEEW each submit that in the future without 
+the Proposed Conduct, each DNSP will need to implement a separate PKI. In their joint 
+submission, CitiPower, Powercor and United Energy submit that they already manage a 
+PKI to secure their communications with CER, and this was a necessary step to meet 
+their Victorian mandate as a national solution had not yet been established. 
+3.17. Essential Energy submits that DNSPs individually implementing a PKI is not preferred 
+mainly due to risk, time and cost considerations. Ausgrid submits that it will lead to 
+higher CER and integration costs, likely borne by industry participants and ultimately 
+passed onto energy customers. Ausgrid submits the lack of consistency will also 
+increase complexity, lower the industry security posture, worsening the customer 
+experience and increasing customer risk, which may serve to slow down the uptake of 
+CER and customer participation in the energy transition. NSW DCCEEW submits that 
+ 
+41  
+Applicants, Applicants’ response to ACCC request for further information, 24 January 2025, at paragraph 3.1. 
+42  
+The Department of Finance website indicates that the Gatekeeper framework is currently under review, as of 27 August 
+2024. 
+
+
+ 
+ 
+22 
+individual procurement will create multiple authentication processes which may have 
+negative implications for electricity network security and stability. 
+3.18. Smart Connect submits that despite various industry and government initiatives, 
+progress towards effective CER integration has been fragmented; and that current 
+efforts have resulted in inconsistent technology requirements, operational 
+performance issues, increased costs for manufacturers, insufficient cybersecurity and 
+limited market access.  
+3.19. Conversely the TCA, in its submission before the draft determination, submitted that 
+there are other plausible future scenarios that should be considered as ‘credible and 
+increasingly probable’ in the future without the Proposed Conduct, including the 
+establishment of a government-led body or the emergence of an improved, industry-
+driven alternative. Following the draft determination, the TCA expanded on this, 
+submitting that the Australian Government has commenced consultation on the 
+creation of a national CER Technical Regulator, expected to assume responsibility for 
+interoperability, cyber-security and data standards across rooftop solar, batteries, and 
+electric vehicles. It submitted that PKI governance falls squarely within this 
+prospective remit. For these and other reasons, the TCA recommends that 
+authorisation should be granted for no more than 2 years (discussed further under 
+Length of authorisation).  
+Applicants’ response 
+3.20. In response to the TCA’s submission, the Applicants submit there is no ‘real chance’ or 
+basis of a government-body or industry alternative to occur in the future without the 
+Proposed Conduct. To support this, the Applicants refer to the submissions and 
+support received from relevant governments and reference the CER Roadmap. The 
+Applicants also submit that in any event, the establishment of a government-led body 
+would likely be well outside the timeframes required for the national PKI solution; and 
+that should any potential or plausible counterfactual arise, there is opportunity for it to 
+be considered when an application for reauthorisation is made, should authorisation 
+be granted.43  
+3.21. In response to interested parties’ submissions to the draft determination, the 
+Applicants also noted that a 5-year period of authorisation allows for technological 
+advancements and market dynamics to continue to develop including ‘in anticipation 
+of governments’ and industry’s decisions on how to best manage CER at the end of the 
+5-year authorisation period’.  
+ACCC view 
+Participation in joint solution  
+3.22. The ACCC considers that in the likely future with the Proposed Conduct, all or most 
+DNSPs and Synergy will choose to participate in the joint procurement of PKI services 
+under the authorisation. The Proposed Conduct is not mandatory and DNSPs and 
+Synergy could choose to implement their own PKI solution in the future with the 
+Proposed Conduct (including at a later stage, when the joint PKI solution is already 
+operational). However, accepting that the joint solution is likely to be beneficial for 
+ 
+43  
+Applicants, Applicants’ response to interested party submissions, 7 May 2025. 
+
+
+ 
+ 
+23 
+DNSPs and Synergy (particularly the likely cost savings), its alignment with federal, 
+state and territory governments’ policy recommendations, and the support expressed 
+by governments for a national, harmonised approach,44 the ACCC considers that 
+DNSPs and Synergy are more likely to pursue joint solutions.  
+3.23. The ACCC considers that the likely future without the Proposed Conduct is that DNSPs 
+and Synergy will implement individual PKI solutions for managing CER based on the 
+requirements in their jurisdiction. Specifically, they will either continue to implement, 
+source new, or consider introducing, PKI solutions, as follows. 
+3.24. As noted above in paragraph 1.7, governments in South Australia, Victoria and 
+Queensland have introduced an emergency backstop requirement for certain new and 
+replacement solar CER. Therefore, DNSPs in each of these jurisdictions currently 
+manage their own PKI for emergency backstop45 (and in some cases, for other uses – 
+such as SA Power Networks which uses the same PKI to manage backstop and 
+flexible exports46). The ACCC understands that for older solar systems, jurisdictions 
+may implement methods other than PKI (which requires internet) for emergency 
+backstop communications.47  
+3.25. NSW48 and the ACT49 intend to implement (and at the time of writing were consulting 
+on) an emergency backstop requirement for solar CER. NSW states that it intends to 
+mandate emergency backstop mechanism requirements (alongside a CER installer 
+portal) from June 2026, and that it will ensure that CSIP-AUS will be the consistent 
+protocol for solar systems to support harmonisation of the emergency backstop in 
+NSW. NSW also states that it will continue to work with other jurisdictions and the 
+Australian Government to develop a nationally consistent approach to backstop 
+implementation. The ACT states it recognises the value of harmonising the emergency 
+backstop mechanism with NSW where possible and seeks to align its approach with 
+the intent of the CER Roadmap. 
+3.26. Regarding Western Australia, Northern Territory and Tasmania – AEMO’s 
+recommendation extends to ‘all mainland NEM regions’.50 However:   
+• 
+AEMO states it has worked with Energy Policy WA and Western Power to 
+implement emergency backstop capability for WA’s South West Interconnected 
+System. The Department of Energy, Mines, Industry Regulation and Safety (Energy 
+ 
+44  
+In Victoria, national consistency is regarded as critical in enabling industry readiness for CSIP-AUS requirements (this 
+includes the use of a single national product list of inverters with software communication channels compliant to CSIP-AUS: 
+see Engage Victoria, Victoria’s Emergency Backstop Mechanism for Rooftop Solar, 2 August 2023, accessed 12 May 2025. 
+Additionally see discussion on NSW and ACT Governments at paragraph 3.24. 
+45    See Ausnet (Vic), Interoperability & Test Plan, 2 September 2024, accessed 15 May 2025; CitiPower and Powercor (Vic ), 
+CitiPower and Powercor Utility Interconnection Handbook, n.d., accessed 15 May 2025; United Energy (Vic ), United Energy 
+Utility Interconnection Handbook, n.d., accessed 15 May 2025; Jemena (Vic ), Jemena Electricity Networks (Vic) Ltd Inverter 
+OEM Validation Test Procedure, 7 August 2024, accessed 15 May 2025; SA Power Networks, Dynamic Exports – Cyber Security 
+Requirements, 21 February 2024, accessed 15 May 2025; Ergon/Energex (Qld), SEP2 Client Handbook, 30 August 2024, 
+accessed 15 May 2025. 
+46   SA Power Networks, Dynamic Exports – Cyber Security Requirements, 21 February 2024, accessed 15 May 2025.  
+47  
+For example, South Australia uses ‘Enhanced Voltage Management’ and Queensland uses an Audio Frequency Load 
+Control system: see SA Power Networks, Solar curtailment for minimum system demand events, n.d., accessed 15 May 2025; 
+Queensland Government, Emergency Backstop Mechanism, 15 February 2025, accessed 15 May 2025. 
+48  
+Department of Climate Change, Energy, the Environment and Water, NSW Emergency Backstop Mechanism and Consumer 
+Energy Resources Installer Portal, February 2025, accessed 15 May 2025 and NSW Government, NSW Emergency Backstop 
+Mechanism and CER Installer Portal: Consultation Summary (May 2025), accessed 2 July 2025.  
+49  
+ACT Government, ACT Emergency Backstop Capability – Consultation Paper, 2025, accessed 15 May 2025. 
+50  
+Australian Energy Market Operator, Supporting secure operation with high levels of distributed resources: A report for the 
+National Electricity Market, Q4 2024, p 7, accessed 12 May 2025.  
+
+
+ 
+ 
+24 
+Policy WA (EPWA)) submits that under WA’s DER Roadmap (2024), Western 
+Power and Synergy were required to evaluate appropriate mandatory standards, 
+communications functionality, and protocols for the remote management of DER. 
+While the ACCC is unclear about the current status of emergency backstop 
+capability in WA, it does appear that the communications protocols adopted will 
+utilise PKI, given that EPWA submits that ‘PKI will ensure this communications 
+functionality is secure’.51  
+• 
+AEMO has recommended that Tasmania begin preparations to implement 
+backstop capability as a precautionary measure.52 However the ACCC has not 
+received information regarding the current status of its considerations.  
+• 
+The ACCC has not received information regarding the status of the Northern 
+Territory government’s considerations of introducing an emergency backstop 
+mechanism.  
+3.27. In relation to the more specific differences between the factual and counterfactual, the 
+ACCC does not have information before it that would indicate that the Applicants’ 
+submissions at paragraph 3.11 above are inaccurate. The ACCC’s views regarding how 
+these differences effect the realisation of public benefits and detriments is discussed 
+in the Assessment below, where relevant.  
+Potential for government regulation  
+3.28. In relation to the TCA’s submissions, the ACCC considers that the Australian 
+Government is likely to create a regulatory framework for CER (including establishing a 
+regulator) in the near future, whether the Proposed Conduct occurs or not. The CER 
+Roadmap lists a national reform priority as a ‘national regulatory framework for CER to 
+set and enforce standards’ and indicates that the establishment of a ‘regulator’ is 
+scheduled for 2026.53 However, based on the information before it, the ACCC is unable 
+to know when a CER regulator will be established or the scope of its role (including 
+whether regulation of PKI would fall within its remit).   
+3.29. The ACCC considers, however, that, if a CER regulatory framework/regulator is 
+established within the next 5 years (that is the period of authorisation sought), then 
+individual DNSPs (and potentially Synergy, if it opts in) will be required to comply with 
+any regulatory framework and any applicable standards that are established, both with 
+and without the Proposed Conduct. In the future with the Proposed Conduct, it is 
+unknown at this stage how a future regulatory framework would interact with the PKI 
+solution being delivered by NEPKI (for example, if and how they might co-exist, or if 
+NEPKI’s role may not be required over the longer term).   
+3.30. Therefore, the ACCC considers that the establishment of any CER regulatory 
+framework/regulator, and the regulatory imposition on relevant parties, is likely to 
+occur in the future with or without the Proposed Conduct. Given that it is not clear 
+when this would occur, whether PKI regulation would fall within its remit or how it 
+would interact with the PKI solution being delivered by NEPKI, the ACCC does not 
+ 
+51  
+Applicants, Application for authorisation, Annexure 3: Letters of support for the Proposed Conduct, Letter from Department 
+of Energy, Mines, Industry Regulation and Safety – Energy Policy WA (EPWA). 
+52     Australian Energy Market Operator, Supporting secure operation with high levels of distributed resources: A report for the 
+National Electricity Market, Q4 2024, p 49, accessed 12 May 2025. 
+53  
+The Department of Climate Change, Energy, the Environment and Water, National Consumer Energy Resources Roadmap 
+Powering Decarbonised Homes and Communities (July 2024), p 16 – National Reform Priority T.2, accessed 15 May 2025. 
+
+
+ 
+ 
+25 
+consider that weight should be given to prospective regulation in the assessment of 
+the benefits and detriments likely to result from the Proposed Conduct.  
+Public benefits 
+3.31. The Act does not define what constitutes a public benefit. The ACCC adopts a broad 
+approach. This is consistent with the Australian Competition Tribunal (the Tribunal) 
+which has stated that in considering public benefits:  
+…we would not wish to rule out of consideration any argument coming within the widest 
+possible conception of public benefit. This we see as anything of value to the community 
+generally, any contribution to the aims pursued by the society including as one of its 
+principal elements … the achievement of the economic goals of efficiency and progress.54 
+3.32. The ACCC has considered the following public benefits: 
+• 
+interoperability of CER devices  
+• 
+cost savings through removed duplication of costs for DNSPs and Synergy  
+• 
+lower compliance costs and complexity for manufacturers and installers 
+• 
+increased consumer choice and device mobility 
+• 
+increased system security and reliability  
+• 
+potential for a higher-quality, more flexible and scalable PKI.  
+Interoperability of CER devices  
+Applicants’ submissions 
+3.33. The Applicants submit that the Proposed Conduct will implement a PKI that provides a 
+single source for certificates, which will facilitate interoperability of CER devices.  
+3.34. Without the Proposed Conduct, the Applicants submit that CER devices secured using 
+separate and bespoke PKI developed by different DNSPs/Synergy will not necessarily 
+be cross-compatible. This is because devices secured with PKI will only trust and 
+decrypt communications from devices if they have certificates with trusted roots (that 
+is, both the device and server need to have built-in trust for the other’s roots), which 
+can be achieved by the Proposed Conduct as it will involve the development of a single 
+issuer of certificates. Conversely if each DNSP develops a fragmented PKI framework, 
+interoperability will be a longer and more arduous process that would still require 
+cooperation and agreement across the industry (for example, because it would need to 
+be based on practices and policies agreed between different DNSPs and industry 
+participants operating different PKI).  
+3.35. The Applicants further submit that while it is technically possible to achieve 
+interoperability in the future without the Proposed Conduct, it comes at a significant 
+ 
+54  
+Re Queensland Co-operative Milling Association Ltd (1976) ATPR 40-012 at 17,242; cited with approval in Re 7-Eleven 
+Stores Pty Limited (1994) ATPR 41-357 at 42,677. 
+
+
+ 
+ 
+26 
+resource impost as entities relying on certificates in their infrastructure (DNSPs, 
+OEMs) will incur significant costs, especially for inverter OEMs, to complete 
+interoperability testing and cross certification of certificates across all PKI providers 
+that consumer devices may encounter.55  
+3.36. The Applicants submit that increased interoperability will help to facilitate the full 
+benefits of CER, which will in turn contribute to a greater and faster uptake of CER that 
+is able to be coordinated, assisting to make energy markets and the provision of 
+network services more efficient and putting downward pressure on energy prices. In 
+support, the Applicants cite AEMO’s estimate that ‘without effective coordination of 
+consumer batteries, around $4.1 billion of additional grid-scale investment would be 
+needed, increasing the costs that are reflected in consumer bills’.56  
+Interested party submissions 
+3.37. The DEIP Interoperability Steering Committee supports the development and 
+implementation of industry technical standards with a focus on interoperability 
+capabilities to better enable the integration of customers’ distributed energy resources 
+into the Australian energy system. 
+3.38. DCCEEW submits that a single industry-wide approach that provides consistency and 
+certainty is preferable to a competitive market where multiple PKI service providers 
+produce similar but different authentication certificates for industry participants. 
+3.39. ENGIE is supportive of initiatives that will more efficiently integrate CER devices into 
+the system and facilitate interoperability. 
+3.40. Alpha ESS submits the establishment of a national PKI could promote standardisation 
+in CER management, enabling OEMs to develop interoperable equipment that meets 
+unform standards which would reduce production complexity and streamline market 
+entry. 
+ACCC view 
+3.41. The ACCC considers that the interoperability of CER devices has the potential to 
+constitute a significant public benefit resulting from the Proposed Conduct, noting 
+numerous submissions have referenced the importance of this public benefit.  
+3.42. However, the Applicants acknowledge that, in the future without the Proposed 
+Conduct, interoperability is possible but is likely to be a longer and more costly 
+process. Achieving interoperability in the future without the Proposed Conduct would 
+likely require additional steps. In this regard, the ACCC understands that CSIP-AUS 
+would not prevent DNSPs and Synergy from establishing their own PKI solutions and 
+operating under a mutual trust model (that is, each with their own Root Certificate 
+Authority, with mutual trust between chains). However, to establish the national PKI 
+solution under the Proposed Conduct, new policies and procedures would also need to 
+be developed. It is unclear how the burden in this respect would differ in the future with 
+and without; to what extent DNSPs have already taken steps towards interoperability 
+(if at all) under their temporary individual PKI solutions; and whether they would be 
+ 
+55  
+Applicants, Applicants’ response to ACCC letter, 16 April 2025, Annexure 3. 
+56  
+Applicants, Applicants’ response to ACCC letter, 16 April 2025, p 23. 
+
+
+ 
+ 
+27 
+willing to undertake the steps necessary to achieve interoperability without the 
+Proposed Conduct.  
+3.43. The ACCC considers that, while it is possible interoperability could be achieved without 
+the Proposed Conduct, it is more likely to occur with the Proposed Conduct, and more 
+quickly. Achieving interoperability at lower cost and burden with the Proposed Conduct 
+are separate considerations, which are discussed in the Assessment below.  
+3.44. However, while the ACCC considers that the Proposed Conduct is likely to result in a 
+public benefit in the form of interoperability of CER devices, the magnitude of this 
+public benefit remains unclear to the ACCC on the information before it.  
+3.45. The ACCC notes that the Applicants also claim that interoperability will contribute to a 
+greater and faster uptake of CER compared to the future without the Proposed 
+Conduct, but no substantiation appears to be provided for this claim.   
+Cost savings through removed duplication of costs for DNSPs and 
+Synergy 
+Applicants’ submissions 
+3.46. The Applicants submit that the Proposed Conduct avoids the need for industry 
+participants to individually develop and implement separate and bespoke PKI. Given 
+that PKI systems are capital intensive to set up but have very little additional marginal 
+cost for issuing more certificates, the provision of a national PKI from a single provider 
+is substantially more efficient and cheaper. 
+3.47. The Applicants submit that the synergies of the Proposed Conduct will in turn deliver 
+material cost savings for DNSPS and Synergy (should choose to participate), which 
+will then reduce network costs for consumers. 
+Interested party submissions 
+3.48. Energy Policy WA submits there are significant benefits for the nation in having an 
+Australia-wide PKI solution including through economies of scale in procurement. 
+3.49. AEMO submits that there is likely to be lower network costs, as DNSPs will avoid 
+incurring duplicative network costs associated with developing and implementing 
+separate PKI solutions. 
+3.50. SA Power Networks submits it, alongside several other DNSPs, already manage PKI 
+for the purposes of securing communications to CER. However, it submits that this 
+approach creates duplication and fragmentation, leading to cost inefficiencies and 
+increased complexity. 
+3.51. CitiPower, Powercor and United Energy submit that the absence of a national 
+approach will create a duplication of effort for DNSPs and inverter manufacturers alike, 
+resulting in higher costs that are ultimately passed on to customers. 
+ACCC view 
+3.52. The ACCC notes that currently, a number of DNSPs have temporary PKI solutions in 
+place and that in the future without the Proposed Conduct, other DNSPs (such as 
+
+
+ 
+ 
+28 
+those in NSW, ACT and potentially Western Power and Synergy in WA) would seek to 
+procure PKI services individually in the immediate future to address the emergency 
+backstop requirements in those jurisdictions.  
+3.53. Considering the cost structure underlying PKI systems, the ACCC considers that in the 
+future with the Proposed Conduct, for DNSPs and Synergy who choose to use the 
+NEPKI services, this is likely to result in cost savings to those parties in both 
+contracting for and implementing PKI services over the longer term. These savings are 
+likely to be greater for those DNSPs who have not yet implemented and incurred the 
+costs of individual PKI solutions. To the degree this results in DNSPs and Synergy 
+allocating saved resources in more efficient ways, and/or results in those savings 
+being passed through to consumers, this is likely to result in a public benefit.  
+3.54. However, no information has been provided supporting or quantifying what these 
+‘material’ cost savings would be, or how they compare to the costs likely to be incurred 
+by DNSPs and Synergy in the future without the Proposed Conduct. In particular: 
+• 
+In the future with the Proposed Conduct, some DNSPs (who have not yet 
+implemented a PKI solution) are likely to achieve transaction cost savings 
+through participating in the NEPKI collective tender process, rather than 
+individually procuring a PKI provider. However DNSPs who have already 
+implemented a PKI solution would be incurring new costs, additional to those 
+already incurred in procuring their PKI provider. 
+• 
+The transition costs under the Proposed Conduct, including setting up the PKI 
+solution (such as developing new policies and standards for the PKI framework), 
+transitioning PKI Consumers, and the running of NEPKI (such as administrative 
+costs, including board duties; salaries, insurances and government fees) will 
+create additional costs which will offset any potential savings to some degree. 
+These costs may be greater for DNSPs who already have a PKI solution in place 
+and would need to cease that arrangement.  
+• 
+The ultimate extent of cost savings will depend on the degree of cost recovery 
+that is approved by the regulator. The ACCC understands that under the Proposed 
+Conduct, individual DNSPs could still seek to recover new, national PKI-related 
+costs via pass through applications or as part of their 5-year regulatory 
+revenue determinations. Both kinds of proposals would be assessed by the 
+Australian Energy Regulation (AER). For those DNSPs with existing PKI solutions, 
+it understands these costs could be in addition to pass through applications they 
+have already had approved, but this would depend on whether the Proposed 
+Conduct allows for lower cost expenditure by DNSPs.  
+3.55. Regarding the potential for cost savings to be passed through to consumers, it is 
+unclear to the ACCC whether in the future with the Proposed Conduct, prices are likely 
+to be higher, lower or similar. It notes however that as the AER regulates DNSPs’ 
+expenditure, DNSPs would have to substantiate any expenditure they wish to recover 
+from consumers as efficient expenditure that benefits consumers. 
+3.56. The ACCC considers that the Proposed Conduct is likely to result in cost savings to 
+DNSPs and Synergy (including transaction cost savings). In its draft determination, the 
+ACCC invited parties to provide further information on the magnitude of this benefit, 
+but no submissions were received. Therefore the ACCC has not been provided with 
+sufficient information to determine the size of this public benefit, including the degree 
+
+
+ 
+ 
+29 
+to which it is offset by the additional costs created under the Proposed Conduct, and 
+has therefore weighted this benefit accordingly. The ACCC also notes that the size of 
+the potential benefit from reduced duplication of costs depends on the scope of 
+applications the PKI solution is used for. The potential benefits from economies of 
+scope must be weighed against the potential detriments associated with a broader 
+scope (as discussed in Risks of expanding PKI to future use cases below). 
+Lower costs and complexity for manufacturers and installers 
+Applicants’ submissions 
+3.57. The Applicants submit that the Proposed Conduct will mean that manufacturers and 
+installers of CER will need to comply with only harmonised PKI across the country, 
+rather than needing to comply with different PKI for different regions or introduce their 
+own PKI to communicate across different regions. As such, interoperability costs for 
+stakeholders (such as inverter OEMs) are likely to be lower when NEPKI is in place 
+because they would only incur interoperability costs to meet one, national set of 
+requirements (rather than the various requirements adopted by each DNSP or 
+Synergy).57  
+3.58. The Applicants submit that in the future without the Proposed Conduct, interoperability 
+comes at a significant resource impost. Entities relying on certificates in their 
+infrastructure (DNSPs, OEMs) will incur significant costs, especially for inverter OEMs, 
+to complete interoperability testing and cross certification of certificates across all PKI 
+providers that consumer devices may encounter. 
+3.59. The Applicants also submit that a single national PKI removes the compounding effect 
+of multiple onboarding, validation and compliance processes for OEMs.  
+3.60. They submit that these factors will reduce costs for manufacturers and installers that 
+need to include the certificates in CER or make CER compatible with PKI, and this 
+would ultimately result in reduced costs to energy consumers (electricity bill payers). 
+Conversely, the Applicants submit that in the future without the Proposed Conduct, the 
+costs of complying with different PKI would likely be passed onto consumers.58   
+3.61. Separately, under their claimed public benefit of ‘flexibility and scalability’, the 
+Applicants submit that the Proposed Conduct will make possible pro-competitive 
+changes in the energy market by removing barriers to entry for OEMs on a national 
+level, as it will enable new devices to be assessed and integrated from a single 
+centralised device, rather than having to comply with multiple PKI or be limited to 
+specific regions.59 The ACCC considers that this claim is an effect or outcome of lower 
+costs and compliance for OEMs, and has therefore considered it under this public 
+benefit. 
+ 
+ 
+ 
+57     Applicants, Application for authorisation, 26 November 2024, pp 7, 24. 
+58  
+Applicants, Application for authorisation, 26 November 2024, p 27. 
+59  
+Applicants, Application for authorisation, 26 November 2024, p 24. 
+
+
+ 
+ 
+30 
+Interested party submissions 
+3.62. DCCEEW submits that it anticipates that manufacturers, installers and consumers can 
+benefit from a single PKI solution through better efficiency and lower compliance 
+costs. 
+3.63. DEIP Interoperability Steering Committee submits that a consistent national approach 
+to PKI for CSIP-AUS would be simpler for CER manufacturers to conform to and would 
+facilitate better integration with a national testing and certification regime. Individual, 
+bespoke solutions progressed by individual networks would create a fragmented 
+landscape and lead to higher DER and integration costs that will ultimately be borne by 
+consumers. 
+3.64. Tesla submits that a harmonised implementation of CSIP-AUS supported by a single 
+PKI technology for the energy sector is critically important in reducing the complexity 
+and cost in connecting devices (including for customers). Distribution networks 
+implementing CSIP-AUS integration in slightly different ways increases costs and 
+complexity with deploying assets in Australia. 
+3.65. AEMO submits it is likely there will be improved compliance as manufacturers and 
+installers will incur lower compliance costs and experience reduced complexity 
+through interfacing with a single PKI provider across the different DNSP regions. 
+3.66. Clean Energy Council submits a national PKI framework will minimise complexity and 
+costs for the upstream side of the market in developing, retailing and installing 
+orchestrated CER. 
+3.67. Alpha ESS submits that while PKI promises efficiency, the initial implementation costs 
+for OEMs, including compliance and certification requirements, should not outweigh 
+the long-term benefits. It further submits that the establishment of a national PKI could 
+promote standardisation in management, enabling OEMs to develop interoperable 
+equipment that meets uniform standards which would reduce production complexity 
+and streamline market entry. Alpha ESS submits that OEMs require transparency as to 
+how the PKI will integrate with existing software and hardware, considering the 
+diversity of existing technologies. Backward compatibility must be ensured to prevent 
+obsolescence of current equipment; otherwise this could delay product adaptations 
+and increase R&D costs. 
+3.68. Jemena Limited submits a unified PKI framework will lower compliance costs and 
+complexity. Jemena Limited submits the Proposed Conduct will simplify the 
+landscape for manufacturers, installers, and CER users by reducing duplicative 
+systems and enabling a common compliance path across jurisdictions. 
+3.69.  EPSDD submits national harmonisation in PKI approach will simplify technical 
+requirements for participants and maximise Australia’s adaptive response to grid 
+challenges. 
+Further Applicants’ submissions 
+3.70. The ACCC raised initial concerns that as there are not yet any guidelines for PKI 
+Consumers regarding their integration with the PKI, it is unclear how much influence 
+DNSPs will have over matters such as which CER assets can be installed based on 
+
+
+ 
+ 
+31 
+whether they are compatible with the communications protocol – and therefore any 
+potential effect on PKI Consumers. 
+3.71. The Applicants clarified that they do not foresee any significant additional 
+compatibility requirements for the NEPKI PKI beyond compliance with CSIP-AUS, 
+noting the PKI is expected to align as closely as possible with CSIP-AUS.60 Following 
+the draft determination, the Applicants clarified that NEPKI’s PKI will only be 
+facilitating communications using the CSIP-AUS communication protocol. They 
+submitted that there may be minor technical adjustments to the specifications of the 
+CSIP-AUS framework (that is, the IEEE 2030.5 standard varied for local Australian 
+requirements, as updated from time to time) necessary to give effect to the PKI. 
+3.72. They also submit that the successful operation of the project will require clear and 
+transparent guidelines on integration by PKI Consumers (including OEMs); and that 
+there is no intention or incentive for NEPKI to discriminate against any PKI 
+consumer/class.61 
+ACCC view 
+3.73. The ACCC accepts that the Proposed Conduct is likely to result in a public benefit in 
+the form of lower compliance costs and complexity for OEMs and installers to the 
+extent that it results in them allocating saved resources in more efficient ways and/or 
+passing savings through to consumers and/or removes barriers to new OEMs entering 
+on a national level. 
+3.74. However, the ACCC considers that the Applicants and interested parties have not 
+clearly defined the PKI-specific ‘interoperability costs’ that stakeholders will incur in 
+the future without, how these compare to the future with the Proposed Conduct or the 
+magnitude of these savings. The Applicants refer to costs involved in installing 
+certificates; making CER ‘compatible’ with the PKI; interoperability testing and cross 
+certification of certificates; and onboarding, validation and compliance processes for 
+OEMs. However, it appears that the costs and complexities associated with these 
+processes may not differ significantly in the future with and without, as the ACCC 
+understands that:  
+• 
+State and territories’ emergency backstop requirements already require (or are 
+expected to require) in almost all circumstances that OEMs ensure new and 
+replacement solar inverters are CSIP-AUS compliant and have PKI capability.62 As 
+noted, NEPKI’s PKI will only be facilitating communications using the CSIP-AUS 
+communication protocol.  
+• 
+In both the future with and without, solar inverters will need to be physically 
+installed (in compliance with standard AS/NZS 4777.2:2020); connected to the 
+internet so the device can be ‘commissioned’, which involves configuring its 
+settings (including installing the certificate) and registering the device online; then 
+tested to check if online.63  
+ 
+60  
+Applicants, Applicants’ response to ACCC letter, 16 April 2025. 
+61  
+Applicants, Applicants’ response to ACCC’s request for further information, 24 January 2025. 
+62  
+For example, some states have developed ‘approved product lists’ for CSIP compliant inverters such as in Victoria: 
+Victorian Government, Product lists for our programs, 10 April 2025, accessed 12 May 2025.  
+63  
+See for example: Victorian Government, Victoria’s emergency backstop mechanism for solar: Industry guidance, 21 June 
+2024, accessed 12 May 2025. 
+
+
+ 
+ 
+32 
+• 
+Currently, in relation to solar inverters, any OEMs/installers who operate across 
+different regions and therefore different PKI frameworks are likely required to 
+comply with different DNSPs’ policies/procedures, configuration settings, testing 
+requirements and compliance processes. In the future with the Proposed 
+Conduct, we understand that while some of these differences would fall away, 
+OEMs and installers would still have to install, configure and test the devices with 
+new NEPKI certificates (although only for a single region, assuming the solution 
+applies nationally64) and be subject to ongoing compliance processes. In this 
+respect, it notes the Applicants’ submission that irrespective of whether the 
+Proposed Conduct is authorised, DNSPs will require that only compatible CER 
+assets can be installed.65 
+• 
+OEMs and installers would likely incur some other transition and onboarding 
+costs in the move to a NEPKI PKI service, although these appear to be minimal. 
+3.75. The ACCC therefore considers that the size of this public benefit is likely to be small 
+given it relates to only one element of the overall complexity and costs for OEMs and 
+installers in relation to solar inverters.  
+3.76. The ACCC also considers that its assessment of this public benefit is limited to that of 
+the immediate need for emergency backstop requirements for solar CER. While it may 
+be possible that such benefits could similarly be realised in relation to electric vehicle 
+charging, virtual power plants or other future use cases, it does not have enough 
+information before it to be satisfied that a public benefit in this form would be likely to 
+result from the Proposed Conduct. This is discussed further in the public detriments at 
+Risks of expanding PKI to future use cases below. 
+Increased consumer choice and device mobility 
+Applicants’ submissions 
+3.77. The Applicants submit that a single PKI may also increase consumer choice and 
+competition for consumers by removing any barriers (in the form of different PKI 
+requirements) to manufacturers or installers providing CER/CER services across 
+different regions. They submit a national PKI would enable OEMs to optimise their 
+products for all Australian consumers, as opposed to incurring additional costs for 
+each individual region or jurisdiction with different PKI and passing those costs to 
+consumers. 
+3.78. The Applicants submit that a single PKI will also make it easier to develop and 
+facilitate competition and consumer switching between service providers to CERs (for 
+example, virtual power plants that allow consumers to better manage their demand). 
+3.79. Separately, the Applicants submit that a single national PKI allows for the possibility 
+for CERs to be moved across work regions, which could include being sold to be used 
+in a different region without needing significant changes to be PKI compatible, end-of-
+ 
+64  
+ See for example: Victorian Government, How to correctly configure inverter settings, 10 April 2025, accessed 12 May 
+2025. 
+65  
+Applicants, Applicants’ response to ACCC letter,  16 April 2025. 
+
+
+ 
+ 
+33 
+life uses, mobile CERs (for example, electric vehicles), or staying in the same location 
+but switching service providers.66   
+3.80. The Applicants submit that in the future without the Proposed Conduct it will likely 
+mean that a user buying a smart energy device is less able to smoothly transfer it from 
+the management of one provider to the management of another. This is because each 
+DNSP would be using a different trust chain. This could cause CER device 
+management service provider ‘lock-in’ due to the technical barriers for a customer to 
+move their device to the management of a different service provider.67 
+3.81. The ACCC notes that to the degree these claims relate to cost and complexity savings 
+for stakeholders operating across different PKI, these issues are already considered 
+under Lower compliance costs and complexity for manufacturers and installers 
+above. Therefore it has limited its considerations here to the potential benefits to 
+consumers arising from increased choice and device mobility. 
+Interested party submissions 
+3.82. AEMO submits that the Proposed Conduct will likely facilitate CER interoperability as a 
+single PKI solution, which would allow for device mobility and additional service 
+offerings. 
+ACCC view  
+3.83. The ACCC considers that the Proposed Conduct is likely to result in some public 
+benefit to the extent that it creates additional service offerings for consumers or 
+increases device mobility of CER devices, as compared to the future without the 
+Proposed Conduct. However, the ACCC considers that the size of this public benefit is 
+likely to be marginal for reasons including: 
+• 
+As noted in relation to Lower costs and complexity for manufacturers and 
+installers above, it understands that most new and replacement solar inverters 
+must already be ‘optimised’ for all Australian consumers (that is, be CSIP-AUS 
+compliant and have PKI capability). However, we accept that reducing the cost 
+and burden on stakeholders involved in installing across regions (that is, various 
+PKI frameworks) may also marginally increase consumer offerings. 
+• 
+The Applicants claim that the national PKI will facilitate consumers switching 
+between service providers to CERs when ‘staying in the same location’, which the 
+ACCC interprets as referring to switching retail providers. However, it is unclear 
+whether and how the Proposed Conduct would facilitate this in relation to solar 
+systems or virtual power plants (which aggregate CER devices). 
+• 
+Regarding the claim that the national PKI allows for the possibility of device 
+mobility and mobile CERs, the ACCC acknowledges this is a public benefit that is 
+likely to result from the Proposed Conduct given that transition would be 
+smoother as DNSPs would share a trust chain. However, it is not clear to the 
+ACCC how the mobility of electric vehicles would be improved, given that it is 
+unclear how the national PKI would apply to this market, including because CSIP-
+AUS does not currently appear to be the required standard for electric vehicle 
+ 
+66      Applicants, Application for authorisation, 26 November 2024, p 24. 
+67  
+Applicants, Applicants’ response to ACCC request for further information, 24 January 2025, Annexure 2. 
+
+
+ 
+ 
+34 
+charging (as noted under the public detriment regarding Risks of expanding PKI 
+to future use cases). 
+3.84. Therefore, the ACCC considers that the Proposed Conduct is likely to result in some 
+marginal public benefit in the form of increased choice and device mobility for 
+consumers. 
+Increased system security and reliability 
+Applicants’ submissions 
+3.85. The Applicants submit that a national PKI would more effectively manage the risk of 
+compromised or malicious devices moving across different regions, as it would 
+involve the implementation of a single ‘best practice’ solution. Without a national 
+solution, there is a risk that fragmented PKI could create issues with Certificate issuing 
+or revocation (including due to gaps created by interoperability issues), that could lead 
+to loss or exposure that undermines the security of the NEM or WEM. 
+3.86. The Applicants submit that a single PKI service provider will improve the speed of 
+incident management in the event of a compromised certificate (when compared to 
+the likely counterfactual) because system certificates can utilise PKI functions like 
+revocation and renewal with the same persistent identifier. It will also better enable 
+systemic issues to be identified and managed with a coordinated response, whereas 
+multiple PKI may result in ‘weak links’ and increased complexity. 
+Interested party submissions 
+3.87. The Australian Energy Council acknowledges the importance of a national approach 
+to PKI for CSIP-AUS to support the implementation of emergency backstops, to reduce 
+the need for bespoke solutions by individual networks, and for cyber security. 
+3.88. The TCA acknowledges that establishing a secure and reliable digital authentication 
+system is essential and emphasises that these technologies must enhance – rather 
+than compromise – energy security and reliability. The TCA raises concerns that these 
+objectives may not be met due to governance issues (discussed further in public 
+detriments). 
+3.89. The DEIP Interoperability Steering Committee submits that creating a national 
+approach to PKI for CSIP-AUS was a key finding from the Interoperability Steering 
+Committee’s PKI workshop in November 2022 and has since also been a 
+recommendation of the Energy Security Board to policy makers on cyber security for 
+CER. 
+3.90. CitiPower, Powercor and United Energy submit that NEPKI will ensure the security and 
+reliability of Australia’s electricity networks by supporting the energy transition in a 
+highly interconnected CER future. 
+Further Applicants’ submissions 
+3.91. The ACCC raised initial concerns that there appears to be a risk associated with having 
+a single point of failure due to only one PKI services provider and that it was unclear to 
+what degree the proposed arrangements would mitigate this risk. 
+
+
+ 
+ 
+35 
+3.92. In response, the Applicants submit that while there is a risk associated with having a 
+single PKI services provider, the likelihood of this materialising to an extent that 
+causes significant detriment is minimal.  
+3.93. They submit that it is federal government policy to have an interoperable and national 
+PKI for CER, which necessitates a single PKI solution across CER devices. They submit 
+that security, financial viability and other risks of tenderers forms part of the evaluation 
+assessment; and that ongoing directors’ duties require the NEPKI board to implement 
+appropriate controls and risk management frameworks. 
+3.94. The Applicants submit that by virtue of a DNSP being the sole DNSP for their network 
+area, the security risks of a single PKI remain the same regardless of whether it is with 
+one DNSP or across multiple DNSPs. The risks are not greatly mitigated by DNSPs and 
+Synergy procuring their own solutions, given it is likely each would procure from the 
+same 3 or 4 providers. 
+3.95. The Applicants identify 3 potential risks associated with a single PKI provider: 
+• 
+The Root Certificate Authority private key is compromised – the likelihood of which is 
+extremely low because a number of robust security measures would need to fail. 
+• 
+Unauthorised changes because the PKI provider becomes ‘untrustworthy’ (that is, 
+multiple untrustworthy personnel are hired and could unlock the Hardware Security 
+Manual the key is housed in, create issuing CAs and/or make unauthorised changes 
+to the CA portal)– which is highly unlikely as the controls in place are extremely 
+robust and multiple, systemic, sustained failures would need to occur. 
+• 
+The PKI provider becomes incapable of delivering PKI Service – while this is a more 
+likely risk, the arrangements under the Proposed Conduct mitigate this risk. These 
+include that NEPKI owns the ‘Root CA’ and key material, so can issue a new CA 
+certificate using a new PKI service provider; and that NEPKI can step in and take over 
+running the PKI in certain circumstances.68 
+ACCC view  
+3.96. The ACCC has had regard to the submissions that the objective of a national PKI 
+provider is to drive security, reliability and cybersecurity, but has not been able to 
+identify how this is likely to result from the Proposed Conduct. 
+3.97. The ACCC acknowledges that Australia is experiencing an increasing uptake of CER 
+which is being accelerated by Australia’s national commitment to net zero emissions 
+by 2050 and that, in this context, emergency backstop mechanisms are critical to 
+ensure system security and reliability. 
+3.98. However, it appears to the ACCC that the risks associated with there being a single PKI 
+provider and a single Root Certificate Authority are greater than in the future without 
+the Proposed Conduct. If the Proposed Conduct does not proceed, then any adverse 
+impacts would be isolated to an individual DNSP’s or Synergy’s network. The 
+Applicants submit that one PKI provider might supply multiple DNSPs in the future 
+without the Proposed Conduct, but the ACCC has not been able to determine how this 
+ 
+68  
+Applicants, Applicants’ response to ACCC letter, 16 April 2025, p 21. 
+
+
+ 
+ 
+36 
+would affect the risks, given that each would operate under their own PKI framework 
+and root certificate.  
+3.99. The ACCC also notes that the Applicants’ submissions suggest that any public benefit 
+in the form of increased system security and reliability that is likely to result from the 
+Proposed Conduct would be decreased to the degree that some DNSPs and/or 
+Synergy opt out of the national PKI solution in the future with the Proposed Conduct.  
+3.100. The ACCC is required to be positively satisfied that a public benefit is likely to result 
+from the conduct for which authorisation is sought. In its draft determination, the 
+ACCC invited the Applicants to provide further information as to whether the 
+measures that the Applicants have proposed to put in place would be sufficient to 
+mitigate this risk, but no submissions were received. Therefore the ACCC does not 
+have evidence before it that enables it to conclude that the Proposed Conduct is 
+likely to result in a public benefit in the form of increased security and reliability 
+occurring more quickly when compared to the future without the Proposed Conduct.  
+Potential for a higher-quality, flexible and scalable PKI 
+Applicants’ submissions 
+3.101. The Applicants submit that, if each DNSP and Synergy adopts an independent PKI, it 
+is likely that most will be a minimum viable product to meet their individual regulatory 
+requirements. The Proposed Conduct is more likely to lead to the development and 
+implementation of a best-practice PKI system with greater security and flexibility for 
+future users in a national context. 
+3.102. The Applicants submit that a national PKI will also provide the framework for 
+implementation of additional use cases identified in the CER Roadmap. It will also 
+enable PKI services within Australia to scale as CERs and renewable technologies 
+continue to proliferate.69  
+ACCC view 
+3.103. The Proposed Conduct may result in some public benefit in the form of developing 
+and implementing a PKI that is a higher-quality solution than individual, bespoke 
+solutions. However, the ACCC is not satisfied that this is likely. 
+3.104. A national PKI may provide the framework and flexibility for future use cases in the 
+CER Roadmap, but the ACCC is concerned that there are risks related to the 
+expansion of the PKI solution. These are discussed in public detriments regarding 
+Risks of expanding PKI to future use cases below.   
+3.105. A national PKI may also enable PKI services to scale, but the ACCC considers it is 
+unclear how this is likely to result from the Proposed Conduct. It notes that, under the 
+Proposed Conduct, opportunities would be limited to the single PKI provider 
+providing services on a national (or near-national) level; whereas without the 
+Proposed Conduct, there would be opportunities for several PKI providers to service 
+DNSPs and Synergy as well as to potentially expand into other forms of PKI services.   
+ 
+69     Applicants, Application for authorisation, 26 November 2024, p 24. 
+
+
+ 
+ 
+37 
+3.106. In light of the above, the ACCC does not consider that the Proposed Conduct is likely 
+to result in a public benefit in the form of developing and implementing a higher-
+quality, more flexible and scalable PKI solution.  
+ACCC conclusion on public benefit 
+3.107. The ACCC considers that the Proposed Conduct is likely to result in public benefits in 
+the form of: 
+• 
+interoperability of CER devices, which has the potential to be significant, but the 
+magnitude of this benefit is unclear   
+• 
+cost savings through removed duplication of costs for DNSPs and Synergy, the 
+size of which is unclear  
+• 
+a small public benefit in the form of lower compliance costs and complexity for 
+manufacturers and installers  
+• 
+some marginal public benefit in the form of increased consumer choice and 
+device mobility. 
+3.108. The ACCC considers that the Proposed Conduct has the potential to result in a public 
+benefit in the form of increased security and reliability occurring more quickly, 
+however it does not have evidence before it that enables it to conclude that this is 
+likely. 
+3.109. The ACCC does not consider that the Proposed Conduct is likely to result in a public 
+benefit in the form of developing a higher-quality, more flexible and scalable PKI.  
+Public detriments 
+3.110. The Act does not define what constitutes a public detriment. The ACCC adopts a 
+broad approach. This is consistent with the Tribunal which has defined it as: 
+…any impairment to the community generally, any harm or damage to the aims 
+pursued by the society including as one of its principal elements the achievement of 
+the goal of economic efficiency.70 
+3.111. The Applicants do not consider any material public detriments will result from the 
+Proposed Conduct.  
+3.112. The ACCC has considered the following public detriments: 
+• 
+reducing or removing potential competition for the acquisition or supply of PKI 
+services  
+• 
+in relation to governance, transparency and oversight:  
+o potential conflicts of interest for distribution networks 
+ 
+70  
+Re 7-Eleven Stores Pty Limited (1994) ATPR 41-357 at 42,683. 
+
+
+ 
+ 
+38 
+o sufficiency of industry representation   
+o lack of formal external oversight 
+o risk that dispute resolution may not be effective 
+o risks of expanding PKI to future use cases  
+• 
+potential for higher prices for certain industry participants.  
+Reduction or removal of potential competition for the acquisition 
+or supply of PKI services  
+Applicants’ and interested party submissions  
+3.113. The Applicants submit that to the extent that any detriment could arise, such 
+detriment would be limited to the loss or removal of potential competition for the 
+supply or acquisition of PKI or similar services in a counterfactual where industry 
+participants would individually seek to procure services required to give effect to 
+their emergency backstop obligations in accordance with CSIP-AUS compliant 
+systems. They submit that any loss of potential competition is outweighed by the 
+material public benefits because:71 
+• 
+There is currently no market for the supply of a national PKI for managing CER. 
+• 
+The Proposed Conduct creates the opportunity for the national supply of PKI 
+services through a competitive tender process. 
+• 
+There will be no material impact on PKI service providers who are not successful 
+(they will continue to compete to supply other services). 
+• 
+The selection of the PKI service provider is for a defined and short period (5 years). 
+3.114. The Applicants also submit that DNSPs and Synergy will continue to have the option 
+to individually procure their own PKI services.  
+3.115. DCCEEW submits that it does not expect that a single not-for-profit entity providing 
+these services establishes competition risk, noting that the ENA and Synergy 
+proposal does not mandate this and will not procure additional future providers.  
+3.116. Following the draft determination, Anchoram Consulting submitted that it feels that 
+this proposal will not impact competition in a negative way. 
+ACCC view  
+3.117. The ACCC considers that the form of competition that will occur with the Proposed 
+Conduct is likely to be different from the form of competition without the Proposed 
+Conduct.  
+3.118. In the future without the Proposed Conduct, where each DNSP and Synergy 
+individually acquires PKI services, this could create opportunities for a greater 
+ 
+71  
+Applicants, Application for authorisation, 26 November 2024, p 7. 
+
+
+ 
+ 
+39 
+number of PKI providers to supply services, as there would be a greater number of 
+smaller contracts available.  
+3.119. Conversely, in the future with the Proposed Conduct, there is likely to be strong 
+competition for the awarding of the initial contract to a single PKI services provider, 
+particularly given its nation-wide scope will likely make it attractive to prospective 
+suppliers. However, the ACCC also notes that:  
+• 
+While the PKI provider will only be contracted for period of up to 5 years, and the 
+services would be re-tendered if the need remains, the incumbent may have 
+significant competitive advantages in the re-tender process. This may mean that 
+the winner of the first tender becomes a de facto monopoly. 
+• 
+The supplier pool will be limited to those able to provide a national service, which 
+may exclude smaller PKI providers from tendering. However, the ACCC lacks 
+information about whether this effect would be significant; that is, what, if any, 
+barriers exist to a PKI provider being able to supply nationally. 
+• 
+Regarding future use cases (beyond emergency backstop, dynamic operative 
+envelopes and solar/battery energy storage system orchestration via CSIP-AUS), it 
+is unclear what effect the Proposed Conduct would have on competition in these 
+markets. The potential for detriment is likely to increase if the scope of 
+applications the PKI solution is used for broadens (although the ACCC has 
+recognised there are also potential benefits in developing a PKI solution that has 
+the flexibility to be used for future use cases, as discussed in Risks of expanding 
+PKI to future use cases below). 
+• 
+While DNSPs and Synergy have the option of opting out and sourcing their own PKI 
+solution, as noted in the Future with and without, the ACCC considers that this is a 
+commercially realistic possibility, but they are more likely to pursue joint solutions.  
+3.120. The ACCC considers there are a number of mitigating factors that mean this public 
+detriment is likely to be limited:  
+• 
+The degree of competition that currently exists between DNSPs and Synergy for 
+the acquisition of PKI services appears limited, particularly as some jurisdictions 
+have yet to introduce emergency backstop requirements that require PKI. 
+• 
+The Applicants have identified 5 ‘potential PKI providers’ who have ‘potential to 
+deliver a PKI service that fulfills NEPKI’s requirements’ – and who each have other 
+business in Australia. Therefore, while the Proposed Conduct might lead to some 
+loss of competition in the acquisition of these services, it is unlikely to have too 
+detrimental an effect on the quantity or quality of PKI supply. Unsuccessful 
+tenderers will continue to compete to supply other services. 
+3.121. Therefore, the ACCC considers that, overall, the Proposed Conduct is likely to result 
+in some reduction, or removal (if adopted by all DNSPs and Synergy), of competition 
+for the acquisition and supply of PKI services for CER, although this public detriment 
+is likely to be limited.  
+ 
+
+
+ 
+ 
+40 
+Governance, transparency and oversight  
+3.122. Prior to the draft determination, concerns were raised in submissions about the 
+governance, transparency and oversight arrangements relating to the Proposed 
+Conduct. The ACCC has sought to understand the extent to which these 
+arrangements are sufficient to ensure decision making is representative of industry, 
+ensure non-discriminatory access, and account for the wider public interest. The 
+ACCC has also considered concerns that the governance arrangements were in draft 
+form or to be determined, and thus not sufficiently established for appropriate 
+assessment.  
+3.123. Subsequently, the Applicants submitted revised governance arrangements which 
+they consider address these concerns. The Applicants also provided a draft version 
+of the NEPKI Constitution; though they maintain that the final versions of the PMA 
+Charter and the PKI Service Deed cannot be provided until the contract with the PKI 
+provider is entered into.  
+3.124. In light of the Applicants’ revisions, the ACCC considers that in the future without the 
+Proposed Conduct, DSNPs’ and Synergy’s delivery of PKI services would have less (or 
+no) independence and industry representation in decision-making, nor equivalent 
+obligations to ensure non-discriminatory access and pricing.   
+Potential conflicts of interest for distribution networks 
+Interested party submissions  
+3.125. Prior to the draft determination, the TCA submitted that priorities of network 
+operators (who rely on revenue allowances linked to size and scale of their 
+infrastructure) are not always aligned with CER systems (which offer decentralised 
+solutions that reduce reliance on these networks). Granting ENA control over PKI 
+risks raising conflicts of interest that could harm the CER sector. As both a certifier 
+and an advocate for its members, ENA would face significant challenges in ensuring 
+fair and unbiased administration of PKI services, including certification decisions 
+being influenced by member interests. This ‘dual role’ becomes even more 
+problematic in emerging markets (like community batteries, virtual power plants and 
+on-site energy management), where ENA members could directly compete with CER 
+companies. 
+3.126. DCCEEW submitted that it does not expect that having a single not-for-profit entity 
+providing these services creates competition risk. It notes that ENA is a peak body 
+for DNSPs, who are regulated monopolies under the national electricity laws and 
+rules. 
+Applicants’ submissions  
+3.127. The Applicants submitted that the revised governance arrangements address 
+potential conflicts of interest because DSNPs will not be ‘making decisions’ regarding 
+CER, but providing input into NEPKI as part of the cross section of the energy 
+industry. That is, via the DNSP membership class (which is limited to 25% of the 
+voting rights) and the NEPKI board (under which only 1 of 7 directors represents 
+ENA). Directors will also be subject to the laws relating to directors’ duties.  
+
+
+ 
+ 
+41 
+3.128. More generally, they submitted that there cannot reasonably be a public detriment of 
+this nature because a potential conflict of interest remains in both the future with and 
+without, as DNSPs will still legally be obliged (and licensed) by their jurisdiction to 
+manage their networks safely and securely, including customer CER. Conversely, in 
+the future without, DNSPs and Synergy will make such decisions without the 
+oversight and governance overlays that NEPKI provides. 
+3.129. Additionally, the Applicants submitted that the potential for avoided capital 
+expenditure from more CER on a network to cause a potential conflict of interest is 
+unfounded, because the AEMC already regulates DNSPs and CER. This includes 
+ensuring that the AER has the power to make determinations on DNSP CER 
+expenditure to ensure customers only pay for network investments that deliver them 
+benefits. 
+Subsequent interested parties’ submissions and Applicants’ response  
+3.130. The TCA made a recommendation to insert a new impartiality clause into the NEPKI 
+Constitution requiring NEPKI to undertake its functions, decision-making, and service 
+provision impartially and consistently across all CER industry participants and 
+technologies and for all PKI customer groups, except where otherwise justified on 
+objective technical, security or compliance grounds. It submitted that there is 
+ambiguity in the current clause that could open the door to misinterpretation and 
+overreach. 
+3.131. In response to the TCA’s recommendation, the Applicants submitted that this is 
+impractical, particularly considering article 2 of the revised NEPKI Constitution 
+contains non-discrimination obligations. 
+3.132. Following the draft determination, the TCA reiterated its concerns that DNSPs face 
+clear commercial incentives to shape PKI infrastructure in ways that restrict or delay 
+CER deployment; and also recommended a designated CER representative on the 
+NEPKI board (discussed under Sufficiency of industry representation below). In 
+response, the Applicants reiterate that there is no mandate for NEPKI’s PKI to be 
+used; parties involved in NEPKI have incentive for it to operate efficiently and 
+smoothly, necessitating smooth uptake of PKI services; the Proposed Conduct takes 
+place entirely within the context of the CER Roadmap and is not a commercial 
+venture for the benefit of DNSPs (or any participant); and DNSPs’ incentives and 
+ability to ‘shape’ PKI infrastructure would be more likely to arise in the counterfactual. 
+ACCC view  
+3.133. The potential for conflicts of interest arises in the future with or without the Proposed 
+Conduct. While the potential consequences associated with conflicts of interest are 
+of lesser magnitude in the future without (that is, limited to each DNSP’s/Synergy’s 
+jurisdiction), the Proposed Conduct does involve more representative and 
+independent governance arrangements which would mitigate these risks. 
+3.134. The ACCC also understands that the regulatory framework that governs DNSPs’ 
+network capital expenditure – including the AER’s ability to regulate to what extent 
+DNSPs’ expenditures that can be recovered from consumers – would apply to 
+individual DNSPs both with the Proposed Conduct (in their procurement of services 
+from NEPKI) and without the Proposed Conduct.  
+
+
+ 
+ 
+42 
+3.135. The objects in the NEPKI Constitution already include delivering and providing access 
+to the national PKI on a fair and non-discriminatory basis. It may be open to the 
+Applicants to define these objects with more precision to remove ambiguity, but the 
+ACCC does not consider that the TCA has identified a public detriment that is likely to 
+result from the current wording, and therefore which would be addressed or 
+mitigated by its revised wording. 
+3.136. In light of the above, the degree of potential detriment associated with conflicts of 
+interest does not appear to differ significantly between the future with and the future 
+without the Proposed Conduct. Therefore, the ACCC does not consider that the 
+Proposed Conduct is likely to result in a public detriment of this nature. 
+Sufficiency of industry representation   
+Submissions prior to the draft determination  
+Original governance arrangements  
+3.137. In summary, the initial governance arrangements proposed by the Applicants were 
+that NEPKI’s board could consist of up to 5 directors, though only ENA and Synergy 
+were on the board from incorporation. The draft Constitution provided that 
+appointing an independent chair could be delayed until 6 months after the project 
+goes live; and only ‘allowed for’ other independent directors from key stakeholders.  
+3.138. The ACCC raised concerns that the initial governance arrangements lacked an 
+appropriate level of independence and representation from the outset. In particular, it 
+appeared that non-DNSP industry stakeholders may, but are not required to be, 
+included on NEPKI’s Board – and only after the project ‘goes live’. The ACCC also 
+noted that it appeared that non-DNSP industry stakeholders were not included on the 
+assessment panel that will review RFT responses (to be comprised of the Applicants, 
+ANU and DNSPs) or the ‘Policy Management Authority’ that will govern the PKI.  
+3.139. The Australian Energy Council submitted that governance of NEPKI would be 
+strengthened by ensuring a stronger balance of representation from prospective PKI 
+users. It also observed that ENA and Synergy each control 50% of votes at general 
+meetings. The Australian Energy Council submitted that authorisation should be 
+conditional on NEPKI’s constitution requiring representation at the ownership and 
+director level from other industry stakeholders, and specifying the parties to be 
+included (such as AEMO, OEM representatives, retailer representatives).  
+3.140. Alpha ESS, an OEM, submitted that the PKI framework should not inadvertently 
+favour large manufacturers or incumbents. 
+Revised governance arrangements  
+Applicants’ submissions  
+3.141. The Applicants provided revised governance arrangements and submitted that these 
+have been designed to resolve the above concerns through the following key 
+measures, each of which have the effect of ensuring independence and cross-
+representation of industry interests at all decision-making levels:  
+
+
+ 
+ 
+43 
+• 
+open membership, allowing a diverse range of industry stakeholders and 
+government to be members of NEPKI (DNSPs, Government, Electricity Market 
+Participants, OEMs and Other CER Industry Participants). Each NEPKI member will 
+be entitled to vote on a range of company matters 
+• 
+voting protection in the form of distributed voting across member classes 
+enshrined in the Constitution to ensure that no one part of industry has a 
+determinative vote (similar to AEMO’s governance model). DNSPs will have no 
+more than 25% of voting rights 
+• 
+board composition that is majority independent from incorporation, comprised of 
+at least 7 directors:  
+o 2 Designated Directors (a government stakeholder and ENA). Synergy will no 
+longer be a founding member of NEPKI (forgoing a seat on the Board), 
+although it may elect to become a member in due course, as an Electricity 
+Market Participant 
+o 5 Independent Directors (including an Independent Chair) appointed by the 
+NEPKI board at incorporation, based on the selection criteria in the 
+Constitution. The DEIP Interoperability Steering Committee has been 
+requested to provide recommendations for the first 5 independent directors 
+who will be required to have ‘no business relationship’. However, to ensure 
+the NEPKI board can involve directors with the relevant industry experience, it 
+can waive this requirement for up to 3 Independent Directors (that is, appoint 
+directors with some business involvement with NEPKI, provided they have 
+different business relationships with the member categories) 
+o a CEO, who may also be appointed as a director.  
+3.142. The Applicants submitted that the Policy Management Authority will oversee the 
+design, development, implementation and day-to-day operation of the PKI (including 
+approving Certificate Policies and Certification Practice Statements, setting eligibility 
+criteria for and on-boarding new PKI consumers, implementing key management plan 
+for the Root Certificate Authority). The PMA is subordinate to, and its charter (yet to 
+be drafted) will be approved by, the NEPKI board. The PMA will not make decisions 
+about the PKI that bind the NEPKI board and the NEPKI board can override the PMA. 
+As such, the ACCC can rely on the majority independent NEPKI board to ensure the 
+proper independent operation of the PMA. If the NEPKI board determines that the 
+PMA requires greater diversity than the DNSPs as the initial users of the service, this 
+will change. The Applicants have stated that the PMA’s members will include ENA72 
+and potentially personnel from the PKI service provider and DNSPs (although it is 
+likely to have rotating membership over time as the PKI solution evolves).  
+3.143. The PKI service provider will need to give effect to decisions of the PMA 
+(communicated via NEPKI) in accordance with the PKI Service Deed. 
+3.144. Additionally, the Applicants submitted that the procurement has had and will 
+continue to have input from stakeholders other than DNSPs. For example, via Deloitte 
+obtaining input from non-DNSP stakeholders (including OEMs) on the PKI 
+ 
+72  
+The ACCC understands that since Synergy is no longer proposed to be a founding member of NEPKI, but only a potential 
+future user of the PKI solution, Synergy is also not proposed to be a member of the PMA at this stage. 
+
+
+ 
+ 
+44 
+procurement; DCCEEW reviewing the RFT; and a member of the DEIP Interoperability 
+Steering Committee providing input into the RFT and into a technical review of RFT 
+responses through the ANU member on the assessment panel.  
+3.145. The Applicants submitted that in the future without the Proposed Conduct, there is no 
+suggestion that any PKI solution implemented by DNSPs or Synergy to manage CER 
+will include any similar level of industry and stakeholder management rights in its 
+governance arrangements, nor a similarly robust operational model. Therefore 
+concerns relating to industry and stakeholder management rights arising in the future 
+without the Proposed Conduct are avoided or mitigated by the NEPKI proposal which 
+is in itself a public benefit.  
+Interested party submissions  
+3.146. Endeavour Energy submitted that the revised NEPKI governance model and 
+framework addresses any residual concerns regarding potential impartiality, as it 
+enables broad representation of the CER industry (including Government, OEMs, 
+electricity market participants and DNSPs).  
+3.147. SA Power Networks submitted that NEPKI’s governance model will allow for industry 
+collaboration and participation from all segments of the supply chain, 
+3.148. CitiPower, Powercor and United Energy submitted that NEPKI’s revised governance 
+model affords representation to all segments of the industry, ensuring the 
+independence of the body.  
+3.149. The Australian Energy Council supported the revised governance arrangements for 
+the proposed not-for-profit company (NEPKI) and intends to nominate for a NEPKI 
+board director position. It further supports open membership that will enable wide 
+participation of industry and government at the membership level and the adoption 
+of a voting class distribution similar to AEMO’s governance model. 
+3.150. Ausgrid submitted that the Applicants’ revisions address the ACCC’s concerns 
+around independence and industry-wide representation, and that without the 
+Proposed Conduct, there is no guarantee of independence and industry 
+representation 
+3.151. Conversely, the TCA submitted that the ACCC should only proceed with the 
+authorisation of NEPKI with certain reforms to materially improve governance 
+balance, technical oversight and member participation. It initially made 8 
+recommendations to amend the NEPKI Constitution and 5 further minor 
+recommendations to strengthen the governance framework, detailed in its 
+submission.73 Its main recommendations were to:   
+• 
+merge the ‘OEM’ and ‘Other CER Industry Participant’ classes into one CER 
+category, given these represent a cohesive, technically aligned group  
+• 
+require at least one Designated CER Industry Director  
+• 
+require that at least one Independent Director must have demonstrable technical 
+qualifications and experience in the delivery and operation of PKI infrastructure  
+ 
+73  
+See The Tech Council of Australia, Submission in relation to the Applicants’ response, 30 April 2025. 
+
+
+ 
+ 
+45 
+• 
+require that the Government-appointed Designated Director must vote in favour of 
+any Special Majority Resolution for it to pass (discussed at lack of formal external 
+oversight below) 
+• 
+introduce a mechanism for members to remove any non-Government Designated 
+Director or Independent Director  
+• 
+delineate 2 phases of the Proposed Conduct: design and implementation (only 
+moving to phase 2 if the market has not moved organically to produce a PKI 
+service)   
+• 
+insert a new impartiality clause (discussed at lack of formal external oversight 
+below) 
+• 
+require unanimous Board approval for any change to NEPKI’s objects or purpose.  
+3.152. In response to the TCA’s recommendation to combine OEMs and CER Industry 
+Participants, the Applicants submitted that this could have the inadvertent effect of 
+causing new and emerging voices in the CER Industry to potentially be subsumed by 
+other voices. The Applicants also noted that there is nothing stopping these 2 parties 
+from voting together when they wish to. 
+Submissions following the draft determination  
+3.153. Anchoram Consulting submits that it endorses NEPKI’s inclusive governance model, 
+which aligns with best practices in managing critical infrastructure and ensures that 
+perspectives inform decision-making.  
+3.154. The TCA raises concerns that the representational deficit initially identified by the 
+ACCC remains unresolved, such that it cannot be said with confidence that the public 
+benefit outweighs the public detriments. Specifically:  
+• 
+The NEPKI board’s authority is self-perpetuating. There is no transparent process 
+for appointing inaugural directors and the board can re-appoint its own 
+successors. 
+• 
+There are no mechanisms to ensure the NEPKI board is independent and 
+representative. For Independent Directors, their selection and declaration of 
+‘independence’ is controlled by the board itself, and the board is under no 
+obligation to heed recommendations from the DEIP Interoperability Steering 
+Committee.  
+• 
+The board’s authority is unconstrained. Members have no affirmative power of 
+influence (only a negative right of removal). The Government Designated Director 
+is unlikely to exercise meaningful day-to-day oversight, and there is no board 
+position reserved for CER or other non-network participants. 
+• 
+The Policy Management Authority’s mandate, membership and output is controlled 
+by the board. 
+3.155. The TCA submits that compared to the current arrangements, under which 
+discriminatory practices or unfair access terms would be geographically limited, a 
+single national NEPKI framework can embed standards or technical requirements 
+that impose uniform, market-wide barriers for CER companies, and scale existing 
+governance imbalances across the entire market; thus exacerbating competition 
+risks. It recommends that the authorisation:  
+
+
+ 
+ 
+46 
+• 
+should mandate a designated CER representative on the NEPKI board – and that 
+this is the minimal structural safeguard required to limit the Applicants’ capacity to 
+undermine the governance framework. Without this, issues that CER industry 
+participants are already experiencing are likely to become institutionalised within a 
+national PKI governance framework 
+• 
+should be granted for no more than 2 years. This would allow time for the 
+establishment of the CER Technical Regulator and for meaningful governance 
+reforms to be implemented, rather than lock in governance arrangements that a 
+future statutory authority may need to revisit or unwind (discussed under Length of 
+authorisation) 
+• 
+should be limited to the emergency backstop use case (discussed under Risks of 
+expanding PKI to future use cases below). 
+3.156. In response, the Applicants submit that governance arrangements referenced by the 
+TCA do not represent ‘illusory’ measures of appropriate and robust governance. 
+Specifically that:  
+• 
+The NEPKI Board does not have ‘ultimate power’, but has an appropriate level of 
+control for a Corporations Act company, with objects of the type proposed for 
+NEPKI. There are matters reserved for members (Schedule 1 of the NEPKI 
+Constitution) which mean the board’s power is not unconstrained. 
+• 
+The board will be able to appoint the 5 future directors based on the independence 
+criteria in the Constitution, which can include up to 3 independent directors with 
+some business involvement with NEPKI. These criteria take into account the skills 
+that board members will together need to have to best fulfil NEPKI’s objects. 
+• 
+All board members are required to comply with the directors’ duties at law, which 
+will ensure that all exercise meaningful day-to-day oversight of NEPKI. 
+• 
+The TCA’s contention that the NEPKI board should be obliged to follow DEIP 
+Interoperability Steering Committee recommendations would result in a derogation 
+of the board’s powers. ENA is committed to following the Steering Committee’s 
+recommendations in establishing NEPKI’s board and appointing the initial chair. 
+• 
+The PMA will not constrain the activities of the NEPKI board, but will be 
+subordinate to, and have its Constitution approved by, the board. 
+ACCC view  
+3.157. The majority of submissions received from interested parties express support for 
+NEPKI’s revised governance arrangements.  
+3.158. As expressed in its draft determination, the ACCC acknowledges that the Applicants’ 
+revised governance arrangements have mitigated its previous concerns in several 
+respects; and ultimately considers that the Proposed Conduct will involve more 
+representative and independent governance arrangements than would exist in the 
+future without the Proposed Conduct where DNSPs and Synergy implement their own 
+PKI solutions, including because:  
+• 
+Representation and independence is now incorporated via the open membership 
+model and the NEPKI board, which ensures independent directors are appointed by 
+the NEPKI board itself and from the point of incorporation. The DEIP 
+Interoperability Steering Committee – which comprises of a broad range of 
+
+
+ 
+ 
+47 
+government, industry stakeholders and consumer group representatives – will 
+provide recommendations for these 5 independent directors. 
+• 
+Voting rights are distributed such that no one class can control voting, and the 
+government class now holds the largest proportion of voting rights. Contrary to the 
+TCA’s statement that members have no affirmative power of influence, each NEPKI 
+member will be entitled to vote on a range of company matters. 
+• 
+While there remains an ability to waive the ‘no business relationship’ requirement in 
+respect of 3 of the independent directors, there are restrictions on the 
+circumstances in which this can occur (that is, taking into account the skills and 
+background of other directors; each must have different business relationships 
+with the member categories, so for example, they cannot both have business 
+relationships with OEMs). 
+• 
+While broader industry stakeholders have not been included on the RFT 
+assessment panel, it is ultimately the more independent and representative NEPKI 
+board that will select the PKI provider; and DEIP Interoperability Steering 
+Committee has also provided input on RFT responses.  
+• 
+The PMA’s membership appears to remain limited to the DNSPs, unless NEPKI 
+determines otherwise. While a more representative PMA would be preferable and 
+mitigate the potential for public detriment, the ACCC is less concerned with this 
+given the oversight by the NEPKI board and its ability to override the PMA. 
+3.159. However, the ACCC acknowledges the TCA’s concerns that compared to the future 
+without, a single national NEPKI framework could scale existing governance 
+imbalances across the entire market and exacerbate competition risk. As compared 
+to the future without, the ACCC considers that NEPKI’s governance of the PKI 
+solution will have effects on a (potentially) national level and impact a far larger 
+number of stakeholders, meaning any adverse effects are also likely to have a greater 
+impact on competition. The ACCC notes that NEPKI’s board structure contemplates 
+that representatives from the CER industry sector, electricity market sector and OEM 
+sector be appointed as Independent Directors, although these are not mandated 
+designated roles.74 Future governance of the PKI may therefore lack adequate 
+representation and relevant expertise from new use cases (see discussion in Risks of 
+expanding PKI to future use cases below). The ACCC considers that this may 
+constitute a public detriment resulting from the Proposed Conduct. 
+3.160. Consequently, the ACCC considers that having guaranteed broad industry 
+involvement in NEPKI’s decision-making is necessary and should be reflected in the 
+composition of the board.  
+3.161. The ACCC considers that a condition requiring that the appointment of Independent 
+Directors includes one/more persons with CER industry experience, as provided for in 
+the Constitution, would help address the TCA’s concerns by making decision-making 
+more representative, including by ensuring the board has regard to issues and 
+concerns specific to the CER industry.  
+ 
+74  
+NEPKI Constitution Schedule 3 Clause 2 states that the Board must ensure that nominated persons for appointment as an 
+Independent Director will enable the Board to have significant experience in the industry sectors captured within the 
+Membership Eligibility Criteria. The Membership Eligibility Criteria at clause 4.4(a)(iii) include 3 ‘Classes of Members’ (other 
+than the DSNP Member and Government Member, who are Designated Directors) being an Electricity Market Participant 
+Member, an OEM Member and an Other CER Industry Participant Member: see Applicants, Applicants’ response to ACCC letter, 
+16 April 2025. 
+
+
+ 
+ 
+48 
+3.162. Further to this, the ACCC considers that to ensure there is sufficiently broad industry 
+representation among Independent Directors of the electricity market sector and 
+OEM sector, as contemplated in the Constitution, a condition requiring such 
+representation is necessary to reduce the likelihood or scale of potential public 
+detriment to arise from a lack of sufficient industry representation.  
+3.163. Therefore the ACCC considers that with a condition requiring that independent 
+directors appointed to NEPKI’s board include a breadth of significant experience 
+from the CER sector, electricity market sector and OEM sector (discussed further at 
+Conditions), the Proposed Conduct is unlikely to result in public detriment due to a 
+lack of sufficient industry representation.  
+Lack of formal external oversight 
+3.164. The ACCC raised initial concerns that although NEPKI is to be a not-for-profit entity, 
+this does not mean that the entity will be operated in the public interest and 
+efficiently. It was unclear to the ACCC whether there would be appropriate oversight 
+of NEPKI and the PMA’s decision-making and delivery of the PKI, or whether the 
+reporting mechanisms proposed would provide sufficient transparency. 
+3.165. Prior to the draft determination, the TCA submitted that the Applicants lack technical 
+expertise in delivering nation-wide PKI for CER and that trusted oversight is essential 
+to understand the complex risks involved and implement effective mitigation 
+strategies. It considered that the public benefits cannot be realised without an 
+independent authority with expertise in managing PKI infrastructure. The TCA cited 
+the list of accredited Gatekeeper Public Key Infrastructure Framework PKI providers, 
+maintained by the government’s Digital Transformation Agency, as an example. 
+3.166. Alpha ESS submitted that the proposed authorisation period (until 2030) is lengthy 
+given the fast-paced evolution of energy technology. It considered that periodic 
+reviews should be included to allow adjustments based on market and technological 
+developments.  
+Applicants’ submissions  
+3.167. The Applicants submitted that NEPKI will be incorporated as a not-for-profit company 
+and will remain not-for-profit, consistent with its Constitution. They submitted that 
+ENA will not be the administrator of the PKI or deliver the PKI services; rather NEPKI 
+will contract with a selected provider who has the technical expertise to provide PKI 
+services. 
+3.168. The Applicants submitted that NEPKI’s board and members are bound by NEPKI’s 
+principal object to develop, deliver and maintain a national PKI on a not-for-profit, fair, 
+non-discriminatory basis to facilitate the expeditious and secure adoption of CER in 
+Australia. They also submitted that NEPKI’s membership is open to industry and 
+government which will provide transparency, accountability and oversight of NEPKI’s 
+operations. 
+3.169. In the future without the Proposed Conduct, DNSPs and Synergy will procure PKI 
+without the transparency, oversight, governance arrangements, or public interest 
+obligations. 
+
+
+ 
+ 
+49 
+3.170. The Applicants also submitted that they understand that the Australian Government 
+is currently not in a position to establish a Commonwealth body to provide the NEPKI 
+services. They also understand there is no alternative impartial or independent 
+authority able to provide the PKI service; but state that if the Australian Government 
+were to establish such a body, they would be open to transferring NEPKI’s members 
+to it. 
+3.171. The TCA submitted a recommendation to amend the definition of a Special Majority 
+Directors’ Resolution in NEPKI’s Constitution to require that the Government-
+appointed Designated Director must vote in favour of any Special Majority resolution 
+for it to pass. They further submitted that a clause be added to stipulate that the 
+Government Designated Director appointment must be made in writing by the Federal 
+Government, providing procedural certainty and reinforcing the validity of the 
+appointment process. 
+ACCC view  
+3.172. The ACCC considers that the revised governance arrangements – particularly the 
+inclusion of 5 Independent Directors and a Government Designated Director – 
+mitigate its initial concerns as to whether there is sufficient oversight over whether 
+the PKI solution is being implemented in the public interest and efficiently.   
+3.173. In relation to the TCA’s submission, while it is open to the Applicants to amend the 
+Government Designated Director’s role in voting and the process for their 
+appointment, the ACCC does not consider that the TCA has identified a public 
+detriment that is likely to result from the current arrangements in this regard and 
+would need to be addressed or mitigated by its recommended revisions. The ACCC 
+considers it is outside its scope to direct the Australian Government to provide any 
+appointment of a Government Designated Director in writing in circumstances where 
+no clear risk of invalid appointment has been established and that needs to be 
+addressed.  
+3.174. As noted in the Future with and without, the ACCC observes that, as part of the CER 
+Roadmap, a national regulatory framework for CER to set and enforce technical 
+standards is being established. The ACCC considers that it would be appropriate for 
+functions to be established within this framework to provide regulatory oversight of 
+NEPKI and the PMA’s decision-making and delivery of the PKI for CER. However, as 
+discussed earlier, it is not clear when a regulatory framework will be established, 
+whether PKI regulation would fall within its remit or how it would interact with the PKI 
+solution being delivered by NEPKI. Consequently, the level of oversight that would be 
+provided and degree to which it would mitigate the risk of potential detriment is 
+unclear.  
+3.175. Therefore, the ACCC understands that there is no dedicated, external oversight 
+mechanism monitoring how the Proposed Conduct is being implemented. It 
+considers that the significance of the Proposed Conduct as a market development, 
+and its potential scale being nation-wide, means it is likely to have a broader impact 
+and be of greater consequence than decision-making by individual DNSPs and 
+Synergy in the future without the Proposed Conduct. Further, the Applicants have 
+suggested that the Proposed Conduct may involve some minor technical 
+adjustments to the existing CSIP-AUS framework.  
+
+
+ 
+ 
+50 
+3.176. For these reasons, the ACCC considers that the Proposed Conduct has potential to 
+result in a public detriment due to a lack of formal external oversight in the form of, 
+for example, the Proposed Conduct not being implemented in a way that ensures 
+sufficiently broad representation, non-discriminatory access to the PKI solution 
+and/or accounts for the wider public interest. The ACCC’s view, consistent with its 
+draft determination, is that a condition to increase transparency of the operations of 
+NEPKI with regular reporting will lessen the potential for this detriment to arise for 
+the period of authorisation. This condition is discussed at ACCC conclusion on 
+public detriment and Conditions of authorisation. 
+Risk that dispute resolution may not be effective  
+3.177. The ACCC initially raised concerns that as the dispute resolution mechanisms have 
+not been finalised, the ACCC is not able to consider whether they would be effective 
+for PKI Consumers (for example, whether they are independent, accessible and 
+efficient). 
+3.178. The Applicants submit that the ‘usual contractual provisions dealing with disputes 
+would likely be included’, though the specific mechanisms will not be determined 
+until Phase 2. They submit that dispute resolution mechanisms consistent with 
+standard PKI terms will be incorporated into the PKI Consumer terms (and to the 
+extent they relate to the PKI service provider, will be consistent with the dispute 
+resolution processes under the PKI Service Deed). These arrangements with 
+customers will be approved by the NEPKI board, which is comprised by majority 
+Independent Directors. 
+3.179. The ACCC considers that it is reasonable that the specific dispute resolution 
+mechanisms are yet to be determined, and its initial concerns are mitigated by the 
+fact that there will be standard terms covering dispute resolution which are approved 
+by the (representative) NEPKI board. We also understand that any existing dispute 
+resolution obligations that DSNPs have would continue to apply with and without the 
+Proposed Conduct. 
+3.180. It follows that the ACCC does not consider that the Proposed Conduct is likely to 
+result in a public detriment in the form of ineffective dispute resolution mechanisms.  
+Risks of expanding PKI to future use cases  
+Submissions prior to the draft determination  
+Interested party submissions  
+3.181. The TCA raised concerns that ENA’s ‘dual role’ becomes even more problematic in 
+emerging markets like community batteries, virtual power plants, and on-site energy 
+management, where ENA members could directly compete with CER companies. The 
+broader impact could be stifling innovation, slowing the adoption of CER 
+technologies, and ultimately reducing their ability to meaningfully contribute to 
+Australia’s energy transition. 
+Applicants’ submissions  
+3.182. In the initial application, the Applicants submitted that the initial PKI service will be 
+designed for emergency backstop for CER and was focused on solar CER (given 
+
+
+ 
+ 
+51 
+those devices are what the states’ current emergency backstop requirements extend 
+to). They also stated that CSIP-AUS (which the NEPKI PKI will ‘align as closely as 
+possible with’) and by extension the PKI, is not solely needed for emergency 
+backstop, and they anticipate that the technology can be extended to future use 
+cases such as electric vehicle charging and vehicle-to-grid systems.75 
+3.183. In their 24 January 2025 response, the Applicants submitted that there are ongoing 
+discussions with DCCEEW about a roadmap to future cases, but there is considerable 
+work required before NEPKI could deliver PKI to emerging markets such as these. 
+The Applicants expect that as NEPKI adapts and broadens its user base, it would 
+make sense for its board to broaden to additional stakeholders; however, this is an 
+unknown future possibility with unknown users and should not dictate the 
+governance for NEPKI while it is solely delivering emergency backstop PKI. The 
+Applicants submitted that the governance arrangements will be subject to further 
+review and adaption as the role of NEPKI evolves into future use cases.76  
+ACCC view in draft determination  
+3.184. In its draft determination, the ACCC was considering whether to only grant 
+authorisation for a specified part of the Proposed Conduct, being only insofar as it 
+relates to the initial use case of ‘solar cell and battery energy storage system 
+orchestration via CSIP-AUS for the purposes of emergency backstop and dynamic 
+operating envelopes’. In summary, the ACCC’s reasoning in its draft determination 
+was that while it acknowledged the potential benefits – such as economies of scope 
+and cost savings – in developing a PKI solution that has the flexibility to be used for 
+future use cases, it also saw a number of risks:  
+• 
+While the CER Roadmap envisions expanding the PKI, it does not provide detail on 
+exactly how this will occur. For example, one project is ‘future work’ to expand PKI 
+secure communications to cover electric vehicle charging and virtual power plants, 
+but it does not explicitly nominate NEPKI as the relevant entity for this. 
+• 
+The Proposed Conduct could effectively enable the Applicants to expand or adapt 
+the PKI solution to cover ‘future use cases’ and other ‘CER resources’ (which are 
+defined as changing over time as technology develops). The ACCC had understood 
+that this to mean that the Proposed Conduct could also have extended to 
+additional communications protocols beyond CSIP-AUS (and hence technologies 
+such as electric vehicle charging which do not yet have widespread adoption of 
+CSIP-AUS). 
+• 
+The Proposed Conduct did not have clear criteria for when or how expansion of the 
+PKI solution to future use cases would occur, or a pricing framework for such uses, 
+nor guaranteed representation of, and expertise from, stakeholders in industries 
+representing other CER resources or uses.  
+• 
+While in the future without the Proposed Conduct, expansion of PKI frameworks to 
+future use cases would presumably be individually determined by each DNSP, and 
+under governance arrangements that are less representative and independent than 
+the Proposed Conduct, the nature and scale of the Proposed Conduct (that is, 
+expanding the PKI on a coordinated, potentially national, basis) is likely to have a 
+greater impact on competition. Consequently, the ACCC considered it was difficult 
+ 
+75  
+Applicants, Application for authorisation, 26 November 2024, p 20. 
+76  
+Applicants, Applicants’ response to ACCC’s request for further information, 24 January 2025, p.4. 
+
+
+ 
+ 
+52 
+to foresee whether such expansion could potentially occur in a way that distorts 
+market outcomes, and therefore that the potential nature and extent of any public 
+detriment was also unclear.  
+Submissions following the draft determination  
+3.185. The TCA submits that the ACCC should limit authorisation strictly to the emergency 
+backstop use case (specifically, digital operating envelopes for rooftop solar and 
+batteries during grid contingency events).  
+3.186. However, several parties – the Applicants, DCCEEW, the Australian Energy Council 
+and Smart Connect – raise concerns with the draft determination’s proposal to limit 
+authorisation to the initial use case as defined in the draft determination, based on 
+the following key reasons:  
+• 
+The anticipated initial and primary use case of NEPKI’s PKI is for emergency 
+backstops and dynamic operating envelopes. However, the Proposed Conduct 
+does not limit the NEPKI PKI to only being usable by specific CER for specific 
+purposes. Further, it would not be appropriate for NEPKI to be established with its 
+representative governance model if NEPKI was limited in this manner. 
+• 
+It may curtail DNSPs from efficient development of PKI solutions to meet current 
+use case needs, because some DNSPs may currently be using their individual PKI 
+for uses such as virtual power plants and electric vehicle charging. 
+• 
+It is technically unworkable, as NEPKI cannot limit the purpose/nature of 
+communications of users of the PKI. 
+• 
+It would likely render the NEPKI PKI unusable and result in DNSPs and Synergy 
+procuring their own PKI (rather than choosing to operate 2 PKIs in parallel, for 
+example one for emergency backstop, one for wholesale price management) or 
+being unable to transition to the NEPKI PKI. 
+• 
+There does not appear to be any policy rationale for limiting the specific CER. 
+Rather, duplicative PKI would be contrary to the policy driver of reducing 
+duplication and minimising compliance/integration effort. 
+3.187. The Applicants submit that to clarify the scope and application of the Proposed 
+Conduct, authorisation could be given for ‘the provision of PKI services to securely 
+manage communications using the CSIP-AUS standard’. They submit that this 
+reflects the purpose of the Applicants in seeking authorisation to give effect to the 
+national energy PKI project for a single national PKI to facilitate the harmonised use 
+of CSIP-AUS for the management of CER across Australia. 
+3.188. In his submission, Mr Ross De Rango stated that while potentially reasonable for the 
+Applicants’ proposal to proceed for the purposes of limitation of export from assets 
+in consumer homes (including in future, exports from home batteries and vehicle-to-
+grid from consumers’ homes, provided NEPKI proves its capability with solar), the PKI 
+should not extend to controlling a singular backend for electric vehicle roaming 
+arrangements across public electric vehicle charging equipment.77 Mr De Rango 
+submits that electric vehicle roaming arrangements are an entirely separate scope 
+that DNSPs are not the right entities to own and govern; one which there is no urgent 
+ 
+77  
+Mr De Rango submits that currently, drivers use the app provided by the charge point operator; whereas roaming 
+arrangements would involve a software platform aggregating a group of public electric vehicle chargers, providing a single 
+portal for divers to authenticate and charge their car.  
+
+
+ 
+ 
+53 
+need for; and something that would likely harm competition (which is currently 
+provided by existing charge point operators) and lead to worse consumer outcomes. 
+He submits that the better approach would be to allow electric vehicle roaming to 
+exist in Australia, in fair competition with the status quo, but without forcing charge 
+point operators (who currently own and operate public chargers) to participate. Mr De 
+Rango also raises a broader concern, being that DNSPs will use their power under 
+this authorisation in a way that increases the harm they are already causing to the 
+rollout of public electric vehicle charging infrastructure, citing a number of examples. 
+He submits that a relevant consideration in this respect is that government is 
+currently considering the potential for DNSP ownership of electric vehicle charging 
+hardware – a matter before a NSW Parliamentary Committee.78  
+3.189. In response, the Applicants submit that Mr De Rango’s submission appears to 
+misconstrue the nature and scope of the NEPKI PKI and the scope of the Proposed 
+Conduct and the reasoning does not apply to what the NEPKI PKI will or can do, or 
+the scope of activity for which authorisation is sought. The Applicants submit that 
+the Proposed Conduct is limited to the procurement and supply of PKI services for 
+the management of CER which relates only to the facilitation of secure 
+communication. They further submit that while an electric vehicle charging company 
+may choose to use the NEPKI PKI for secure communications with their chargers, 
+this does not in any way equate to NEPKI itself operating the backend of electric 
+vehicle charging. They add that to extend the NEPKI service to enable electric vehicle 
+roaming arrangements would use entirely different processes and tools to those 
+being procured under the RFT. They state that for clarity, while PKI could be used to 
+enable secure certificates to be issued identifying a site where there is, for example, 
+solar, battery and electric vehicle assets at a premises, this does not mean that the 
+PKI service becomes the electric vehicle backend roaming system.  
+ACCC view  
+3.190. The ACCC acknowledges the concerns raised about limiting the authorisation to the 
+initial use case as defined in the draft determination. It notes the Applicants’ 
+submission that ‘[limiting the] purpose for which users of NEPKI’s PKI utilise the 
+service is beyond the remit of the Proposed Conduct’. The Applicants submit that 
+they do not consider that they could, from a technical perspective, attempt to define 
+or limit how users can utilise the PKI. The ACCC acknowledges that doing so could 
+compromise the PKI’s ability to meet the needs of some DNSPs who are using CSIP-
+AUS for other use cases, and that potential users may not choose to use the NEPKI 
+PKI at all.  
+3.191. In its draft determination, the ACCC noted that there was some lack of clarity 
+concerning the policy direction for how the PKI solution is intended to apply to future 
+use cases; including for example, that the CER Roadmap does not explicitly nominate 
+NEPKI as the entity to do the ‘future work’ of expanding PKI secure communications 
+to cover electric vehicle charging and virtual power plants. However, it acknowledges 
+that DCCEEW has since submitted that the capability for additional use cases to be 
+covered in the initial authorisation would be preferred, noting that a single industry-
+wide approach is preferable as further energy services (such as virtual power plants 
+and vehicle-to-grid capability) are actively accommodated in the energy market.  
+ 
+78  
+The ACCC understands this to be a reference to: NSW Legislative Assembly Committee on Transport and Infrastructure, 
+Infrastructure for electric and alternative energy source vehicles in NSW, self-referred on 18 March 2025. 
+
+
+ 
+ 
+54 
+3.192. In this respect, the ACCC notes the Applicants’ suggestion that authorisation could 
+be granted in respect of ‘the provision of PKI services to securely manage 
+communications using CSIP-AUS’. The Applicants submit that the CSIP-AUS 
+communication protocol is inherently limited in its practical scope of use, 
+highlighting that it is: 
+• 
+designed for the remote management of CER to the connection point at a site and 
+aggregated system level 
+• 
+as a result, not designed for ‘behind the meter’ communications between devices, 
+and 
+• 
+only appropriate for usage in managing small to medium scale CER, not (for 
+example) large embedded generation assets. 
+3.193. On this basis, the ACCC considers the Applicants’ proposed limitation goes some 
+way to mitigating the potential for public detriment to arise from risks of expanding 
+the PKI to future use cases, particularly as CSIP-AUS is a clearly defined standard. 
+The ACCC has decided to limit the authorisation in this manner (see Conduct the 
+ACCC has decided to authorise). However, the ACCC understands that new versions 
+of CSIP-AUS are being developed, and will likely continue to be developed in future; 
+and that these are likely to incorporate new use cases (for example, battery 
+communications).79 Consequently, as CSIP-AUS is varied over time, it may 
+encompass other CER devices, and these CER would also fall within the scope of 
+(and could therefore utilise) NEPKI’s PKI solution.  
+3.194. The ACCC is concerned to ensure that, in granting authorisation for the Applicants 
+and others to engage collectively in negotiations necessary to carry out the 4 phases 
+of the Proposed Conduct, it is not opening the door to future unrelated coordinated 
+conduct or exclusive dealing. The stated rationale for the Proposed Conduct is to 
+address the risk to electricity grid stability presented by significant increase in uptake 
+of CER. Should it become apparent that such unrelated coordination or exclusive 
+dealing was occurring, or that the limitation of the authorisation to provision of PKI 
+services to securely manage communications using CSIP-AUS did not address the 
+concerns for which the Applicants made the proposal, the ACCC will consider its 
+power to revoke the authorisation. 
+3.195. In relation to Mr De Rango’s submission, the ACCC considers that the concerns 
+raised regarding operating electric vehicle roaming arrangements across public 
+charging equipment are separate to, and go beyond the scope of, the Proposed 
+Conduct, which extends only to the supply of PKI services for the management of 
+CER by facilitating secure communication. The Proposed Conduct involves 
+establishing secure communications infrastructure that parties who own and operate 
+public electric vehicle charging equipment may utilise.  
+3.196. However, the ACCC is aware that some DNSPs are seeking waivers to be able to own 
+and operate electric vehicle chargers.80 Therefore, it is possible that in the future 
+(whether with or without the Proposed Conduct), a DNSP could own and operate 
+electric vehicle public charging infrastructure, as well as manage the PKI service that 
+enables secure communications for electric vehicle chargers (if CSIP-AUS was 
+ 
+79  
+CSIP-AUS website, What is CSIP-AUS: Future roadmap, accessed 30 June 2025. 
+80  
+CitiPower, Powercor and United Energy, Ring-fencing waiver – Electric vehicle charging infrastructure, 17 December 2024. 
+
+
+ 
+ 
+55 
+expanded to include this use case). There may be greater potential for harms of the 
+kind identified by Mr De Rango to result if DNSPs were to hold both of these 
+functions. While the ACCC acknowledges that such risks would exist both in the 
+future with and the future without the Proposed Conduct, it considers that the nature 
+and scale of the Proposed Conduct (that is, expanding the PKI on a coordinated, 
+potentially national, basis) means that any adverse effects are likely to have a greater 
+impact on competition in the future with the Proposed Conduct.  
+3.197. In light of this, and the limitations of tying the Proposed Conduct to the CSIP-AUS 
+standard, the ACCC maintains that the Proposed Conduct has the potential to result 
+in public detriment by enabling the Applicants to expand the PKI solution to future 
+use cases (including, but not limited to, uses such as electric vehicle charging). It 
+considers that it is difficult to assess whether such expansion could potentially occur 
+in a way that distorts market outcomes. Therefore, the potential nature and extent of 
+any public detriment is also unclear.  
+3.198. The ACCC considers that the potential for the detriment to occur over the life of the 
+authorisation is mitigated by a reporting condition providing transparency over the 
+use cases the PKI is being utilised for. The ACCC’s authorisation includes a condition 
+requiring NEPKI to specify which DNSPs and other categories of users have elected 
+to use NEPKI services and for what applications, and report any variations to the 
+CSIP-AUS standard (discussed further under Conditions below). 
+3.199. More generally, the ACCC emphasises the importance of applicants ensuring they 
+provide clear information regarding the scope of the conduct they are seeking 
+authorisation for and the rationale. This will enable the ACCC to conduct its 
+assessment in a more informed, effective and efficient manner. 
+Potential for higher prices for certain industry participants  
+3.200. The ACCC raised concerns that the Applicants had only initially outlined at a high 
+level how they intended the pricing framework for PKI Consumers to operate.81 The 
+fact these arrangements were not sufficiently established meant it was unclear 
+whether, for example, fees would only be cost based or whether the pricing 
+framework may disadvantage certain parties (such as OEMs).  
+Applicants’ submissions  
+3.201. In response, the Applicants submit that the pricing framework is now settled (subject 
+to the NEPKI board’s approval) and comprises of: 
+• 
+Pricing principles which apply to future pricing of all services to be provided by 
+NEPKI are:  
+o treating PKI users in a non-discriminatory manner, without bias  
+o non-profit, being that NEPKI will recover its costs through fees. Any surplus 
+will be reinvested, held as working capital, or returned via service credits  
+ 
+81  
+Applicants, Applicants’ response to ACCC’s request for further information, 24 January 2025, at 2.3. 
+
+
+ 
+ 
+56 
+o making the NEPKI service open access to all organisations that have a 
+genuine need for/would benefit from them  
+o not obligatory for users to join the PKI and can leave at any time (subject to a 
+termination fee to ‘keep NEPKI whole’ for the expected revenue loss) 
+• 
+Pricing applies to CSIP-AUS (that is, only to the initial use case, being ‘emergency 
+backstop, dynamic operative envelopes and solar/battery energy storage system 
+orchestration via CSIP-AUS): 
+o The first users for the service will share costs of ‘design’ and ‘build’. Future 
+DNSPs (and Synergy) that join will pay the same share as the first users, 
+which will be treated as a surplus and deployed in the manner above.  
+o ‘Users’ will be charged ‘operational costs’ through a subscription model, 
+comprised of PKI service provider management fees, consumption fees 
+(based on the amount of certificates consumed) and NEPKI operating costs. 
+o OEMs will not be required to pay fees for NEPKI PKI to implement CSIP-AUS 
+for CER connected to the electricity network. Only DNSPs (and Synergy) pay 
+for the CSIP-AUS PKI service. OEMs will not pay for PKI certificates for 
+hardware or software for the initial use case, as this cost will be built into 
+DSNPs’/Synergy’s fees.  
+o Charging for future use cases will be determined by the NEPKI board if/when 
+those future use cases arise.82 
+ACCC view  
+3.202. While the ACCC considers that the Applicants’ pricing framework for the CSIP-AUS 
+PKI service remains relatively high level, the ACCC recognises the difficulties with 
+more detailed pricing arrangements at this stage of the proposal (given, for example, 
+some fees are dependent on finalising negotiations with the PKI service provider).   
+3.203. The ACCC understands the Applicants’ submissions to mean that OEMs will not pay 
+any fees for the CSIP-AUS PKI service, whether fees for PKI certificates, or for 
+hardware or software, or otherwise. While the ACCC invited submissions confirming 
+whether this is the case, and clarifying which parties are defined as the ‘users’ that 
+will be charged operational costs (other than DNSPs and Synergy), no submissions 
+on these issues were received.  
+3.204. At a general level, to extent that PKI Consumers (such as DNSPs, OEMs, retailers or 
+Aggregators) would be charged prices which are greater than those they incur in the 
+future without the Proposed Conduct, then this would be likely to result in a public 
+detriment. However the ACCC does not have information before it to indicate that 
+this is likely to be the case. In particular (and contrary to the Applicants’ submission 
+that in the future without, pricing is at the discretion of DNSPs), it considers that in 
+both the future with and the future without, DNSPs’/Synergy’s expenditures on 
+national PKI procurement that they sought to recover from end customers through 
+network prices would be subject to prudency and efficiency testing by the AER under 
+ 
+82  
+Applicants, Applicants’ response to ACCC letter,16 April 2025. 
+
+
+ 
+ 
+57 
+6.5.6/7 of the NER. It would therefore be the regulator’s role to determine the extent 
+of cost recovery permitted.  
+3.205. Additionally, the Applicants have not provided any detail about the pricing that would 
+apply (beyond general pricing principles) to future use cases, making it difficult for 
+the ACCC to determine the nature and extent of any potential public detriment in this 
+respect. The ACCC has sought to limit the potential for this public detriment to arise 
+in the manner described in paragraph 3.190 to 3.198 above.  
+ACCC conclusion on public detriment 
+3.206. The ACCC considers that the Proposed Conduct is likely to result in public detriment 
+in the form of some reduction or removal of competition for the acquisition and 
+supply of PKI services. 
+3.207. The ACCC considers that the Proposed Conduct has the potential to result in a public 
+detriment in the form of lack of sufficient industry representation, but that the 
+potential for this public detriment to arise would be mitigated by a condition requiring 
+that Independent Directors appointed to NEPKI’s board include a breadth of 
+significant experience from the CER sector, electricity market sector and OEM sector.  
+3.208. The ACCC considers that the Proposed Conduct has the potential to result in public 
+detriment due to a lack of formal external oversight but that a condition to increase 
+transparency of the operations of NEPKI with regular reporting would reduce the 
+potential for this detriment to arise during the period of authorisation. The ACCC has 
+therefore decided to grant authorisation on the condition that NEPKI provides a 
+written report to the ACCC that sets out material activities, decisions and 
+developments of NEPKI. The condition is set out below under Condition of 
+Authorisation. In its draft determination (at 4.13 to 4.14), the ACCC proposed a 
+slightly broader form of condition but, in response to submissions from the 
+Applicants, has made changes: 
+• 
+requiring reporting on ‘any material changes or development to the market for 
+providing PKI solutions’ but only ‘to the extent known’ 
+• 
+requiring the Applicants to include information in relation to other categories of 
+users of NEPKI’s PKI and to the extent known by NEPKI, what types of applications 
+they are using the PKI for  
+• 
+requiring reporting on the introduction of any new versions of the CSIP-Aus 
+standard and any minor technical adjustments to the specifications of the CSIP-
+AUS framework in giving effect to the PKI.   
+3.209. The ACCC also considers that the scope of the Proposed Conduct has the potential 
+to result in public detriment in the form of exclusive dealing or coordination 
+associated with future use cases. In order to limit the scope of future use cases, the 
+ACCC has decided to only grant authorisation for the Proposed Conduct insofar as it 
+relates to the provision of PKI services to securely manage communications using 
+CSIP-AUS .  
+3.210. The ACCC considers that the Proposed Conduct is unlikely to result in public 
+detriment with regard to governance, transparency and oversight in relation to:  
+
+
+ 
+ 
+58 
+• 
+potential conflicts of interest for distribution networks 
+• 
+ineffective dispute resolution mechanisms. 
+3.211. The ACCC considers it does not have sufficient information before it to conclude that 
+the Proposed Conduct is likely to result in a public detriment in the form of higher 
+prices for certain industry participants. 
+Balance of public benefit and detriment  
+3.212. The ACCC considers that the Proposed Conduct is likely to result in some public 
+benefits in the form of: 
+• 
+a public benefit in the form of interoperability of CER devices, which has the 
+potential to be significant, but the magnitude of which is unclear    
+• 
+cost savings through removed duplication of costs for DNSPs and Synergy, the 
+size of which is unclear  
+• 
+a small public benefit in the form of lower compliance costs and complexity for 
+manufacturers and installers  
+• 
+some marginal public benefit in the form of increased consumer choice and device 
+mobility. 
+3.213. The ACCC considers that the Proposed Conduct has the potential to result in a public 
+benefit in the form of increased security and reliability occurring more quickly, 
+however it does not have evidence before it that enables it to conclude that this is 
+likely. 
+3.214. The ACCC does not consider that the Proposed Conduct is likely to result in a public 
+benefit in the form of developing a higher-quality, more flexible and scalable PKI. 
+3.215. The ACCC considers that the Proposed Conduct is likely to result in public detriments 
+in the form of some reduction or removal of competition for the acquisition and 
+supply of PKI services. 
+3.216. The ACCC considers that the Proposed Conduct has the potential to result in a public 
+detriment in the form of lack of sufficient industry representation, but that the 
+potential for this public detriment to arise would be mitigated by a condition requiring 
+that Independent Directors appointed to NEPKI’s board include a breadth of 
+significant experience from the CER sector, electricity market sector and OEM sector. 
+3.217. The ACCC considers that the proposed conduct has the potential to result in public 
+detriment due to a lack of formal external oversight. The ACCC considers that a 
+condition to increase transparency of the operations of NEPKI with regular reporting 
+will reduce the likelihood of this detriment arising during the period of authorisation. 
+3.218. The ACCC also considers that the Proposed Conduct has the potential to result in 
+public detriment by enabling the Applicants to expand the PKI solution to future use 
+cases. Therefore, the ACCC has decided to only grant authorisation for the Proposed 
+Conduct insofar as it relates to the provision of PKI services to securely manage 
+communications using CSIP-AUS, to mitigate this risk. 
+
+
+ 
+ 
+59 
+3.219. The ACCC considers that the Proposed Conduct is unlikely to result in public 
+detriment with regard to governance, transparency and oversight in relation to:  
+• 
+potential conflicts of interest for distribution networks 
+• 
+ineffective dispute resolution mechanisms. 
+3.220. The ACCC considers it does not have sufficient information before it to conclude that 
+the Proposed Conduct is likely to result in a public detriment in the form of higher 
+prices for certain industry participants. 
+3.221. In light of the uncertainties about potential public detriments, the ACCC is not 
+satisfied that the Proposed Conduct is likely to result in a public benefit that would 
+outweigh any likely detriment to the public from the Proposed Conduct as described in 
+the application for authorisation. However, the ACCC considers that the risk of public 
+detriments arising is sufficiently mitigated that it can be satisfied that public benefits 
+would outweigh public detriments if: 
+(a) the conduct to be authorised is for the Applicants and certain other persons 
+(specified below) to propose, discuss, enter into, or give effect to any contract, 
+arrangement or understanding necessary to carry out:  
+1. Phase 1 – collaborative evaluation of PKI service providers’ responses to the 
+NEPKI request for tenders for the provision of PKI and related services which 
+will be provided by NEPKI to PKI Consumers through PKI Consumer 
+Agreements 
+2. Phase 2 – the entry by NEPKI into a PKI Service Deed with a selected PKI 
+service provider for the design, build, and operation of PKI and related services 
+to be supplied by NEPKI to PKI Consumers 
+3. Phase 3 – the delivery of the PKI Service Deed between NEPKI and the 
+contracted PKI service provider, beginning with the design and build of the PKI 
+and its associated items, and 
+4. Phase 4 - operational ‘go live’ delivery of PKI services by NEPKI to PKI 
+Consumers and the associated usage of the PKI services by PKI Consumers 
+for a term up to 5 years. 
+(b) the conduct to be authorised is limited to the provision of PKI services to securely 
+manage communications using CSIP-AUS 
+(c) authorisation be made subject to a governance condition requiring that 
+Independent Directors appointed to NEPKI’s board include a breadth of significant 
+experience from the CER sector, electricity market sector and OEM sector 
+(d) authorisation be made subject to a reporting condition.  
+
+
+ 
+ 
+60 
+Length of authorisation 
+3.222. The Act allows the ACCC to grant authorisation for a limited period of time.83  This 
+enables the ACCC to be in a position to be satisfied that the likely public benefits will 
+outweigh the detriment for the period of authorisation. It also enables the ACCC to 
+review the authorisation, and the public benefits and detriments that have resulted, 
+after an appropriate period. 
+3.223. In this instance, the Applicants seek authorisation until 30 June 2030. The Applicants 
+submit that they expect the PKI Service Deed with the PKI provider will be up to 5 
+years. Following this, the Applicants expect (dependent on the success and ongoing 
+need for the service) that NEPKI will run a new RFT and seek proposals from PKI 
+service providers. 
+3.224. The TCA submits that authorisation should be granted for no more than 2 years, 
+allowing time for the establishment of the CER technical regulator and for meaningful 
+governance reforms to be implemented. The TCA submits that the Australian 
+Government has now commenced consultation on the creation of a national CER 
+technical regulator, which should give the ACCC reason to consider whether 
+authorisation risks locking in governance arrangements that a future statutory 
+authority may need to revisit or unwind.  
+3.225. In response to the TCA’s submissions, the Applicants submit that authorisation for 5 
+years (or until 30 June 2030) is appropriate on the basis that: 
+• 
+The length of authorisatio84n is not meaningfully linked to the ACCC’s 
+consideration of its concern in relation to expansion of the NEPKI PKI to future 
+use cases. It is not within the remit of the Proposed Conduct for NEPKI to 
+determine how users will or can utilise the PKI, and this is the case regardless of 
+whether the period of authorisation is 5 years or a lesser period. 
+• 
+The period sought will facilitate important confidence and ‘buy-in’ from PKI users. 
+A reduction in the certainty and availability of the PKI resulting from a period of 
+less than 5 years increases the likelihood that PKI users will make an assessment 
+that they are better served staying with their current individually sourced PKI 
+solution (or deciding to procure their own PKI solution). Per its previous 
+submissions, significant detriments, including consumer detriments, would arise 
+in that likely counterfactual. 
+• 
+It allows for commercial certainty over a reasonable timeframe, as the draft PKI 
+Service Deed that went to market as part of the RFT is for a total term of 5 years, 
+being 3 years plus 2 x 1-year extension options. 
+• 
+Authorisation for 5 years will not entrench any particular PKI service provider or 
+any particular technology over the longer term. 
+• 
+The Applicants and industry have invested substantial time and resources over 
+the last 18 months to progress the project through to its current stage and it is 
+unlikely that further ongoing investment and effort would be made in 
+ 
+83  
+Subsection 91(1). 
+84  
+The ACCC notes that while the submission refers to ‘30 June 2025’, it understands this to be an error given that ’30 June 
+2030’ is consistent with the Applicants’ application and other submission.  
+
+
+ 
+ 
+61 
+circumstances where authorisation was granted for 2 years, in which case the 
+project to establish a nationally consistent PKI may not progress. 
+ACCC view  
+3.226. The ACCC recognises the Applicants’ submissions that a period of 5 years will 
+facilitate confidence from PKI users, allow for commercial certainty over a 
+reasonable timeframe and increase the likelihood of continued investment and effort 
+in this project. 
+3.227. In relation to the TCA’s submission, the ACCC is conscious that the Proposed 
+Conduct is intended to address the pressing need for energy grid stability and 
+security, in a context where government is only in the early phases of  establishing a 
+regulatory framework for CER. As discussed in the Future with and without, the 
+ACCC considers that the Australian Government is likely to develop a CER regulatory 
+framework/regulator in the future, given this is a priority referenced in the CER 
+Roadmap. However, the timeline for its establishment and its scope is unknown. It 
+considers that if a regulatory framework is established in the future, and it is 
+structured in such a way that means the authorisation is no longer required, then the 
+parties are able to cease relying on the legal protection provided by the authorisation.  
+3.228. In relation to the Risks of expanding PKI to future use cases above, the ACCC 
+considers that the potential for this to arise is mitigated by the ACCC’s decision to 
+limit the authorisation to provision of PKI services to securely manage 
+communications using CSIP-AUS. 
+3.229. Further, as discussed under Lack of formal external oversight, the ACCC considers 
+that the condition it is imposing will increase transparency of the operations of 
+NEPKI with regular reporting to lessen the potential for this detriment to arise over 
+the period of authorisation.  
+3.230. In light of the above, the ACCC has decided to grant authorisation until 30 June 2030, 
+as requested by the Applicants.  
+4. Determination 
+The application 
+4.1. On 26 November 2024, the Applicants lodged application AA1000688 with the ACCC, 
+seeking authorisation under subsection 88(1) of the Act.  
+4.2. The Applicants seek authorisation to engage in conduct to procure and implement a 
+national ‘public key infrastructure’ service for managing secure communication with 
+consumer energy resources, as defined in paragraph 4.6 below.  
+The authorisation test  
+4.3. Under subsections 90(7) and 90(8) of the Act, the ACCC must not make a 
+determination granting an authorisation unless it is satisfied in all the circumstances 
+
+
+ 
+ 
+62 
+that the Proposed Conduct would result, or be likely to result in, a benefit to the public 
+and the benefit would outweigh the detriment to the public that would result, or be 
+likely to result, from the Proposed Conduct.  
+4.4. For the reasons outlined in this determination and with the condition below, the ACCC 
+is satisfied, in all the circumstances, that the Proposed Conduct, with the qualifications 
+described at paragraph 3.221 above, would be likely to result in a benefit to the public 
+and the benefit to the public would outweigh the detriment to the public that would 
+result or be likely to result from the Proposed Conduct, including any lessening of 
+competition.  
+Conduct and persons authorised 
+4.5. Being satisfied of the statutory preconditions in sections 90(7) and (8), the ACCC has 
+decided to grant authorisation AA1000688 with the condition set out below.  
+4.6. The authorisation is for the Applicants and the other persons specified below to 
+engage in conduct to propose, discuss, enter into, or give effect to any contract, 
+arrangement or understanding necessary to carry out the following 4 phases of 
+activity:  
+1. Phase 1 – collaborative evaluation of PKI service providers’ responses to the 
+National Energy PKI Limited’s (NEPKI) request for tenders for the provision of PKI 
+and related services which will be provided by NEPKI to PKI Consumers through 
+PKI Consumer Agreements 
+2. Phase 2 – the entry by NEPKI into a PKI Service Deed with a selected PKI service 
+provider for the design, build, and operation of PKI and related services to be 
+supplied by NEPKI to PKI Consumers 
+3. Phase 3 – the delivery of the PKI Service Deed between NEPKI and the contracted 
+PKI service provider, beginning with the design and build of the PKI and its 
+associated items, and 
+4. Phase 4 - operational ‘go live’ delivery of PKI services by NEPKI to PKI Consumers 
+and the associated usage of the PKI services by PKI Consumers for a term up to 5 
+years 
+Authorisation is granted only in respect of the provision of PKI services to securely 
+manage communications using CSIP-AUS. 
+  
+    (the Authorised Conduct). 
+ 
+4.7. In addition to the Applicants, the following persons are authorised to engage in the 
+Authorised Conduct:  
+• 
+ENA members, being: AusNet Electricity Services Pty Ltd, Citipower Pty Ltd, 
+Energex Limited, Ergon Energy Corporation Limited, Electricity Networks 
+Corporation (trading as Western Power), Jemena Electricity Networks (Vic) Ltd, 
+PowerCor Australia Limited, SA Power Networks and United Energy Distribution 
+Pty Limited 
+
+
+ 
+ 
+63 
+• 
+the Australian National University  
+• 
+future parties to the Proposed Conduct, being:  
+o National Energy PKI Limited (NEPKI), the not-for-profit company limited by 
+guarantee being established by ENA  
+o any other DNSPs, gentailers, and retailers (including Synergy) which wish 
+to engage in the Proposed Conduct in the future and which meet certain 
+technical, governance and financial requirements which are to be 
+determined by NEPKI. DNSPs wishing to participate will need to comply 
+with the Certificate Practice Statement and other PKI policies relating to 
+the appropriate use of and reliance on PKI certificates.  
+4.9. The ACCC has decided to grant authorisation in relation to Division 1 of Part IV of the 
+Act, and section 45 of the Act.  
+4.10. The ACCC has decided to grant authorisation AA1000688 until 30 June 2030. 
+Condition of authorisation 
+Condition 1 
+4.11. Authorisation is granted on the condition that Independent Directors on the NEPKI 
+board include a breadth of significant experience across one or more industry sectors, 
+including without limitation:   
+a. the electricity market  
+b. original equipment manufacturers  
+c. the consumer energy resources industry. 
+Condition 2 
+4.12. Authorisation is granted on the condition that NEPKI must provide written reports to 
+the ACCC that set out material activities, decisions and developments of NEPKI and 
+must at a minimum, state: 
+a. 
+the current directors of the NEPKI Board and their position  
+b. 
+the current members and breakdown by member class 
+c. 
+the current DNSPs who have elected to use NEPKI services and what types of 
+applications they are using the services for  
+d. 
+the current categories of users (other than DNSPs) who have elected to use NEPKI 
+services and, to the extent known by NEPKI, what applications those categories of 
+users are using the services for 
+e. 
+any changes to the above from the previous report 
+
+
+ 
+ 
+64 
+f. 
+any material changes or developments in the PKI solution, including technological 
+changes or developments 
+g. 
+to the extent known, any material changes or development to the market for 
+providing PKI solutions  
+h. 
+the introduction of any new versions of the CSIP-AUS standard  
+i. 
+the alignment of the PKI solution to CSIP-AUS, including any minor technical 
+adjustments to the specifications of the CSIP-AUS framework in giving effect to 
+the PKI. 
+4.13. NEPKI is to provide the first report within 6 months of the authorisation coming into 
+effect and provide subsequent reports every 12 months after that date for as long as 
+the authorisation is in place. 
+5. Date the authorisation comes 
+into effect 
+4.14. This determination is made on 11 July 2025. If no application for review of the 
+determination is made to the Australian Competition Tribunal it will come into force on 
+2 August 2025. 

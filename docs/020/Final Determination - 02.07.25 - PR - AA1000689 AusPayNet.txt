@@ -1,0 +1,940 @@
+ 
+ 
+ 
+ 
+ 
+ 
+Determination  
+ 
+Application for authorisation AA1000689 
+lodged by 
+Australian Payments Network Limited 
+in respect of 
+conduct relating to the winding down of Australia’s cheques system  
+Authorisation number: AA1000689 
+ 
+2 July 2025 
+ 
+ 
+ 
+ 
+
+
+ 
+1 
+Summary 
+The ACCC has decided to grant authorisation to enable AusPayNet and members of the 
+Australian Paper Clearing System to engage in conduct related to the winding down of 
+the cheques system. This is subject to the following condition: 
+• 
+Treasury is a permanent member of the Steering Committee, Cheques Transition 
+Plan Working Group and Cheques Communications Working Group. 
+AusPayNet has sought authorisation following the release of Treasury’s Cheques 
+Transition Plan in support of the Government’s priorities to modernise Australia’s 
+payments infrastructure and wind down the cheques system. 
+The ACCC considers that the conduct is likely to result in public benefits due to 
+minimising disruption to business and personal cheque users during the winding down of 
+the cheques system and a reduced burden on Government due to the organised winding 
+down of cheques. The ACCC considers the conduct is unlikely to result in public 
+detriment. 
+The ACCC grants authorisation, with a condition, until 31 December 2030. 
+1. The application for 
+authorisation  
+1.1. On 27 November 2024, Australian Payments Network (AusPayNet), on behalf of itself 
+and members of the Australian Paper Clearing System (APCS), lodged an application 
+for authorisation AA1000689 with the Australian Competition and Consumer 
+Commission (the ACCC). AusPayNet is seeking authorisation for conduct to enter and 
+give effect to agreements, and engage in discussions and exchange information to 
+facilitate the winding down of Australia’s cheques system (the Proposed Conduct). 
+Authorisation is sought until 31 December 2030. 
+1.2. This application for authorisation was made under subsection 88(1) of the 
+Competition and Consumer Act 2010 (Cth) (the Act). If granted, an authorisation 
+provides the relevant parties with protection from legal action under the specified 
+provisions in Part IV of the Act in respect of the specified conduct. The ACCC has a 
+discretion to grant authorisation, but must not do so unless it is satisfied in all the 
+circumstances that the conduct would result, or be likely to result, in a benefit to the 
+public and that benefit would outweigh the detriment to the public that would result, or 
+be likely to result, from the conduct (ss 90(7) and 90(8) of the Act (the authorisation 
+test)). 
+1.3. AusPayNet also requested interim authorisation to enable it to engage in aspects of 
+and preparatory steps for the Proposed Conduct while the ACCC is considering the 
+substantive application. On 18 December 2024, the ACCC granted interim 
+authorisation in accordance with subsection 91(2) of the Act.  
+1.4. On 7 May 2025, the ACCC issued a draft determination proposing to grant 
+authorisation for the Proposed Conduct with conditions. 
+
+
+ 
+2 
+1.5. The only submission received by the ACCC following the draft determination was from 
+the Applicant.  
+The Applicant  
+1.6. The Applicant is Australian Payments Network Limited (AusPayNet), applying on 
+behalf of itself and members of the Australian Paper Clearing System (APCS).  
+1.7. AusPayNet is the industry association and self-regulatory body for the Australian 
+payments industry. It manages and develops regulations, procedures, policies and 
+standards governing payments in Australia. Membership of AusPayNet is open to 
+participants in (and operators of) Australian payments systems. Amongst its 
+responsibilities, AusPayNet is the administrator of the APCS framework, which 
+facilitates the exchange and settlement of paper-based payment instructions 
+(primarily cheques) between its participating members. 
+The Proposed Conduct  
+1.8. AusPayNet is seeking authorisation on behalf of itself and participating APCS 
+members to: 
+(a) make and give effect to agreements between each other and/or with third parties 
+(including the Reserve Bank of Australia (RBA) and Government and industry 
+participants) that are necessary to carry out the Government’s proposal to wind 
+down the cheques system, and  
+(b) engage in discussions and exchange information that is for the purposes of, and 
+reasonably necessary for, facilitating the Government’s proposal to wind down the 
+cheques system.  
+1.9. Details of the activities required to meet these objectives are set out below:  
+(a) making and giving effect to agreements comprising provisions with respect to a 
+governance framework to manage the wind down of cheques 
+(i) key milestones for the delivery of the wind down of the cheques system, 
+namely: 
+(A) the date by which financial institutions will cease issuing all cheques 
+(‘cease by date’), being 30 June 2028 
+(B) the date on which financial institutions will stop accepting cheques (‘cease 
+on date’), being 30 September 2029 
+(C) the date(s) by which financial institutions will reduce services and/or exit 
+the APCS Framework 
+(ii) notice and other requirements that financial institutions will need to meet to 
+give effect to the dates in paragraph (a)(i)(A) to (i)(C) above 
+(iii) sponsorship or representative arrangements between Tier 1 APCS members 
+and one or more Tier 2 APCS Members (if APCS Members are unable to reach 
+agreement on a bilateral basis) 
+
+
+ 
+3 
+(iv) the continued supply of products and services that financial institutions need 
+to be able to supply cheque services to end users during the transition period 
+(between starting and completing the wind down of cheques). This will 
+potentially include negotiating with the suppliers of these products and 
+services in relation to terms and costs of supply 
+(v) any alternative arrangements that may be required to process bank cheques 
+that remain unpresented on the agreed ‘cease on’ date 
+(vi) the migration of specific cheque ‘use cases’ to alternative processes, and 
+(vii) the development of industry communication assets for end users, and 
+(b) sharing information with each other (and potentially with third parties, e.g. 
+suppliers) to monitor progress, report issues and discuss and develop solutions to 
+issues for the sole purpose of facilitating the wind down of cheques and the 
+activities in paragraph (a) above, 
+(together, the Proposed Conduct). 
+1.10. On 18 December 2024, the ACCC granted interim authorisation in accordance with 
+subsection 91(2) of the Act authorising conduct related to undertaking preparatory 
+steps for the winding down of the cheques system.1 The interim authorisation was 
+granted on the condition that representatives from Treasury are appointed to and 
+remain members of the Steering Committee established as part of the governance 
+framework. 
+1.11. Interim authorisation will remain in place until the date the ACCC’s final determination 
+comes into effect, the application for authorisation is withdrawn, or until the ACCC 
+decides to revoke interim authorisation. 
+1.12. On 28 March 2025, the ACCC sent a request for further information to AusPayNet 
+seeking clarity on its consultation process to better assess the public benefits.2 The 
+ACCC requested descriptions on any past or future consultations planned to engage 
+end users to ensure necessary procedural steps in the transition would be addressed, 
+and any updates on the Steering Committee, governance framework and approaches 
+towards identified outcomes since the interim authorisation. 
+1.13. On 8 April 2025, the ACCC received AusPayNet’s response to the request for further 
+information. The response noted the following: 
+• 
+Consultations: AusPayNet has conducted regular consultation and engagement 
+with APCS members through internal committees and the AusPayNet 
+Stakeholder Advisory Council on issues relating to the APCS framework rules, 
+exits and the broader payments ecosystem groups. Engagement plans are being 
+established to ensure detailed communications, support use case migration and 
+facilitate proactive migration planning and execution. Key parties for consultation 
+include end users, consumer advocacy groups, business peak bodies, 
+government departments, financial services institutions, media organisations and 
+industry commentators. 
+ 
+1  
+See ACCC, Interim authorisation decision – Australian Payment Networks Limited – Application for authorisation 
+AA1000689, Commonwealth of Australia, 18 December 2024. 
+2  
+ACCC to Applicant requesting further information dated 28 March 2025, available on the public register. 
+
+
+ 
+4 
+• 
+Planned governance structure: The Steering Committee will be the overall 
+decision maker for the wind down of the cheques system. The Steering 
+Committee will be comprised of representatives of APCS members responsible 
+for a majority of the remaining cheques volumes (including RBA banking) and 
+Treasury. Two advisory working groups will be established to deliver the 
+proposed outcomes: 
+o Cheques Communications Working Group: Develop communications and 
+assets for effective messaging to end users and between stakeholders. 
+Comprised of AusPayNet head of marketing and corporate affairs, an 
+external communications expert (as needed), relevant communications 
+leads from members of the APCS framework and Treasury (if 
+appropriate). 
+o Cheques Transition Plan Working Group: Discuss, develop and implement 
+decisions of the Steering Committee for migration management and 
+migration of use case. Comprised of representatives from APCS 
+Framework members determined by Chair, but will initially include 
+members covering majority market share and Treasury. 
+• 
+Outcomes achieved since the interim authorisation: Progress towards exit 
+milestones, sponsorship arrangements, continued supply of cheques, alternative 
+arrangements for bank cheques and migration of use cases are estimated to 
+require significant coordination amongst the APCS members. Outcomes were 
+scheduled to be discussed by the Cheques Transition Plan Working Group on 10 
+April 2025. 
+1.14. On 15 April 2025, the ACCC sent a further request for information seeking clarity 
+regarding AusPayNet’s request for all annexures to its 8 April 2025 response to be fully 
+excluded from the public register and on the role of the AusPayNet Stakeholder 
+Advisory Council. 
+1.15. On 17 April 2025, AusPayNet limited its exclusion request to only Appendix B, which is 
+a progress update prepared for the Reserve Bank of Australia by the Applicant in 
+relation to the transition away from cheques. Appendix B has accordingly been 
+excluded from the public register. 
+1.16. On 22 April 2025, AusPayNet clarified the role and composition of the AusPayNet 
+Stakeholder Advisory Council, its ongoing advisory role throughout the transition and 
+the impacts of its feedback on the wider governance structure. 
+1.17. Following the ACCC’s draft determination, on 23 May 2025 AusPayNet provided a 
+submission in response to the draft determination. In response to the ACCC noting 
+efficiency gains would only be a public benefit if resources gained were re-invested 
+into further consumer benefit, AusPayNet submits that this resource saving is a 
+benefit in and of itself, regardless of how resources saved are later allocated.  
+1.18. Regarding the ACCC’s consideration of including a competition protocol as a condition 
+to final authorisation, AusPayNet submits that the activities of APCS are already 
+subject to a competition protocol, and AusPayNet has a strong track record of 
+imposing strict competition law risk management practices on its committees and 
+working groups.  
+
+
+ 
+5 
+2. Background 
+2.1. AusPayNet administers the APCS framework, which facilitates the exchange and 
+settlement of paper-based payments, primarily cheques, between its participating 
+members. Membership in the APCS is functional and members are ‘issuers’ or 
+‘collectors’ of paper-based payment instructions. Financial institutions must be APCS 
+members to provide cheque processing services to consumers for cheques that are 
+cleared and settled with other APCS members.  
+2.2. The APCS framework is comprised of the APCS Procedures and APCS Regulations. 
+The APCS Procedures are rules to ensure exchanges are conducted efficiently and 
+securely and the APCS Regulations cover membership, management and meetings, 
+settlement of transactions and dispute resolution. 
+2.3. There are 3 APCS membership tiers: 
+• 
+Tier 1A Members clear and settle directly with the RBA using an Exchange 
+Settlement Account. 
+• 
+Tier 1B Members clear through a representative under a Representation 
+Agreement and settle directly with the RBA through an Exchange Settlement 
+Account. 
+• 
+Tier 2 Members clear and settle through a representative under a Representation 
+Agreement.3 
+2.4. Tier 1 Members must be prudentially supervised by the Australian Prudential 
+Regulation Authority or otherwise be of undoubted standing.4 In addition, Australia 
+Post is a non-member Appointer, meaning it is not a member but has entered into a 
+Representation Agreement for an APCS member representative to clear and settle on 
+its behalf. 
+2.5. Over the past decade, the use of cheques in Australia has declined by almost 90%.5 In 
+FY 2022/23, cheque payments accounted for just 0.1% of non-cash retail payments. 
+As demand for cheques has fallen, many financial institutions have ceased issuing 
+chequebooks and announced their exit from the APCS framework. Simultaneously, 
+many merchants have ceased to accept cheques as a form of payment.6  
+2.6. The decline of cheque use in Australia is consistent with a global trend towards a 
+preference for digital payments systems. Many countries, including New Zealand, have 
+already successfully closed their cheque systems.7 
+2.7. While the decline of cheques has primarily been a result of changing consumer 
+preference and demand, this shift has been less pronounced among certain cohorts 
+and industries.  
+ 
+3  
+AusPayNet’s application dated 27 November 2024, available on the public register, p 4. 
+4  
+AusPayNet’s application dated 27 November 2024, available on the public register, p 4. 
+5  
+AusPayNet’s application dated 27 November 2024, available on the public register, p 4. 
+6  
+AusPayNet’s application dated 27 November 2024, available on the public register, p 4. 
+7  
+AusPayNet’s application dated 27 November 2024, available on the public register, p 4. 
+
+
+ 
+6 
+2.8. For example, some Australians, including older and more vulnerable consumers, those 
+living in areas with unreliable digital connectivity, or who have limited digital 
+proficiency or trust, continue to use personal cheques either due to personal 
+preference or out of necessity.  
+2.9. Additionally, due to the use of legacy systems relying on cheque payments, or 
+legislation mandating payment by or acceptance of cheques, the Government sector 
+and some businesses remain users of cheques to facilitate some payments.  
+Government plans to wind down cheques 
+2.10. On 2 June 2023, the Australian Government released its Strategic Plan for Australia’s 
+Payments System (the Strategic Plan), which outlines reforms aimed at fulfilling the 
+Government’s vision to create a ‘modern, world-class and efficient payments system’.8 
+Among the priorities set out in the plan is the modernisation of Australia’s payments 
+infrastructure, including the winding down of the cheques system by no later than 
+2030.  
+2.11. The Strategic Plan identified a number of key workstreams for ensuring a smooth 
+transition away from cheques, including: 
+• 
+reducing Commonwealth usage of cheques by working with agencies and 
+departments with high cheque usage to develop a transition plan away from 
+reliance on cheques  
+• 
+supporting industry in promoting the use of, and removing barriers to, the 
+adoption of alternatives to cheque products  
+• 
+changing Commonwealth legislation that entrenches the use and acceptance 
+of cheques with a view to amending legislation  
+• 
+working with state and territory counterparts to encourage a coordinated 
+approach to transitioning away from the cheques system. 
+2.12. In December 2023, Treasury released a consultation paper on winding down the 
+cheques system, including key conditions to achieve the commitment as set out in the 
+Strategic Plan to smoothly transition away from cheques.9 The paper stated that 
+Government expected to work with industry on a transition plan, which may include 
+agreements or coordination between banks and other participants in the system.  
+2.13. On 18 November 2024, Treasury published the Cheques Transition Plan.10 
+2.14. The Cheques Transition Plan reflects the proposed agreement (subject to the ACCC’s 
+decision on authorisation of the Proposed Conduct) negotiated between Treasury and 
+the financial industry concerning the process of winding down the cheques system. 
+Under this plan, by 30 June 2028, the issuance of all cheques will cease, with no 
+ 
+8  
+Treasury, A Strategic Plan for Australia’s Payments System: Building a Modern and Resilient Payments System (Final Report, 
+June 2023), p 1.  
+9  
+Treasury, Winding down Australia’s cheques system: consultation paper (December 2023).  
+10  
+Treasury, Cheques Transition Plan: winding down Australia’s cheques system (November 2024).  
+
+
+ 
+7 
+cheques to be written after this date, and on 30 September 2029, the acceptance of 
+cheques will cease and the system will be closed.11 
+2.15. Treasury proposes to retain a key role in the oversight and implementation of the 
+Cheques Transition Plan, including via its membership of the Steering Committee, 
+which will manage the carrying out of the Proposed Conduct.12 
+3. Consultation 
+3.1. The ACCC invited submissions from a range of potentially interested parties including 
+APCS members, other participants in the banking system, relevant industry 
+associations and peak bodies, consumer groups, state and federal government and 
+relevant regulatory bodies. 
+3.2. The ACCC received 2 submissions, from Westpac and the Commonwealth Bank of 
+Australia, both in support of the authorisation and interim authorisation. No 
+submissions were received from interested parties following the draft determination. 
+3.3. Public submissions by AusPayNet and interested parties are on the public register for 
+this matter.  
+4. ACCC assessment 
+4.1. AusPayNet has sought authorisation for the Proposed Conduct in relation to Division 1 
+of Part IV of the Act (cartel conduct) and section 45 of the Act (contracts, 
+arrangements or understandings, or concerted practices that restrict dealings or affect 
+competition).  
+4.2. Consistent with subsections 90(7) and 90(8) of the Act, the ACCC must not make a 
+determination granting authorisation unless it is satisfied, in all the circumstances, 
+that the conduct would result, or be likely to result, in a benefit to the public and that 
+benefit would outweigh the detriment to the public that would result, or be likely to 
+result, from the conduct. 
+Relevant areas of competition 
+4.3. To assess the likely effect of the Proposed Conduct, the ACCC identifies the relevant 
+areas of competition likely to be impacted. 
+4.4. AusPayNet submits that cheques are a form of payment that lie within a much broader 
+market of payment options available to businesses and consumers. These include 
+cash, electronic fund transfers, debit and credit cards, BPAY, PayPal and other forms 
+of electronic payment. AusPayNet submits that the ACCC does not need to consider 
+the degree to which cheques are a substitute to make a determination on the 
+application. 
+ 
+11  
+Treasury, Cheques Transition Plan, p 3. 
+12  
+See AusPayNet’s application dated 27 November 2024, available on the public register, p 9. 
+
+
+ 
+8 
+4.5. The ACCC considers that while the relevant areas of competition are likely to be 
+focused within the market for services relating to the issuing and processing of 
+cheque payments by financial institutions, the Proposed Conduct falls within the larger 
+market of payments identified by AusPayNet.  
+Future with and without the Proposed Conduct 
+4.6. In applying the authorisation test, the ACCC compares the likely future with the 
+Proposed Conduct that is the subject of the authorisation to the likely future in which 
+the Proposed Conduct does not occur.  
+4.7. AusPayNet submits that the planned dates in the Treasury Cheques Transition Plan to 
+cease issuance and acceptance of cheques may likely be delayed without industry 
+collaboration under the Proposed Conduct. AusPayNet submits that the Government 
+would need to bilaterally consult with AusPayNet and APCS members in a future 
+without the Proposed Conduct. 
+4.8. The Commonwealth Bank of Australia submitted that the Proposed Conduct would 
+support coordination between members of APCS to carry out the Government’s 
+proposal, and in doing so would minimise disruption for consumers. 
+4.9. Westpac submits that an ‘orderly, smooth and methodical transition’ can only be 
+achieved via industry and Government cooperation, as described in the application for 
+authorisation. 
+4.10. The ACCC considers that in the future without the Proposed Conduct, the transition 
+away from the cheques system will still occur, but in a more fragmented and disruptive 
+fashion that may negatively impact Government, businesses and consumers. In 
+particular, the ACCC considers that consumers (who remain the largest users of 
+individual cheques) may be most negatively affected by an uncoordinated transition.  
+4.11. The ACCC considers that, in the future without the Proposed Conduct, financial 
+institutions may withdraw their cheque services at different times and in an 
+uncoordinated manner, and create greater system costs for those financial institutions 
+who continue to provide these services for a longer period. This would mean that 
+consumers will receive differing communications from financial institutions as they 
+will independently be deciding the dates they will cease issuance and acceptance of 
+cheques. 
+Public benefits 
+4.12. The Act does not define what constitutes a public benefit. The ACCC adopts a broad 
+approach. This is consistent with the approach taken by the Australian Competition 
+Tribunal (the Tribunal), which has stated that in considering public benefits:  
+…we would not wish to rule out of consideration any argument coming within the 
+widest possible conception of public benefit. This we see as anything of value to the 
+community generally, any contribution to the aims pursued by the society including as 
+
+
+ 
+9 
+one of its principal elements … the achievement of the economic goals of efficiency 
+and progress.13 
+4.13. The ACCC has considered the following public benefits raised by AusPayNet:  
+• 
+benefits to individual and business cheque users through unified industry 
+communications and coordinated closure of the cheques system  
+• 
+facilitating efficient allocation of financial institution resources 
+• 
+reduced burden on Government. 
+Benefits to cheque users 
+4.14. AusPayNet submits that the Proposed Conduct will benefit individual and business 
+cheque users through a smooth transition away from and closure of Australia’s 
+cheque system.  
+4.15. AusPayNet submits that the Proposed Conduct will prevent the system costs of 
+financial institutions unilaterally deciding when to cease service, and prevent the 
+disorder and disruption from having many different dates of withdrawal. Individual and 
+business users can be confident about the period that their current bank(s) will 
+continue to provide cheque services, and know that cheques will be a reliable payment 
+method until the cease acceptance date.  
+4.16. AusPayNet submits that APCS members will continue acceptance until the cease 
+acceptance date under the Proposed Conduct. The unified industry communications 
+on cease by and cease on dates for issuance and acceptance are proposed to 
+promote awareness and strengthen public confidence as cheques are phased out. 
+4.17. AusPayNet submits that, absent the Proposed Conduct, the decline of cheques will 
+drive financial institutions to cease issuing and processing of cheques at different 
+times and to varying degrees. This has already started to occur, with a number of 
+APCS Members having ceased issuing cheques or withdrawn entirely from APCS. 
+AusPayNet submits that the per-transaction cost of processing cheques also 
+increases as cheque volumes decline, meaning that those who continue to use 
+cheques may face higher costs as their financial institutions pass on their increased 
+costs. Increasing costs will incentivise more financial institutions to cease offering 
+cheques services (which in turn would lead to further increases in costs for remaining 
+APCS Members and cheque users). Conversely, a consistent and set ending for the 
+cheques system that the Proposed Conduct aims to achieve is likely to benefit 
+consumer understanding and knowledge, and ease users’ transition to an alternative 
+form of payment.  
+4.18. AusPayNet submits that the Proposed Conduct allows financial institutions to better 
+resolve consumer issues as they can coordinate and share information about best 
+practices. Under the proposed Engagement Plan, both end users and consumer 
+advocacy groups have been identified as key parties for consultation.14 Financial 
+institutions will consult end users for proactive migration and process guidance, and 
+ 
+13  
+Re Queensland Co-operative Milling Association Ltd (1976) ATPR 40-012 at 17,242; cited with approval in Re 7-Eleven 
+Stores Pty Limited (1994) ATPR 41-357 at 42,677. 
+14  
+See Applicant response to ACCC request for further information dated 17 April 2025, available on the public register, 
+Appendix C, p 3 for the list of key consumer advocacy groups.  
+
+
+ 
+10 
+grievance management. AusPayNet will consult consumer user advocacy groups for 
+use case migration.15  
+4.19. AusPayNet submits that the AusPayNet Stakeholder Advisory Council, consisting of 
+representatives of consumers, merchants, business, the technology sector and 
+government, will provide the payments system’s end-users with an opportunity to 
+provide feedback on the migration of use cases and the industry communication 
+workstreams.16 APCS members will also be asked to engage their customers to 
+consider their own cheques strategies. 
+4.20. AusPayNet also submits that the governance framework for the cheques transition will 
+support a smooth transition and facilitate minimal disruption. The Cheques Steering 
+Committee will be the overall decision-making committee overseeing the 2 advisory 
+working groups and liaising with the management committee for the APCS members 
+on APCS framework issues such as exits and transition tracking. The initial 
+composition of the Steering Committee will involve representatives from the Treasury, 
+the RBA and APCS members, who account for a majority of the remaining cheques 
+volumes.17 Treasury will be involved in the Cheques Communications Working Group 
+and Cheques Transition Plan Working Group.18 For both the Steering Committee and 
+the 2 working groups, Treasury is required for a quorum if it chooses to participate. 
+4.21. Westpac submits that the Proposed Conduct will provide consistent and clearer 
+communication and community education. Westpac also lists the benefits of the 
+precise implementation of system changes and the consistent transition dates for 
+cheque issuance and acceptance. 
+4.22. The Commonwealth Bank of Australia submits that the Proposed Conduct will limit the 
+risk and public concern around what could otherwise be a sudden withdrawal of 
+cheque services, improving communication and certainty for consumers. 
+4.23. The ACCC accepts that an uncoordinated or sudden withdrawal of cheques by 
+financial institutions could create frustration and confusion for cheque users.19 
+Conversely, the ACCC accepts that there will be benefits to cheque users arising from 
+the winding down of the cheques system in an organised and efficient manner with 
+clear communication from financial institutions and certainty on important transition 
+dates. For example, individuals and businesses who would otherwise need to open 
+accounts with different financial institutions that still accept cheques would not 
+experience as much disruption if the Proposed Conduct were to occur.  
+4.24. The ACCC recognises that increasing costs as a result of the wind down of the 
+cheques system will be inevitable for remaining APCS members who continue to 
+process cheques and that these institutions may pass those costs down to the cheque 
+user. Compared to an uncoordinated ceasing of cheques by financial institutions, the 
+ACCC considers that the Proposed Conduct would streamline the withdrawal of 
+ 
+15  
+Applicant response to ACCC re request for further information dated 17 April 2025, available on the public register, 
+Appendix C. 
+16  
+Applicant response to ACCC re request for further information dated 22 April 2025, available on the public register. 
+17  
+Applicant response to ACCC re request for further information dated 17 April 2025, available on the public register, 
+Appendix E. 
+18  
+Applicant response to ACCC re request for further information dated 17 April 2025, available on the public register, 
+Appendices F and G. 
+19  
+Treasury, Cheques Transition Plan, p 4. 
+ 
+
+
+ 
+11 
+cheques by APCS members in a way that minimises these system costs and reduces 
+the potential impact of these costs on cheque users. 
+4.25. The ACCC considers that the Proposed Conduct is likely to result in a public benefit in 
+minimising disruptions by providing cheque users with clear communication from 
+financial institutions and certainty on important transition dates. The ACCC 
+acknowledges the effect of the coordinated industry communications and the 
+potential benefit of strengthened public confidence on reducing the perception of 
+harm for vulnerable consumers. 
+4.26. Although the phasing out of cheques as a viable payment method is likely to 
+disproportionately impact vulnerable consumers, the ACCC considers that the 
+Proposed Conduct is likely to benefit vulnerable users of cheques whose needs can be 
+better addressed via the Proposed Conduct regardless of which financial institution 
+with whom they are a customer. The ACCC also acknowledges that the collaboration 
+will likely allow financial institutions to pool their experience to communicate and 
+assist vulnerable users with the transition to and development of alternative payment 
+methods.  
+4.27. However, the ACCC is conscious that there appears to be no past or planned 
+consultation with vulnerable consumers and emphasises the need for AusPayNet’s 
+ongoing consultation with all types of affected cheque users to ensure that the 
+impacts of the winding down of cheques are minimised. Topics for engagement 
+include the continued supply of services during the transition period, any alternative 
+arrangements to process leftover cheques after the ‘cease on’ date, and the migration 
+of specific cheque ‘use cases’ to alternative processes. 
+4.28. Interim authorisation was granted on the condition that Treasury be included in the 
+Steering Committee. The ACCC acknowledges that Treasury is currently included in 
+the Steering Committee in accordance with the interim authorisation and additionally 
+in the working groups. However, the ACCC notes that AusPayNet lists this involvement 
+in the ‘initial’ stages.20 
+4.29. The ACCC considers that Treasury’s ongoing involvement as a member of the Steering 
+Committee and working groups, should it choose to participate, would alleviate 
+concerns regarding possible disruptions to end users of cheques and enhance the 
+likelihood of the realisation of this public benefit. The ACCC considers that Treasury’s 
+involvement would likely assist in ensuring that effective consultation with end users 
+to best address the needs of vulnerable users is undertaken and clear 
+communications throughout the transition are issued. The ACCC also considers 
+Treasury’s input will be valuable in the development of robust alternative payment 
+methods as cheques are phased out as a payment method, and it is for these reasons 
+that the ACCC is imposing a condition on authorisation requiring Treasury to be a 
+permanent member of the Steering Committee and both working groups (see 5.10).  
+More efficient allocation of financial institutions’ resources 
+4.30. AusPayNet submits that coordination under the Proposed Conduct will allow financial 
+institutions to strategically allocate their resources, having engaged with each other, 
+AusPayNet, the RBA and Government. The Proposed Conduct would allow for the 
+ 
+20  
+See Applicant response to ACCC request for further information dated 17 April 2025, available on the public register, 
+Appendices D and E.  
+
+
+ 
+12 
+exchange of real-time information and other data on the issuing and processing of 
+cheques to ensure resources can be efficiently allocated to meet timeframes.  
+4.31. AusPayNet submits that processing cheques is an expensive and resource-intensive 
+task and that the consumer-led decline of cheques has caused the per-transaction 
+costs of supporting the cheque system incurred by financial institutions to increase. 
+As more financial institutions begin to withdraw from the APCS, the shared costs 
+incurred by the remaining APCS Members to maintain the underlying infrastructure 
+and processes will increase. As a result, there will be ‘significant efficiency gains’ to 
+financial institutions both from retiring the cheques system and from doing so in an 
+organised way.  
+4.32. AusPayNet submits that efficiency gains will arise from financial institutions being 
+able to invest resources in the payments infrastructure underlying the modern digital 
+alternatives to cheques, rather than in the ageing and increasingly obsolete 
+infrastructure underlying the APCS. 
+4.33. AusPayNet submits that the collaboration would also allow AusPayNet and APCS 
+members to combine their expertise when monitoring and resolving issues that arise 
+during the transition. This would include efficiently migrating knowledge to mitigate 
+impacts of the winding down on vulnerable members of the community to reduce the 
+disadvantage experienced. AusPayNet’s response to the ACCC’s request for further 
+information also recognises the need for ‘the promotion, education of end users on 
+and, if required, development of robust alternatives and support mechanisms for end 
+users who could be most affected by the change’.21 
+4.34. Westpac submits that coordination under the Proposed Conduct would allow for the 
+collaborative resolution of barriers that may otherwise undermine the transition. 
+4.35. The Commonwealth Bank of Australia submits that the Proposed Conduct would 
+facilitate information sharing between financial institutions to monitor the transition 
+and identify its potential impacts on certain cohorts of consumers early. 
+4.36. The ACCC accepts that there may be efficiency gains for financial institutions from a 
+collaborative and organised process of drawing down cheques. The ACCC 
+acknowledges that efficiency gains may also be obtained from the collaborative 
+monitoring of the winding down process and in the redirection of resources to resolve 
+issues and meet the planned transition dates, as per the submissions of Westpac and 
+CBA. 
+4.37. In its response to the Draft Determination, AusPayNet notes that a smooth transition 
+away from and closure of the cheques system will generate cost savings and enable 
+financial institutions to reallocate resources no longer needed to support the legacy 
+system. AusPayNet submits this is a clear public benefit in itself, irrespective of 
+whether the resources saved are later allocated for consumer benefit.22  
+4.38. AusPayNet submits that the ACCC’s recognition of this position in the ACCC’s 
+Guidelines for Authorisation of Conduct (non -merger)23 is consistent with the fact that 
+resource saving and investment in consumer benefits are not sequential; rather 
+investment in activities that will benefit consumers happens organically and more 
+ 
+21  
+Applicant response to ACCC request for further information dated 4 April 2025, available on the public register, p 4. 
+22  
+Applicant response to Draft Determination dated 23 May 2025, available on the public register. 
+23  
+Australian Competition and Consumer Commission, Guidelines for Authorisation of Conduct (non -merger), paras 8.11-12. 
+
+
+ 
+13 
+readily when resources can be more efficiently allocated because legacy systems no 
+longer need support. 
+4.39. AusPayNet submits that the Proposed Conduct will enable financial institutions to 
+allocate their resources in ways that strategically and efficiently support the transition, 
+including by making further investments for consumer benefits where relevant and 
+needed. 
+4.40. The ACCC’s Guidelines for Authorisation of Conduct (non -merger) set out that the 
+ACCC considers that cost savings accruing to one or few firms arising from increases 
+in productive efficiency can constitute public benefits and it is not necessary for the 
+savings to be passed on to end consumers in the form of lower prices. The community 
+at large has an interest in resource savings because these resources are released for 
+use elsewhere in the economy. However, the ACCC will give more weight to benefits 
+which flow through to the broader community and are sustained over time. 
+4.41. The ACCC notes that this may constitute a potential public benefit of efficiency gains, 
+but considers that, on the evidence currently available, it has not been substantiated.  
+Reduced burden on Government 
+4.42. AusPayNet submits that coordination with the payments industry under the Proposed 
+Conduct would reduce the burden on Government as both a cheque user and a 
+stakeholder in modernising Australia’s payments system. 
+4.43. AusPayNet submits that Government is a significant user of the cheque system. It 
+therefore stands to benefit substantially from the transition away from cheques to 
+safer and more user-friendly alternative payment systems. Disruption and costs to 
+Government arising from its transition away from cheques will be minimised if 
+AusPayNet, financial institutions, the RBA and Government are able to coordinate and 
+share information as part of the Proposed Conduct. 
+4.44. AusPayNet submits that the Proposed Conduct would allow Government to rely on the 
+financial services industry to manage communications to consumers about the 
+transition’s monitoring and reporting processes. The Applicant raises that the financial 
+services industry is the main interface for Australian consumers seeking to use 
+cheques and that it is best placed to ensure consistent public messaging. This is 
+proposed to improve public confidence and minimise impacts on cheque users. 
+4.45. AusPayNet submits that the Proposed Conduct allows Government to best use the 
+combined expertise and resources of the payment industry when planning, 
+communicating and implementing the transition from cheques. This would extend to 
+monitoring and reporting on the transition’s progress to Government to ensure that the 
+dates for ceasing acceptance are met.  
+4.46. AusPayNet submits that APCS Members’ commitment to the transition would also 
+reduce the burden on Government if any supporting legislative or policy changes are 
+enacted. 
+4.47. The ACCC accepts that Government is a significant user of the cheque system. The 
+ACCC considers that an orderly transition away from cheques that includes the 
+financial services industry coordinating amongst its members and utilising its 
+expertise and resources towards the transition (with Government oversight) 
+
+
+ 
+14 
+constitutes a likely public benefit in that this lessens the efforts required from 
+Government to manage the end of the cheques system.  
+ACCC conclusion on public benefit 
+4.48. Subject to the proposed conditions below, the ACCC considers that the Proposed 
+Conduct is likely to result in public benefits, being: 
+• 
+benefits to cheque users due to providing unified industry action on and 
+communication about significant dates for the winding down of cheques, and 
+collaboration on solving issues for vulnerable consumers, and 
+• 
+reduced burden on Government from industry unification in monitoring, 
+communicating and reporting during the transition away from cheques. 
+4.49. The ACCC acknowledges the overall public benefits in fostering public confidence 
+from a coordinated transition away from cheques, and that greater consumer impact 
+and industry disruption is likely if the Proposed Conduct did not occur. The ACCC 
+emphasises the need to consult with a broad cross section of end users and 
+consumers throughout the transition and to reduce harm by investing resources into 
+support mechanisms for vulnerable consumers most impacted by the transition and 
+the development of robust alternative payment methods. Additionally, the ACCC 
+expects that AusPayNet will work with APCS Members to avoid any disruption to the 
+Cheques Transition Plan via early exits from the APCS. 
+4.50. The ACCC expects that AusPayNet will engage with a broad cross-section of end users 
+of the cheques system as part of achieving the objective of a smooth transition from 
+cheques to other forms of payment. Additionally, the ACCC expects that AusPayNet 
+will work with APCS Members to avoid any disruption to the Plan via early exits from 
+APCS through settling on exit conditions that must be met for a bank to cease 
+chequing services, as set out in Treasury’s Cheques Transition Plan.24 
+4.51.  The ACCC considers that Treasury’s ongoing involvement in the Steering Committee 
+and working groups will increase the likelihood that the transition’s objectives, and 
+associated public benefits, can be achieved. This includes through effective 
+consultation with consumers, particularly vulnerable consumers, and by allocating 
+resources to the development of robust alternative payment methods and support 
+methods for vulnerable consumers. 
+ 
+Public detriments 
+4.52. The Act does not define what constitutes a public detriment. The ACCC adopts a 
+broad approach. This is consistent with the Tribunal which has defined it as: 
+ 
+24 Treasury, Cheques Transition Plan: winding down Australia’s cheques system (November 2024), p.4-5. 
+
+
+ 
+15 
+…any impairment to the community generally, any harm or damage to the aims 
+pursued by the society including as one of its principal elements the achievement of 
+the goal of economic efficiency.25 
+4.53. AusPayNet submits that it is unlikely any material public detriments will arise from the 
+Proposed Conduct.  
+4.54. The ACCC assesses the likely public benefits and detriments from the Proposed 
+Conduct for which authorisation is sought. The ACCC has not considered public 
+benefits and detriments arising from the ending of the cheque system as a whole, as 
+the ACCC considers this will occur with or without the Proposed Conduct.  
+4.55. The ACCC has considered the following public detriment: 
+• 
+effects on competition from coordination and information sharing. 
+Effects on competition from coordination and information sharing 
+4.56. The ACCC considers that the potential for public detriment may arise from sharing 
+commercially sensitive information with competitors and third parties. The risk of 
+negative competition effects may also arise from the coordination of agreements 
+between AusPayNet, participating APCS members and third parties (including other 
+industry participants). 
+4.57. AusPayNet submits that the potential loss of competition is not concerning as 
+cheques only represent a small number of payments and are not a material area of 
+competition. The Proposed Conduct is stated to have no impact on participants’ 
+incentive to compete in other material areas. 
+4.58. AusPayNet also submits that the Proposed Conduct is confined in the sense that it: 
+• 
+is limited to what is required to give effect to Treasury’s Strategic Plan; 
+• 
+will not permit the sharing of information for purposes other than in relation to the 
+development and implementation of an industry plan for a smooth transition 
+away from cheques, and 
+• 
+does not involve financial institutions and their representatives entering into or 
+giving effect to contracts, arrangements or understandings regarding non-cheque 
+services or outside the scope of the Proposed Conduct. 
+4.59. The Commonwealth Bank of Australia also submits that the issuing and processing of 
+cheques is a non-material area of competition, and that authorisation would be limited 
+to what is reasonably necessary for a smooth transition away from cheques. 
+4.60. The ACCC accepts that cheques are a form of payment that lie within a much broader 
+market of payment options available to businesses and consumers, including cash, 
+electronic fund transfers, debit and credit cards, BPAY, PayPal and other forms of 
+electronic payment. The ACCC acknowledges that discussions during the transition 
+may involve collaborative discussions regarding the uptake and development of 
+ 
+25  
+Re 7-Eleven Stores Pty Limited (1994) ATPR 41-357 at 42,683. 
+
+
+ 
+16 
+alternative payment methods and accepts that this is necessary to facilitate a smooth 
+transition process and mitigate the impacts on vulnerable consumers. 
+4.61. The ACCC understands that the information sharing opportunities and agreements 
+within the Proposed Conduct are narrow and limited to what is necessary to carry out 
+the Government’s proposal to wind down the cheques system. However, due to the 
+range of stakeholders and the composition of the working groups which include 
+representatives of APCS Members responsible for a majority of the remaining cheques 
+volumes, the ACCC contemplated the need for a condition that implements a 
+competition protocol for APCS Members to comply with. 
+4.62. In its response to the draft determination, AusPayNet submits that the activities of 
+APCS are already subject to a compliance with a competition protocol.26 That protocol 
+has been provided to the ACCC and is available on the ACCC’s website. 
+4.63. AusPayNet submits that it has maintained a strong track record of imposing strict 
+competition law risk management practices on its committees and working groups. In 
+the case of the cheques project, these practices include: 
+(a) the Steering Committee and the various associated working groups are already 
+required to comply with Terms of References that include competition protocols. 
+These protocols will be updated after the ACCC Final Determination is made; 
+(b) members are reminded of the protocol and the scope of permissible discussions at 
+the start of each meeting; 
+(c) members are also educated on any material changes to the protocol before any 
+such changes come into effect; 
+(d) agendas and papers are reviewed in advance of any meeting to ensure the scope of 
+discussions is appropriately delineated (in compliance with the protocol and the scope 
+of the Proposed Conduct); and 
+(e) a competition lawyer is available to support project meetings on an as needed basis. 
+4.64. The ACCC considers that with these measures in place it is unnecessary to impose 
+any condition on AusPayNet and APCS Members in relation to a competition protocol. 
+4.65. The ACCC also considers that Treasury’s involvement across the Steering Committee 
+and working groups is likely to limit negative competition effects and ensure healthy 
+collaboration between financial institutions for the benefit of the end user.  
+ACCC conclusion on public detriment 
+4.66. The ACCC considers that the Proposed Conduct is unlikely to result in public 
+detriments in the form of effects on competition from coordination and information 
+sharing on the broader market for payment options.  
+ 
+26 Applicant response Draft Determination dated 23 May 2025, available on the public register. 
+
+
+ 
+17 
+Balance of public benefit and detriment  
+4.67. For the reasons outlined in this determination and subject to the condition below, the 
+ACCC is satisfied that the Proposed Conduct is likely to result in a public benefit. and 
+that this public benefit would outweigh any likely detriment to the public from the 
+Proposed Conduct, noting that the ACCC considers that no public detriment is likely to 
+result in this matter.  
+Length of authorisation 
+4.68. The Act allows the ACCC to grant authorisation for a limited period of time.27 This 
+enables the ACCC to be in a position to be satisfied that the likely public benefits will 
+outweigh the detriment for the period of authorisation. It also enables the ACCC to 
+review the authorisation, and the public benefits and detriments that have resulted, 
+after an appropriate period. 
+4.69. In this instance, AusPayNet seeks authorisation until 31 December 2030.  
+4.70. The ACCC considers that the time period sought in the current application is 
+appropriate, as it allows the Proposed Conduct to cover the dates to cease issuance 
+and acceptance of cheques. 
+4.71. While the ACCC notes that the authorisation extends 1 year beyond the planned cease 
+acceptance date, the ACCC considers the period necessary to accommodate any 
+delays and ensure that the industry has sufficient time to completely phase out 
+cheques as a payment method. 
+5.  Determination 
+The application 
+5.1. On 27 November 2024, Australian Payments Network Limited lodged application 
+AA1000689 with the ACCC, seeking authorisation under subsection 88(1) of the Act. 
+The application is lodged by the Applicant on behalf of itself and members of the 
+APCS. 
+5.2. The Applicant seeks authorisation to:  
+ 
+27  
+Subsection 91(1) of the Act. 
+
+
+ 
+18 
+(a) make and give effect to agreements between each other and/or with third parties 
+(including the RBA and Government and industry participants) that are necessary 
+to carry out the Government’s proposal to wind down the cheques system, and  
+(b) engage in discussions and exchange information that is for the purposes of, and 
+reasonably necessary for, facilitating the Government’s proposal to wind down the 
+cheques system.  
+5.3. Details of the activities required to meet these objectives are set out below:  
+(a) making and giving effect to agreements comprising provisions with respect to a 
+governance framework to manage the wind down of cheques 
+(i) key milestones for the delivery of the wind down of the cheques system, 
+namely: 
+(A) the date by which financial institutions will cease issuing all cheques 
+(‘cease by date’), being 30 June 2028 
+(B) the date on which financial institutions will stop accepting cheques (‘cease 
+on date’), being 30 September 2029 
+(C) the date(s) by which financial institutions will reduce services and/or exit 
+the APCS Framework 
+(ii) notice and other requirements that financial institutions will need to meet to 
+give effect to the dates in paragraph (a)(i)(A) to (i)(C) above 
+(iii) sponsorship or representative arrangements between Tier 1 APCS members 
+and one or more Tier 2 APCS Members (if APCS Members are unable to reach 
+agreement on a bilateral basis) 
+(iv) the continued supply of products and services that financial institutions need 
+to be able to supply cheque services to end users during the transition period 
+(between starting and completing the wind down of cheques). This will 
+potentially include negotiating with the suppliers of these products and 
+services in relation to terms and costs of supply 
+(v) any alternative arrangements that may be required to process bank cheques 
+that remain unpresented on the agreed ‘cease on’ date 
+(vi) the migration of specific cheque ‘use cases’ to alternative processes, and 
+(vii) the development of industry communication assets for end users, and 
+(b) sharing information with each other (and potentially with third parties, e.g. 
+suppliers) to monitor progress, report issues and discuss and develop solutions to 
+issues for the sole purpose of facilitating the wind down of cheques and the 
+activities in paragraph (a) above, 
+(together, the Proposed Conduct). 
+The authorisation test  
+5.4. Under subsections 90(7) and 90(8) of the Act, the ACCC must not make a 
+determination granting an authorisation unless it is satisfied in all the circumstances 
+that the Proposed Conduct would result, or be likely to result, in a benefit to the public 
+
+
+ 
+19 
+and the benefit would outweigh the detriment to the public that would result, or be 
+likely to result, from the Proposed Conduct.  
+5.5. For the reasons outlined in this determination and with the condition below, the ACCC 
+is satisfied, in all the circumstances, that the Proposed Conduct would be likely to 
+result in a benefit to the public. and the benefit to the public would outweigh the 
+detriment to the public that would result or be likely to result from the Proposed 
+Conduct, including any lessening of competition.  
+5.6. Accordingly, with the condition, the ACCC has decided to grant authorisation. 
+Conduct which the ACCC authorises  
+5.7. The ACCC grants conditional authorisation AA1000689 to: 
+(a) make and give effect to agreements between each other and/or with third parties 
+(including the RBA and Government and industry participants) that are necessary 
+to carry out the Government’s proposal to wind down the cheques system, and  
+(b) engage in discussions and exchange information that is for the purposes of, and 
+reasonably necessary for, facilitating the Government’s proposal to wind down the 
+cheques system.  
+5.8. Details of the activities required to meet these objectives are set out below: 
+(a) making and giving effect to agreements comprising provisions with respect to 
+a governance framework to manage the wind down of cheques 
+(i) key milestones for the delivery of the wind down of the cheques system, 
+namely: 
+(A) the date by which financial institutions will cease issuing all cheques 
+(‘cease by date’), being 30 June 2028 
+(B) the date on which financial institutions will stop accepting cheques 
+(‘cease on date’), being 30 September 2029 
+(C) the date(s) by which financial institutions will reduce services and/or 
+exit the APCS Framework 
+(ii) notice and other requirements that financial institutions will need to meet 
+to give effect to the dates in paragraph (a)(i)(A) to (i)(C) above 
+(iii) sponsorship or representative arrangements between Tier 1 APCS 
+members and one or more Tier 2 APCS Members (if APCS Members are 
+unable to reach agreement on a bilateral basis) 
+(iv) the continued supply of products and services that financial institutions 
+need to be able to supply cheque services to end users during the 
+transition period (between starting and completing the wind down of 
+cheques). This will potentially include negotiating with the suppliers of 
+these products and services in relation to terms and costs of supply 
+(v) any alternative arrangements that may be required to process bank 
+cheques that remain unpresented on the agreed ‘cease on’ date 
+(vi) the migration of specific cheque ‘use cases’ to alternative processes, and 
+
+
+ 
+20 
+(vii) the development of industry communication assets for end users, and 
+(b) sharing information with each other (and potentially with third parties, e.g. 
+suppliers) to monitor progress, report issues and discuss and develop 
+solutions to issues for the sole purpose of facilitating the wind down of 
+cheques and the activities in paragraph (a) above. 
+5.9. The ACCC may specify conditions in an authorisation. The legal protection provided by 
+the authorisation does not apply if any conditions are not complied with.28 
+5.10. The ACCC grants authorisation AA1000689 with the following condition: 
+• 
+Treasury is a permanent member of the Steering Committee, Cheques Transition 
+Plan Working Group and Cheques Communications Working Group. 
+5.11. The ACCC grants authorisation with a condition to AusPayNet and members of the 
+Australian Paper Clearing System. 
+5.12. The ACCC grants authorisation with a condition in relation to Division 1 of Part IV of 
+the Act, and section 45 of the Act.  
+5.13. The ACCC grants authorisation AA1000689 with a condition until 31 December 2030. 
+6. Date authorisation comes 
+into effect 
+6.1. This determination is made on 2 July 2025. If there is no application to the Australian 
+Competition Tribunal for a review of the determination, the determination will come 
+into effect on 24 July 2025.  
+ 
+ 
+28  
+Subsection 88(3) of the Act. 

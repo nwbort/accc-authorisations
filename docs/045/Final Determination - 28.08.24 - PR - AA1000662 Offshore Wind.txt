@@ -1,0 +1,1004 @@
+ 
+ 
+ 
+ 
+ 
+ 
+Determination  
+ 
+Application for authorisation lodged by Department of Climate 
+Change, Energy, the Environment and Water  
+ 
+in respect of industry collaboration to resolve overlapping feasibility 
+licence applications in declared offshore renewable energy generation 
+areas 
+ 
+ 
+Authorisation number: AA1000662 
+ 
+Date: 28 August 2024 
+  Commissioners:   
+Carver 
+ 
+ 
+ 
+ 
+ 
+ 
+Williams 
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+ 
+ 
+ 
+1 
+ 
+Summary 
+1. The application for authorisation  
+1.1. On 15 March 2024 the Department of Climate Change, Energy, the Environment and 
+Water (DCCEEW) lodged application for authorisation AA1000662 with the Australian 
+Competition and Consumer Commission (ACCC). DCCEEW’s application relates to the 
+granting of feasibility licences in declared offshore electricity generation areas under 
+the Offshore Electricity Infrastructure Act 2021 (Cth) (the OEI Act) and the Offshore 
+Electricity Infrastructure Regulations 2022 (Cth) (the OEI Regulations). 
+1.2. In general terms, authorisation was sought to allow industry participants, in response 
+to an invitation by the Offshore Infrastructure Registrar (the Registrar), to collaborate 
+for the purpose of revising and resubmitting applications for feasibility licences under 
+the OEI Act to remove overlapping geographic areas from their respective applications. 
+Authorisation was sought for a period of 3 years from the date the application was 
+received by the ACCC – that is, until 15 March 2027.1  
+1.3. Authorisation was sought on behalf of DCCEEW, the Registrar and parties applying for 
+feasibility licences for offshore electricity infrastructure. Specifically, authorisation 
+was sought to extend to: 
+a) the Department, or any future Department of State of the Commonwealth with 
+responsibility for administering the OEI Act 
+b) the Registrar 
+c) the Department of State of the Commonwealth of which the Registrar is an SES 
+employee (currently the Department of Industry, Science and Resources) 
+ 
+1  
+DCCEEW application for authorisation AA1000662, 15 March 2024, p 7.  
+The ACCC has decided to grant authorisation to enable certain industry participants, in 
+response to an invitation by the Offshore Infrastructure Registrar (the Registrar), to 
+collaborate for the purpose of revising and resubmitting applications for feasibility 
+licences in declared offshore wind areas under the Offshore Electricity Infrastructure Act 
+2021 (Cth) and the Offshore Electricity Infrastructure Regulations 2022 (Cth) for the 
+purpose of removing overlapping geographic areas from their respective applications.   
+The ACCC has decided to grant authorisation until 15 March 2027.  
+The ACCC considers that the conduct is likely to result in public benefits in the form of 
+an increased number of feasibility licences granted for offshore renewable energy 
+projects. In turn, this is likely to ultimately lead to increased competition in the supply of 
+offshore renewable energy in Australia. The ACCC also considers the conduct is likely to 
+result in public benefits from increased efficiency and avoidance of delays in completing 
+feasibility licence application rounds, and from environmental benefits from a greater 
+proportion of electricity generation coming from renewable sources. The ACCC 
+considers that the public detriment resulting from the conduct, if any, is likely to be 
+minimal, and the public benefit would outweigh any likely detriment to the public. 
+
+
+ 
+ 
+ 
+2 
+ 
+(together, the Government Parties), to the extent the Government Parties may be 
+directly or indirectly involved in any conduct the subject of the authorisation, and  
+d) eligible bodies corporate under the OEI Act and OEI Regulations who have:  
+i. 
+made an application for a feasibility licence which has been determined by 
+the Minister for Climate Change and Energy (the Minister) to form part of 
+an overlapping application group under section 11 of the OEI Regulations 
+and  
+ii. 
+been invited by the Registrar to revise and resubmit their applications to 
+remove the overlap under section 12 of the OEI Regulations 
+(the Feasibility Licence Applicant Parties).  
+Together, the Government Parties and the Feasibility Licence Applicant Parties are 
+referred to as the Parties. 
+1.4. This application for authorisation was made under subsection 88(1) of the 
+Competition and Consumer Act 2010 (Cth) (the Act). If granted, an authorisation 
+provides the relevant parties with protection from legal action under the specified 
+provisions in Part IV of the Act in respect of the specified conduct. The ACCC has a 
+discretion to grant authorisation, but must not do so unless it is satisfied in all the 
+circumstances that the conduct would result, or be likely to result, in a benefit to the 
+public and that benefit would outweigh the detriment to the public that would result, or 
+be likely to result, from the conduct (ss 90(7) and 90(8) of the Act (the authorisation 
+test)). 
+1.5. At the time of lodging the application, DCCEEW also requested interim authorisation of 
+the proposed conduct for 2 areas that had been declared as suitable for offshore 
+renewable energy infrastructure in Gippsland and the Hunter.  
+1.6. On 20 March 2024, interim authorisation was granted under subsection 91(2) of the 
+Act.2 Interim authorisation was limited to the: 
+a) area declared in the Offshore Electricity Infrastructure (Declared Area OEI01-2022) 
+Declaration 2022 (Gippsland declared area) and  
+b) area declared in the Offshore Electricity Infrastructure (Declared Area OEI01-2023) 
+Declaration 2023 (Hunter declared area). 
+1.7. Interim authorisation will remain in place until the date the ACCC’s final determination 
+comes into effect or until the ACCC decides to revoke interim authorisation.  
+2. Background 
+2.1. The OEI Act provides that the construction, installation and operation of offshore 
+electricity generation and transmission infrastructure may only be carried out by 
+persons who hold a licence, granted in accordance with the OEI Act and under the 
+licensing scheme prescribed by the OEI Regulations.  
+2.2. The OEI Act provides for 4 types of licences in relation to a range of activities and 
+developments:  
+ 
+2  
+See ACCC Interim Authorisation Decision of 20 March 2024.  
+
+
+ 
+ 
+ 
+3 
+ 
+a) Feasibility licences, the purpose of which is to allow a licence holder to assess the 
+feasibility of a proposed offshore infrastructure project (to be undertaken pursuant 
+to a commercial licence, but not a research and demonstration or transmission and 
+infrastructure licence), which may include undertaking exploratory and scoping 
+work 
+b) Commercial licences, the purpose of which is to allow the licence holder to carry 
+out an offshore infrastructure project to exploit renewable energy resources – this 
+may include large scale offshore renewable energy infrastructure (for example, an 
+offshore wind farm with fixed or floating wind turbines)  
+c) Research and demonstration licences, for the purpose of undertaking research 
+relating to feasibility or capabilities of a technology, system or process, research 
+relating to exploitation or exploration for renewable energy resources, or to 
+demonstrate the capabilities of a technology, system or process, and  
+d) Transmission and infrastructure licences for the purpose of storing, transmitting or 
+conveying electricity or a renewable energy product, or assessing the feasibility of 
+doing so in or through a licence area. 
+2.3. DCCEEW’s application for authorisation relates to feasibility licenses only.  
+2.4. The process to build offshore renewable energy infrastructure, such as offshore wind 
+farms, takes several years. Once a proposed area is identified, the Minister seeks 
+public feedback and submissions. Following consultation, proposed areas can be 
+refined – namely, the final declared area can be reduced, but not increased. The 
+Minister may declare an area if they are satisfied that the area is suitable for offshore 
+renewable energy infrastructure. If an area is declared by the Minister, developers can 
+apply for a feasibility licence to advance investigations to inform an individual project 
+proposal within that area.   
+2.5. There are 6 areas identified3 for offshore wind development in Australian 
+Commonwealth waters. Once the Minister has declared an area, an invitation to submit 
+feasibility licence applications is issued.4 Feasibility licence applications were 
+accepted for proposed projects within the Gippsland and Hunter declared areas in 
+2023.5  
+2.6. The Registrar leads the assessment of all applications against criteria set out in the  
+OEI Regulations and makes recommendations to the Minister. Under feasibility licence 
+application processes, applicants submit proposed licence areas (defined by 
+coordinates), which might unintentionally overlap. Applications for feasibility licences 
+‘overlap’ if they cover wholly or partly the same geographic area. Licences cannot be 
+granted to overlapping applications, as a final feasibility licence area must be 
+exclusive from other areas.6 
+2.7. Where the licence area proposed in one feasibility licence application overlaps with the 
+proposed licence area in another, the OEI Regulations set out a process for those 
+ 
+3  
+Being the declared areas of Gippsland, Vic; Hunter, NSW; and the recently declared areas of Southern Ocean region, Vic 
+and SA and Illawarra, NSW; and the 2 identified priority areas of Bass Straight, Tas; and the Indian Ocean off Bunbury, 
+Western Australia. 
+4  
+‘Guideline: Offshore Electricity Infrastructure Licence Administration – Feasibility Licences, In relation to the Offshore 
+Electricity Infrastructure Act 2021’ Version 2, August 2023 at [4.2.1].   
+5  
+In respect of the Gippsland declared area, feasibility licence applications were open from 23 January to 27 April 2023. 
+In respect of the Hunter declared area, feasibility licence applications were open from 8 August 2023 to 14 November 
+2023.   
+6  
+Section 33(4)(b) of the OEI Act.   
+
+
+ 
+ 
+ 
+4 
+ 
+businesses to share information and reach agreements to resolve overlaps in the first 
+instance, then revising and resubmitting their applications. 
+Overview of identified areas for offshore wind farms  
+2.8. Of the 6 identified areas in Australia for offshore wind development, 4 have been 
+declared. The Minister declared an area off Gippsland, Victoria, as suitable for offshore 
+renewable energy infrastructure, on 19 December 2022.7 The declared area off 
+Gippsland covers approximately 15,000km2. It is offshore of Lakes Entrance in the 
+east, to south of Wilsons Promontory in the west.8 DCCEEW advises that the Gippsland 
+declared area could theoretically support 21 feasibility licences if each licence area 
+was 700km2.9 
+Figure 1: location of Gippsland declared area10  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+2.9. The feasibility licence application process for the Gippsland declared area received 37 
+applications, with all but one overlapping at least one other application area.11 To date, 
+the Australian Government has granted 12 feasibility licences for offshore wind 
+projects in the Gippsland declared area:12 
+• 
+High Sea Wind Pty Ltd 
+• 
+Gippsland Skies Pty Ltd 
+• 
+Blue Mackerel North Pty Ltd 
+• 
+Kut-Wut Brataualung Pty Ltd 
+ 
+7  
+Offshore Electricity Infrastructure (Declared Area OEI-01-2022) Declaration 2022. 
+8  
+‘Gippsland, Victoria declared offshore wind area’, the Department of Climate Change, Energy, the Environment and 
+Water: https://www.dcceew.gov.au/energy/renewable/offshore-wind/areas/gippsland.  
+9  
+DCCEEW response to ACCC information request, 29 April 2024, p 7. 
+10  
+DCCEEW response to ACCC information request, 29 April 2024, p 7. 
+11  
+DCCEEW response to ACCC information request, 29 April 2024, p 3. 
+12  
+‘Gippsland, Victoria declared offshore wind area’, the Department of Climate Change, Energy, the Environment and 
+Water: https://www.dcceew.gov.au/energy/renewable/offshore-wind/areas/gippsland.  
+
+
+ 
+ 
+ 
+5 
+ 
+• 
+Ørsted Offshore Australia 1 Pty Ltd (Gippsland 01) 
+• 
+Star of the South Wind Farm Pty Ltd (SOTS) 
+• 
+Iberdrola Australia OW 2 Pty Ltd (Aurora Green) 
+• 
+Greater Gippsland 2 OWP Project Pty Ltd (Gippsland Dawn) 
+• 
+Navigator North Project Pty Ltd 
+• 
+Ørsted Offshore Australia 1 Pty Ltd (Gippsland 02)  
+• 
+Kent Offshore Wind Pty Ltd, and 
+• 
+Great Eastern Offshore Wind Farm Project Co Pty Ltd.  
+2.10. The Minister declared an area in the Pacific Ocean off the Hunter, New South Wales, 
+as suitable for offshore renewable energy infrastructure, including offshore wind, on 
+12 July 2023.13 The Hunter declared area covers 1,854km2 and extends from offshore 
+of Norah Head in the south, to Port Stephens in the north.14 DCCEEW advises that the 
+Hunter declared area could theoretically support 2 feasibility licence applications if 
+each licence area was 700km2.15 
+Figure 2: location of Hunter declared area16 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+13  
+Offshore Electricity Infrastructure (Declared Area OEI-01-2023) Declaration 2023. 
+14  
+‘Hunter, NSW declared offshore wind area’, the Department of Climate Change, Energy, the Environment and Water: 
+https://www.dcceew.gov.au/energy/renewable/offshore-wind/areas/hunter.  
+15  
+DCCEEW response to ACCC information request, 29 April 2024, p 7.  
+16  
+DCCEEW response to ACCC information request, 29 April 2024, p 8. 
+
+
+ 
+ 
+ 
+6 
+ 
+2.11. The feasibility licence application process for the Hunter declared area received 8 
+applications with one company, Novocastrian Wind Pty Ltd, being progressed through 
+assessment to the next stage of the licensing process.17 
+2.12. The Minister declared an area in the Southern Ocean off Victoria as suitable for 
+offshore renewable energy infrastructure, including offshore wind, on 6 March 2024.18 
+The declared area in the Southern Ocean off Victoria covers 1,030km2 and is offshore 
+from Warrnambool and Port Fairy, Western Victoria.19 DCCEEW advises that this area 
+could theoretically support 1 feasibility licence if the licence area was 700 km2 and it is 
+currently open for feasibility licence applications.20 
+Figure 3: location of Southern Ocean declared area21 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+2.13. The Minister declared an area in the Pacific Ocean off the Illawarra, New South Wales, 
+as suitable for offshore renewable energy infrastructure, including offshore wind, on 
+15 June 2024.22 The declared area in the Pacific Ocean off the Illawarra covers 
+1,022km2 and is at least 20km offshore from Wombarra to Kiama in New South 
+Wales.23  
+ 
+17  
+‘Hunter, NSW declared offshore wind area’, the Department of Climate Change, Energy, the Environment and Water: 
+https://www.dcceew.gov.au/energy/renewable/offshore-wind/areas/hunter.  
+18  
+Offshore Electricity Infrastructure (Declared Area OEI-01-2024) Declaration 2024. 
+19  
+‘Southern Ocean region off Victoria, declared offshore wind area’, the Department of Climate Change, Energy, the 
+Environment and Water: https://www.dcceew.gov.au/energy/renewable/offshore-wind/areas/southern-ocean-region.  
+20  
+DCCEEW response to ACCC information request, 29 April 2024, p 8; ‘Southern Ocean region off Victoria, declared 
+offshore wind area’, the Department of Climate Change, Energy, the Environment and Water: 
+https://www.dcceew.gov.au/energy/renewable/offshore-wind/areas/southern-ocean-region. 
+21  
+DCCEEW response to ACCC information request, 29 April 2024, p 8. 
+22  
+Offshore Electricity Infrastructure (Declared Area OEI-02-2024) Declaration 2024. 
+23  
+‘Illawarra, NSW declared offshore wind area’, the Department of Climate Change, Energy, the Environment and Water: 
+https://www.dcceew.gov.au/energy/renewable/offshore-wind/areas/illawarra.  
+
+
+ 
+ 
+ 
+7 
+ 
+Figure 4: location of Illawarra declared area24 
+ 
+ 
+2.14. The Illawarra declared area was open for feasibility licence applications from 17 June 
+2024 to 15 August 2024.25 
+2.15. The following 2 identified areas are still being considered for suitability for offshore 
+wind infrastructure: 
+• 
+Bass Straight proposed offshore area (Tasmania) – the proposed area covers 
+10,136 km2 and extends offshore of Bridport in the east to Burnie in the west. It 
+could theoretically support 14 feasibility licences if each licence area was 
+700 km2.26  
+• 
+Bunbury proposed offshore area (Western Australia) – the proposed area covers 
+7,674 km2 and extends offshore from Dawesville in the north and Cape 
+Naturaliste in the south. It could theoretically support 10 feasibility licences if 
+each area was 700 km2.27  
+Stages in the feasibility licence application process 
+2.16. Pursuant to the OEI Regulations, the Minister may invite eligible persons to apply for a 
+feasibility licence. Applications must meet the merit criteria set out in section 34 of the 
+OEI Act and expanded upon in regulation 26 of the OEI Regulations. 
+2.17. Where applications for feasibility licences wholly or partly overlap, the Minister will 
+consider the relative merits of those applications and grant the feasibility licence to 
+the applicant with the application of highest merit. 
+ 
+24  
+‘Illawarra, NSW declared offshore wind area’, the Department of Climate Change, Energy, the Environment and Water: 
+https://www.dcceew.gov.au/energy/renewable/offshore-wind/areas/illawarra.  
+25  
+‘Illawarra, NSW declared offshore wind area’, the Department of Climate Change, Energy, the Environment and Water: 
+https://www.dcceew.gov.au/energy/renewable/offshore-wind/areas/illawarra. 
+26  
+DCCEEW response to ACCC information request, 29 April 2024, p 9. 
+27  
+DCCEEW response to ACCC information request, 29 April 2024, p 10. 
+
+
+ 
+ 
+ 
+8 
+ 
+2.18. Where a licence area proposed in one feasibility licence application overlaps with the 
+licence area proposed in another feasibility licence application of equal merit, 
+regulations 11 to 13 of the OEI Regulations set out a process for feasibility licence 
+applicants to resolve overlaps by revising and resubmitting their applications, at the 
+invitation of the Registrar. 
+2.19. In particular, regulation 11 of the OEI Regulations provides that the Minister may 
+determine that a group of 2 or more applications forms an ‘overlapping application 
+group’ if each application overlaps at least one other application in the group, the 
+licence area forms a continuous area, the Minister considers all of the applications in 
+the group to be of equal merit,28 and the Minister is satisfied that if not for the overlap, 
+a feasibility licence could be offered in relation to each of the applications. 
+2.20. Following the Minister’s decision to determine an overlapping application group, 
+regulation 12 of the OEI Regulations requires the Registrar to notify the applicants that 
+such a determination has been made, and invite the applicants to revise and resubmit 
+their applications to remove the overlap by a date specified by the Registrar in the 
+notice. DCCEEW advises that progression through the overlap resolution process is 
+projected to take 5 to 6 months, from the issuing of invitations by the Registrar to 
+revise and resubmit through to the granting of feasibility licences to applicants who 
+have successfully resolved overlaps. This timeframe allows a maximum of 30 days for 
+resubmissions to be made. 
+2.21. As well as the date for revised applications to be re-submitted, the notice must set out 
+the following information for each other applicant with an overlapping feasibility 
+licence application:29 
+• 
+the area or areas of overlap 
+• 
+the name of the other applicant(s), and 
+• 
+the kind of project that the other applicant(s) proposes to carry out.  
+2.22. The notice may also include such other information as the Registrar considers 
+reasonable about the overlapping applications, and about other applications that cover 
+areas adjacent to, or nearby the overlapping area.30   
+2.23. DCCEEW strongly encourages members of overlapping application groups to 
+collaborate with each other to resolve overlaps by revising and resubmitting their 
+applications.31  
+2.24. Revised and resubmitted applications must be made in accordance with regulation 13 
+of the OEI Regulations. Among other things, regulation 13 requires that the Registrar is 
+satisfied that a revised application is, so far as is reasonably possible, substantially 
+similar to the original application, and that it does not overlap any other application for 
+a feasibility licence made in response to the same invitation to apply. For the purpose 
+of being satisfied of these matters, the Registrar may consider the location, shape and 
+size of the licence areas proposed by the revised and original application, details of the 
+ 
+28  
+Regulation 11(3) of the OEI Regulations provides that in considering the merit of an application the Minister must have 
+regard to a number of factors, including the technical and financial capability that the applicant is likely to have to carry 
+out the proposed commercial offshore project, and the likely viability of the proposed commercial offshore 
+infrastructure project. 
+29  
+OEI Regulations, reg 12(3)(b). 
+30  
+OEI Regulations, reg 12(3)(c), (d). 
+31  
+Explanatory statement, OEI Regulations. 
+
+
+ 
+ 
+ 
+9 
+ 
+proposed commercial offshore infrastructure projects of the revised and original 
+application, and anything else that the Registrar considers relevant. 
+2.25. If any overlaps remain after the applicants have been given an opportunity to revise 
+and resubmit their applications, regulations 14 to 16 of the OEI Regulations set out a 
+process for inviting and dealing with ‘financial offers’. The Minister may determine that 
+a group of 2 or more applications forms a ‘financial offer group’. The Minister may 
+then, in writing, invite the applicants to submit financial offers in relation to their 
+applications. The Minister may only offer to grant a feasibility licence to the applicant 
+that has submitted the highest (or only) financial offer out of the group. 
+Rationale for the proposed conduct 
+2.26. DCCEEW advises that due to the high level of interest in limited declared areas, 
+overlapping feasibility applications are likely in every licence round.  
+2.27. DCCEEW submits that the proposed overlap resolution process for which authorisation 
+is sought will enable the Parties to facilitate a more efficient and effective process to 
+remove overlapping geographic areas within feasibility applications, in accordance 
+with the intention of the OEI Regulations.32 Through the overlap resolution process the 
+OEI Regulations seek ‘to maximise the number of [feasibility] licences being granted, 
+and through this increase potential future generation capacity and the level of 
+competition between parties to bring projects to market in a timely and cost-effective 
+manner.’33  
+3. The Proposed Conduct  
+3.1. The application for authorisation relates to industry participants, in response to an 
+invitation by the Registrar, collaborating for the purpose of revising and resubmitting 
+applications for feasibility licences under the OEI Act to remove an overlap (or 
+overlaps).  
+3.2. The proposed conduct for which authorisation was sought is set out in paragraphs 3.3 
+to 3.5 of this determination, and is together referred to as the Proposed Conduct.  
+3.3. Specifically, DCCEEW sought authorisation34 for the Feasibility Licence Applicant 
+Parties to: 
+a) communicate; and/or 
+b) propose agreements; and/or 
+c) enter into agreements; and/or  
+d) give effect to agreements, 
+with other Feasibility Licence Applicant Parties who have received an invitation from 
+the Registrar under regulation 12 of the OEI Regulations (as drafted at the date of the 
+application for authorisation) in respect of the same declared area (Proposed 
+Applicant Conduct), subject to the following limitations (the Limitations): 
+ 
+32  
+DCCEEW application for authorisation AA1000662, 15 March 2024, p 6. 
+33  
+DCCEEW application for authorisation AA1000662, 15 March 2024, p 9.  
+34  
+The Proposed Conduct described in paragraphs 3.3 - 3.5 of the determination is sourced from DCCEEW’s application 
+for authorisation AA1000662, 15 March 2024, pp 4 – 5. 
+
+
+ 
+ 
+ 
+10 
+ 
+a) authorisation was sought for the Proposed Applicant Conduct to be engaged in by 
+the relevant Feasibility Licence Applicant Parties for the sole purpose of enabling 
+those parties to revise the existing areas in their applications and resubmit their 
+applications under regulation 12 of the OEI Regulations in order to remove the 
+overlap without creating new overlaps; and 
+b) authorisation was sought for any communications between relevant Feasibility 
+Licence Applicant Parties in connection with their applications only to the extent 
+they involve the exchange of geographical information concerning the licence areas 
+(such as maps, coordinates, area size in km², distances between external 
+boundaries, geographical features) they have applied for or would propose to be the 
+subject of revised and resubmitted applications; and 
+c) authorisation was sought in relation to any agreements proposed, entered into or 
+given effect to between relevant Feasibility Licence Applicant Parties as part of the 
+Proposed Applicant Conduct only to the extent they are necessary to facilitate the 
+Proposed Applicant Conduct as subject to the Limitations identified above, and not 
+to the extent they involve the exchange or transfer of anything of monetary or 
+commercial value (save for, if applicable: (i) an obligation of confidence; (ii) 
+geographical information in accordance with the Limitations identified above; or (iii) 
+an agreement as to the revision of the geographic scope of an application to be 
+resubmitted for a feasibility licence). 
+3.4. DCCEEW sought authorisation, to the extent necessary, for the Government Parties to 
+facilitate the Proposed Applicant Conduct taking place subject to the Limitations, 
+including by: 
+a) providing the Feasibility Licence Applicant Parties with information necessary to 
+enable them to engage in the Proposed Applicant Conduct subject to the 
+Limitations (other than any information of a commercial kind that is not expressly 
+required to be disclosed in accordance with regulations 12 and 13 of the OEI 
+Regulations as at the date of this authorisation); and/or  
+b) encouraging Feasibility Licence Applicant Parties to engage in the Proposed 
+Applicant Conduct subject to the Limitations (the Proposed Facilitating Conduct). 
+3.5. DCCEEW did not seek authorisation for any meetings, collaboration, information 
+exchange, or other discussions or agreements between the Parties that go beyond the 
+intention of the overlap resolution provisions described in regulations 11 to 13 of the 
+OEI Regulations, and the Registrar’s invitation to revise and submit applications under 
+regulation 12 of the OEI Regulations. 
+4. Consultation 
+4.1. The ACCC invited submissions from a range of potentially interested parties including 
+potential renewable energy suppliers, relevant industry associations, energy consumer 
+groups, state and federal government, and relevant regulatory bodies.   
+4.2. The ACCC received one submission from an interested party, Greater Gippsland 2 OWP 
+Project Pty Ltd (BlueFoat Energy). BlueFloat Energy supports authorisation of the 
+Proposed Conduct.  
+4.3. On 4 July 2024 the ACCC issued a draft determination proposing to grant authorisation 
+until 15 March 2027. The ACCC received no submissions following the draft 
+determination and a pre-decision conference was not requested. 
+
+
+ 
+ 
+ 
+11 
+ 
+4.4. Public submissions from DCCEEW and interested parties are available on the public 
+register for this matter.  
+5. ACCC assessment  
+5.1. DCCEEW has sought authorisation for Proposed Conduct in relation to Division 1 of 
+Part IV of the Act (cartel conduct), section 45 of the Act (contracts, arrangements or 
+understandings that restrict dealings or affect competition), section 46 of the Act 
+(misuse of market power), and section 47 of the Act (exclusive dealing).  
+5.2. Consistent with subsections 90(7) and 90(8) of the Act, the ACCC must not make a 
+determination granting authorisation unless it is satisfied, in all the circumstances, 
+that the conduct would result or be likely to result in a benefit to the public, and that 
+benefit would outweigh the detriment to the public that would result, or be likely to 
+result, from the conduct. 
+Relevant areas of competition 
+5.3. To assess the likely effect of the Proposed Conduct, the ACCC identifies the relevant 
+areas of competition likely to be impacted.   
+5.4. The ACCC considers that the primary areas of competition impacted by the Proposed 
+Conduct are the acquisition of feasibility licences by renewable energy businesses in 
+declared offshore areas within Australian waters.  
+5.5. DCCEEW submits that the offshore wind industry in Australia is in its infancy. However, 
+since the commencement of the OEI Act in 2021, DCCEEW advises that many 
+developers have shown an interest in establishing offshore wind infrastructure in 
+Australia – for example, 37 feasibility licence applications were received in the 
+Gippsland declared area, and 8 feasibility licence applications were received in the 
+Hunter declared area.35  
+5.6. The ACCC considers the Proposed Conduct is also likely to have flow-on effects in the 
+construction of offshore wind farm infrastructure and the commercial supply of 
+renewable energy from declared offshore areas.  
+Future with and without the Proposed Conduct 
+5.7. In applying the authorisation test, the ACCC compares the likely future with the 
+Proposed Conduct that is the subject of the authorisation to the likely future in which 
+the Proposed Conduct does not occur.  
+5.8. Without the Proposed Conduct, DCCEEW submits that the revision of overlapping 
+feasibility licence applications will lack the necessary precision, coordination, and 
+overall effectiveness, leading to a higher likelihood of further overlaps or failure to 
+resolve the original overlap. Where overlapping applications remain following a 
+revision process, the Minister may need to take the additional step to run a ‘financial 
+offer process’, which results in only one applicant (with the highest offer) being 
+granted a licence in an overlapping area. 
+5.9. The ACCC considers that without the Proposed Conduct, the Parties will not facilitate 
+information sharing or engage in collaborative processes to resolve overlapping 
+feasibility applications. This is likely to result in delays granting feasibility licences and 
+fewer feasibility licences ultimately being granted via the ‘financial offer process’. The 
+ 
+35  
+DCCEEW application for authorisation AA1000662, 15 March 2024, p 8.  
+
+
+ 
+ 
+ 
+12 
+ 
+financial offer process is also likely to result in less efficient feasibility application 
+processes by adding additional steps.  
+5.10. This contrasts to the likely future with the Proposed Conduct, which facilitates 
+collaboration between Feasibility Licence Applicant Parties for the purpose of 
+resolving overlapping geographic areas only within feasibility licence applications, 
+thereby avoiding the ‘financial offer process’. Therefore, the ACCC considers resolving 
+overlapping feasibility licence applications under the Proposed Conduct is likely to 
+result in more feasibility licences being granted, reduced costs and avoiding delays in 
+approvals processes.  
+Public benefits 
+5.11. The Act does not define what constitutes a public benefit. The ACCC adopts a broad 
+approach. This is consistent with the Australian Competition Tribunal (the Tribunal) 
+which has stated that in considering public benefits:  
+…we would not wish to rule out of consideration any argument coming within the 
+widest possible conception of public benefit. This we see as anything of value to the 
+community generally, any contribution to the aims pursued by the society including 
+as one of its principal elements … the achievement of the economic goals of 
+efficiency and progress.36 
+5.12. The ACCC has considered the following public benefits:  
+•     greater number of feasibility licences granted for offshore renewable energy 
+projects  
+• 
+increased efficiency of the feasibility application process and avoidance of 
+delays  
+• 
+environmental benefits. 
+Greater number of feasibility licences granted  
+5.13. DCCEEW submits that the Proposed Conduct is likely to result in more feasibility 
+licences being granted. If overlaps can be resolved prior to the financial offer process 
+(where only one applicant will receive a licence, as opposed to all applicants receiving 
+a licence), a larger number of feasibility licences will be granted. In turn, DCCEEW 
+submits this will ultimately maximise the potential number of commercial licences and 
+offshore renewable energy infrastructure projects, where parties will compete to offer 
+energy services to consumers. Greater competition in the commercial phases of these 
+renewable energy projects would, all things equal:  
+…encourage lower electricity prices, greater reliability, innovation, and would 
+contribute to Australia’s emissions reduction targets to a larger extent.37 
+5.14. The ACCC considers the Proposed Conduct is likely to result in a public benefit from 
+having more feasibility licences granted in declared offshore wind areas than would 
+otherwise occur. In turn, this is likely to ultimately result in more applications for 
+commercial licenses that could result in public benefits from increased competition in 
+the supply of offshore renewable energy in Australia. 
+ 
+36  
+Re Queensland Co-operative Milling Association Ltd (1976) ATPR 40-012 at 17,242; cited with approval in Re 7-Eleven 
+Stores Pty Limited (1994) ATPR 41-357 at 42,677. 
+37  
+DCCEEW application for authorisation AA1000662, 15 March 2024, p 9. 
+
+
+ 
+ 
+ 
+13 
+ 
+Increased efficiency of application process and avoiding delays  
+5.15. DCCEEW submits that the Proposed Conduct is likely to result in a more timely 
+feasibility application process for declared offshore areas. DCCEEW advises that with 
+the Proposed Conduct, the overlap resolution process is projected to take 5 to 6 
+months, from the issuing of invitations by the Registrar to revise and resubmit to the 
+granting of feasibility licences to applicants that have successfully resolved overlaps. 
+This timeframe allows a maximum of 30 days for resubmissions to be lodged. 
+Conversely, DCCEEW advises that taking the additional step to run a ‘financial offer 
+process’ would delay the granting of feasibility licences by an additional 2 months, 
+including a further 30 days for applicants to submit financial offers.38 
+5.16. Further, DCCEEW submits that without the Proposed Conduct, there would likely be an 
+inefficient use of the declared offshore area, as the ‘financial offer process’ results in a 
+portion of the declared area not being covered by a feasibility licence. DCCEEW 
+advises that if there are remaining regions not covered by a feasibility licence in a 
+declared offshore area, it may be re-opened by the Minister for further feasibility 
+applications in the future. However, DCCEEW submits it is currently not clear whether 
+future re-invitations would be contemplated.39  
+5.17. BlueFloat Energy also considers that the Proposed Conduct is likely to result in more 
+efficient feasibility application processes.  
+5.18. The ACCC considers that the collaboration under the Proposed Conduct to facilitate 
+the resolution of overlapping geographic areas in feasibility licence applications is 
+likely to avoid delays in granting licences, and that this is a public benefit. To the extent 
+that the Proposed Conduct also avoids the Minister having to re-invite parties to lodge 
+feasibility licences for any remaining vacant regions in declared offshore areas, this 
+also is likely to result in a public benefit in the form of more efficient application 
+processes. 
+Environmental benefits  
+5.19. The ACCC considers that if, as anticipated in the preceding sections, the Proposed 
+Conduct results in: 
+• 
+a greater number of feasibility licences being granted and more applications 
+for commercial licences in declared offshore wind areas  
+• 
+increased efficiency in the feasibility licence application process 
+than would otherwise occur without the Proposed Conduct, this in turn is likely to also 
+result in significant environmental benefits from a greater proportion of electricity 
+generation coming from renewable sources being achieved efficiently in line with the 
+Australian Government’s Emissions Reduction Targets and Net Zero Plan.40 
+Public detriments 
+5.20. The Act does not define what constitutes a public detriment. The ACCC adopts a 
+broad approach. This is consistent with the Tribunal which has defined it as: 
+ 
+38  
+DCCEEW application for authorisation AA1000662, 15 March 2024, p 10. 
+39  
+DCCEEW application for authorisation AA1000662, 15 March 2024, p 11. 
+40  
+See https://www.dcceew.gov.au/climate-change/emissions-reduction/net-zero.  
+
+
+ 
+ 
+ 
+14 
+ 
+…any impairment to the community generally, any harm or damage to the aims 
+pursued by the society including as one of its principal elements the achievement of 
+the goal of economic efficiency.41 
+5.21. DCCEEW submits that the Proposed Conduct is unlikely to result in public detriment 
+because of:42 
+• 
+the limited nature of the Proposed Conduct, which prescribes collaboration 
+only for the purpose of resolving overlapping geographic areas within feasibility 
+license applications under the OEI Regulations 
+• 
+the limited class of persons that may engage in the Proposed Conduct 
+• 
+the fact that authorisation is not sought for information sharing or discussions 
+beyond what it necessary for the purpose of resolving geographic overlaps 
+• 
+clear standards for the revision and resubmission of overlapping feasibility 
+applications under regulation 13 of the OEI Regulations – namely, that revised 
+application are ‘substantially similar’ to the original application. 
+5.22. Regarding the meaning of ‘substantially similar’, DCCEEW advises that the Explanatory 
+Statement to the OEI Regulations states:43  
+The intention of section 12 is to give overlapping application group members the 
+opportunity to resolve their overlaps by revising their applications, the revisions 
+should be the minimum necessary to achieve this aim. Subsection 13(2) ensures 
+that overlapping application group members cannot submit revised applications 
+that unreasonably alter the design, size, location or other key details of their original 
+project. For example, a proposed 1 Gigawatt (GW) wind generation project with a 
+licence area of 500 km2 should remain substantially a 1 GW / 500 km2 project after 
+any application revisions, and any proposed relocation should be for the minimum 
+distance necessary to resolve any overlaps with other applications. Applicants 
+should not treat the revision process in section 12 as an opportunity to submit an 
+essentially new project proposal. 
+5.23. Further, DCCEEW submits that in assessing revised and resubmitted applications, the 
+Registrar will expect:44  
+a) the location of the licence area to comprise a portion of the area included in the 
+original application 
+b) the size of the revised application to reflect the area available to resolve any 
+overlap: 
+• 
+a revised application should not be larger than the original application  
+• 
+any reduction in the size of the revised application should: 
+▪ 
+reflect the available area - i.e. the size of a revised application should only 
+be reduced where there is insufficient suitable area for all applications in 
+an overlapping application group to maintain their existing size, or 
+ 
+41  
+Re 7-Eleven Stores Pty Limited (1994) ATPR 41-357 at 42,683. 
+42  
+DCCEEW application for authorisation AA1000662, 15 March 2024, pp 11-12. 
+43  
+DCCEEW response to ACCC information request, 29 April 2024, p 12.  
+44  
+DCCEEW response to ACCC information request, 29 April 2024, pp 12-13. 
+
+
+ 
+ 
+ 
+15 
+ 
+▪ 
+reflect a more efficient use of the area– i.e. where the same generation 
+capacity is proposed in a smaller proposed licence area. 
+ 
+c) the shape of a revised application area to be similar, where possible. It is also 
+expected that the shape will be consistent with the efficient use of the area and not 
+adversely impact the availability of areas for possible future licence areas in the 
+Declared Area 
+d) the proposed commercial offshore infrastructure project in the revised application 
+to be consistent with that proposed in the original application in that: 
+• 
+it considers the same technology 
+• 
+generation capacity remains substantially the same, subject to area availability. 
+The Registrar would generally not expect that the size of the area be reduced 
+by more than 50 per cent through the revision process. 
+5.24. BlueFloat Energy also considers that any potential public detriment is alleviated by the 
+narrow scope of the information exchanged by Feasibility Licence Applicant Parties 
+and that collaboration does not extend beyond the feasibility licence application stage, 
+for example, to commercial licence application processes.  
+5.25. The ACCC considers the Proposed Conduct could potentially lessen competition as it 
+involves competitors coming together to settle the terms of feasibility licence 
+applications in declared offshore wind generation areas. This ultimately has the 
+potential to impact competition in the supply of electricity. However, the ACCC 
+considers that any detriment is likely to be mitigated by the following features of the 
+Proposed Conduct:  
+• 
+In the first instance, competitors submit independent applications for feasibility 
+licences and the Proposed Conduct is only initiated at the direction of the 
+Registrar if overlapping feasibility applications are received. 
+• 
+The information to be shared is limited to that necessary for the purpose of 
+resolving overlapping areas in feasibility licence applications – namely, the 
+exchange of geographical information concerning the licence areas (such as 
+maps, coordinates, area size in km², distances between external boundaries, 
+geographical features). 
+• 
+Feasibility Licence Applicant Parties are required to resubmit applications that 
+propose substantially similar geographic licence areas and project size as the 
+original application. 
+5.26. Therefore, the ACCC considers there is minimal, if any, public detriment likely to result 
+from the Proposed Conduct.  
+Balance of public benefit and detriment  
+5.27. The ACCC considers that the Proposed Conduct is likely to result in public benefits in 
+the form of: 
+• 
+increased numbers of feasibility licences granted for offshore renewable 
+energy projects, which in turn is likely to ultimately lead to increased 
+competition in the supply of offshore renewable energy in Australia and 
+environmental benefits from a greater proportion of electricity generation 
+coming from renewable sources  
+
+
+ 
+ 
+ 
+16 
+ 
+• 
+increased efficiency of the feasibility application process and avoidance of 
+delays. 
+5.28. The ACCC considers that the detriment resulting from the Proposed Conduct, if any, is 
+likely to be minimal due to the narrow scope of the Proposed Conduct and how the 
+processes will operate in practice, whereby the OEI Regulations require revised 
+applications for feasibility licences to be substantially similar to the original 
+application.  
+5.29. Therefore, for the reasons outlined in this determination, the ACCC is satisfied that the 
+Proposed Conduct is likely to result in a public benefit and that this public benefit 
+would outweigh any likely detriment to the public from the Proposed Conduct.  
+Length of authorisation   
+5.30. The Act allows the ACCC to grant authorisation for a limited period of time.45 This 
+enables the ACCC to be in a position to be satisfied that the likely public benefits will 
+outweigh the detriment for the period of authorisation. It also enables the ACCC to 
+review the authorisation, and the public benefits and detriments that have resulted, 
+after an appropriate period. 
+5.31. In this instance, DCCEEW sought authorisation for 3 years from the date of its 
+application, until 15 March 2027. DCCEEW advises that the requested period of 
+authorisation reflects the staged approach that is being taken with respect to public 
+consultation and feedback for each identified area, the declaration process, invitations 
+for feasibility licence applications, and Ministerial consideration through to final 
+decisions.  DCCEEW submits that it is not able to progress all these stages for the 
+declared areas simultaneously. In this regard, DCCEEW anticipated the following 
+timeframes for the 3 areas declared at the time the application was lodged:46 
+• 
+2024 – expected completion time for the Gippsland and Hunter declared areas 
+• 
+July 2024 – commence assessment of feasibility licence applications for the 
+recently declared Southern Ocean offshore wind area 
+• 
+mid-2025 – expected completion date of the feasibility licence application 
+process for the Southern Ocean declared offshore wind area. 
+5.32. The Illawarra area has since been declared. There are also 2 additional identified wind 
+areas which are currently undergoing Ministerial consideration of whether to declare, 
+following public consultation – namely, Bass Strait and Indian Ocean (off Bunbury).  
+5.33. Therefore, DCCEEW submits that the requested 3-year period of authorisation ‘would 
+likely allow all intended applicants for feasibility licence areas in the 6 prioritised areas 
+to move through the overlapping process (if necessary)’47 with certainty, under the 
+current processes prescribed in the OEI Regulations.  
+5.34. Further, DCCEEW advises that it intends to consider whether amendments to the OEI 
+Regulations to address any competition law issues may be appropriate. However, 
+DCCEEW notes that the timeframe for consideration of these issues is currently 
+uncertain.  
+ 
+45  
+Subsection 91(1) of the Act.  
+46  
+DCCEEW application for authorisation AA1000662, 15 March 2024, p 7.  
+47  
+DCCEEW application for authorisation AA1000662, 15 March 2024, p 8. 
+
+
+ 
+ 
+ 
+17 
+ 
+5.35. In this instance the ACCC considers the timeframe proposed by DCCEEW is 
+appropriate. Therefore, the ACCC has decided to grant authorisation until 15 March 
+2027.  
+6. Determination 
+The application 
+6.1. On 15 March 2024, DCCEEW lodged application AA1000662 with the ACCC, seeking 
+authorisation under subsection 88(1) of the Act. This application relates to the 
+granting of feasibility licences in declared offshore electricity generation areas under 
+the Offshore Electricity Infrastructure Act 2021 (Cth) (the OEI Act) and the Offshore 
+Electricity Infrastructure Regulations 2022 (Cth) (the OEI Regulations). 
+6.2. In general terms DCCEEW sought authorisation to allow industry participants, in 
+response to an invitation by the Offshore Infrastructure Registrar (the Registrar), to 
+collaborate for the purpose of revising and resubmitting applications for feasibility 
+licences under the OEI Act to remove overlapping geographic areas from their 
+respective applications.  
+6.3. Authorisation is sought on behalf of DCCEEW, the Registrar and parties applying for 
+feasibility licences for offshore electricity infrastructure. Specifically, authorisation is 
+sought to extend to: 
+a) the Department, or any future Department of State of the Commonwealth with 
+responsibility for administering the OEI Act 
+b) the Registrar 
+c) the Department of State of the Commonwealth of which the Registrar is an SES 
+employee (currently the Department of Industry, Science and Resources) 
+(together, the Government Parties), to the extent the Government Parties may be 
+directly or indirectly involved in any conduct the subject of the authorisation; and  
+d) eligible bodies corporate under the OEI Act and OEI Regulations who have:  
+i. 
+made an application for a feasibility licence which has been determined by 
+the Minister for Climate Change and Energy (the Minister) to form part of 
+an overlapping application group under regulation 11 of the OEI 
+Regulations; and  
+ii. 
+been invited by the Registrar to revise and resubmit their applications to 
+remove the overlap under regulation 12 of the OEI Regulations. 
+(the Feasibility Licence Applicant Parties).  
+Together, the Government Parties and the Feasibility Licence Applicant Parties are 
+referred to as the Parties. 
+6.4. The Proposed Conduct, as described in DCCEEW’s application, is outlined at 
+paragraphs 3.3 to 3.5 of this determination.  
+The authorisation test  
+6.5. Under subsections 90(7) and 90(8) of the Act, the ACCC must not make a 
+determination granting authorisation unless it is satisfied in all the circumstances that 
+the authorised conduct would result, or be likely to result, in a benefit to the public and 
+
+
+ 
+ 
+ 
+18 
+ 
+that benefit would outweigh the detriment to the public that would result, or be likely to 
+result, from the conduct.  
+6.6. For the reasons outlined in this determination, the ACCC is satisfied, in all the 
+circumstances, that the conduct authorised would be likely to result in a benefit to the 
+public and the benefit to the public would outweigh the detriment to the public that 
+would result or be likely to result from the authorised conduct, including any lessening 
+of competition.  
+6.7. Accordingly, the ACCC grants authorisation. 
+Conduct authorised  
+6.8. The ACCC has decided to grant authorisation to the Feasibility Licence Applicant 
+Parties to engage in, and the Government Parties to facilitate, the following conduct 
+solely to enable those parties to revise the licence areas in and to resubmit their 
+applications under regulation 12 of the OEI Regulations in order to address overlaps 
+between licence applications (together, the Authorised Conduct):  
+a) communicate in relation to and exchange Permitted Information with other 
+Feasibility Licence Applicant Parties that form part of the same Overlapping 
+Application Group,48 and 
+b) propose, enter into and/or give effect to agreements with other Feasibility Licence 
+Applicant Parties that form part of the same Overlapping Application Group,49 that 
+are necessary to facilitate the parties revising and resubmitting their applications 
+under regulation 12 of the OEI Regulations, but not to the extent they involve the 
+exchange or transfer of anything of monetary or commercial value (save for, if 
+applicable, an obligation of confidence). 
+6.9. Authorisation is granted in relation to Division 1 of Part IV and sections 45, 46 and 47 
+of the Act.  
+6.10. Permitted Information, in relation to a particular Overlapping Application Group, is 
+geographical information (such as maps, coordinates, area size in km2, distances 
+between external boundaries, geographic features) concerning licence areas the 
+relevant Feasibility Licence Applicant Parties in that Overlapping Application Group 
+have applied for or would propose to be the subject of revised and resubmitted 
+applications. 
+6.11. The ACCC has decided to grant authorisation AA1000662 until 15 March 2027. 
+7. Date authorisation comes into effect 
+7.1. This determination is made on 28 August 2024. If no application for review of the 
+determination is made to the Australian Competition Tribunal it will come into force on 
+19 September 2024. 
+ 
+48  
+As defined in regulation 11 of the OEI regulations and notified to the Feasibility Licence Applicant Parties by the 
+Registrar in accordance with regulation 12(3) of the OEI regulations.   
+49  
+As defined in regulation 11 of the OEI regulations and notified to the Feasibility Licence Applicant Parties by the 
+Registrar in accordance with regulation 12(3) of the OEI regulations.   

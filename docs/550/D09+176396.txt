@@ -1,0 +1,1672 @@
+Summary 
+The ACCC grants authorisation to ten Sydney councils to jointly tender and contract for the 
+transfer, disposal and processing/recovery of general waste in their respective local government 
+areas. 
+The ACCC grants authorisation until 31 December 2027. 
+The Southern Sydney Regional Organisation of Councils (SSROC) sought authorisation, on 
+behalf of a group of member councils, to jointly tender and contract for contractors to provide 
+transfer, disposal and processing/recovery services of municipal solid (general) waste to their 
+respective local government areas. 
+The application was made on behalf of Ashfield, Botany Bay, Burwood, Canada Bay, City of 
+Sydney, Leichhardt, Marrickville, Randwick, Waverley and Woollahra Councils (the 
+Applicants). 
+SSROC advises that its decision to lodge this application has been driven by a number of 
+factors. These include a need to meet the NSW State Government’s Waste Avoidance and 
+Resource Recovery targets by 2014, a desire to address the increasing costs of the Waste Levy 
+and minimise greenhouse gas emissions resulting from landfill. 
+Through the joint tender and contract processes, the Applicants are seeking to stimulate 
+investment in alternative waste technology (AWT) facilities that are capable of transforming 
+general waste into reuseable products. 
+The proposed contracts will not include provisions for the collection of material; the Applicants 
+will maintain their current collection arrangements. 
+The ACCC is satisfied that the proposed arrangements will deliver public benefits by producing 
+efficiencies in relation to service delivery and administration, which will result in cost savings 
+for the Applicants and their ratepayers. The ACCC accepts that greater investment in and use of 
+AWT is likely to result in improved resource recovery and provide environmental benefits for 
+the residents of the greater Sydney region.  
+The ACCC considers that the public detriment is limited, particularly given the arrangements 
+are unlikely to restrict competition in the long term.  
+If no application for review of the determination is made to the Australian Competition 
+Tribunal, it will come into force on 13 November 2009.
+
+
+DETERMINATION 
+                                                           A91143 & A91167  
+ 
+ii
+ 
+Contents  
+1. THE APPLICATION FOR AUTHORISATION....................................................1 
+2. BACKGROUND TO THE APPLICATION .............................................................3 
+THE APPLICANT..........................................................................................................................3 
+THE WASTE MANAGEMENT SERVICES INDUSTRY .....................................................................3 
+EXISTING SSROC AUTHORISATIONS......................................................................................6 
+3. SUBMISSIONS RECEIVED BY THE ACCC ........................................................7 
+4. ACCC EVALUATION...................................................................................................11 
+THE MARKET.............................................................................................................................11 
+THE COUNTERFACTUAL............................................................................................................12 
+PUBLIC BENEFIT.......................................................................................................................13 
+ACCC conclusion on public benefits .......................................................................16 
+PUBLIC DETRIMENT..................................................................................................................16 
+ACCC conclusion on public detriments..................................................................18 
+BALANCE OF PUBLIC BENEFIT AND DETRIMENT .....................................................................18 
+LENGTH OF AUTHORISATION...................................................................................................19 
+5. DRAFT DETERMINATION.......................................................................................21 
+THE APPLICATION ....................................................................................................................21 
+THE NET PUBLIC BENEFIT TEST...............................................................................................21 
+CONDUCT FOR WHICH THE ACCC GRANTS AUTHORISATION...............................................21 
+INTERIM AUTHORISATION .......................................................................................................22 
+FURTHER SUBMISSIONS..........................................................................................................22 
+ATTACHMENT A — THE AUTHORISATION PROCESS ..............................................................23 
+ATTACHMENT B — CHRONOLOGY OF ACCC ASSESSMENT FOR APPLICATION A................24 
+ATTACHMENT C — THE TESTS FOR AUTHORISATION AND OTHER RELEVANT PROVISIONS 
+OF THE ACT..............................................................................................................................25 
+ 
+
+
+DETERMINATION 
+                                                           A91143 & A91167  
+ 
+iii
+List of abbreviations  
+ACCC 
+Australian Competition and Consumer Commission 
+the Act 
+Trade Practices Act 1974 
+AWT 
+Alternative waste technology 
+GHG 
+Greenhouse gas  
+Green waste 
+Non-woody organic garden water, woody organic garden 
+material, trees, limbs, root balls and stumps 
+MRF 
+Materials Recycling Facility – a factory-based facility that has 
+the capacity to recover a range of dry recyclable materials 
+from the waste stream 
+MSW 
+Municipal solid waste 
+recyclable material 
+Material that has properties that enable subsequent 
+reprocessing into other products and/or materials for reuse 
+SMA 
+Sydney metropolitan area, extending to Penrith in the west, 
+Campbelltown in the south, Windsor in the north and Palm 
+Beach in the east 
+SSROC 
+Southern Sydney Regional Organisation of Councils  
+The Applicants 
+Ashfield Council, Botany Bay City Council, Burwood 
+Council, Canada Bay City Council, City of Sydney, 
+Leichhardt Council, Marrickville Council, Randwick City 
+Council, Waverley Council and Woollahra Council 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+ 
+DETERMINATION 
+                                                           A91143 & A91167  
+ 
+1
+1. 
+The application for authorisation 
+ 
+1.1. 
+On 18 June 2009 and 24 July 2009 the Southern Sydney Regional Organisation of 
+Councils (SSROC) lodged applications for authorisation A91143 and A911671 with the 
+ACCC. 
+ 
+1.2. 
+Authorisation is a transparent process where the ACCC may grant immunity from legal 
+action for conduct that might otherwise breach the Trade Practices Act 1974 (the Act).  
+The ACCC may ‘authorise’ businesses to engage in anti-competitive conduct where it 
+is satisfied that the public benefit from the conduct outweighs any public detriment.  
+The ACCC conducts a public consultation process when it receives an application for 
+authorisation, inviting interested parties to lodge submissions outlining whether they 
+support the application or not.  Further information about the authorisation process is 
+contained in Attachment A. A chronology of the significant dates in the ACCC’s 
+consideration of these applications is contained in Attachment B. 
+ 
+1.3. 
+Application A91143 was made under section 88(1) of the Act to make and give effect 
+to a contract or arrangement, or arrive at an understanding, a provision of which would 
+have the purpose, or would have or might have the effect, of substantially lessening 
+competition within the meaning of section 45 of the Act. 
+ 
+1.4. 
+Application A91167 was made under section 88(1A) of the Act to make and give effect 
+to a contract or arrangement, or arrive at an understanding, a provision of which would 
+be, or might be, a cartel provision (other than a provision which would also be, or 
+might also be, an exclusionary provision within the meaning of section 45 of the Act). 
+ 
+1.5. 
+The SSROC applied for authorisation on behalf of Ashfield, Botany Bay, Burwood, 
+Canada Bay, Leichhardt, Marrickville, Randwick, City of Sydney, Waverley and 
+Woollahra Councils (the Applicants). The Applicants are seeking authorisation to 
+jointly tender and contract for the provision of waste (MSW) transfer, 
+recovery/processing and disposal services to their local government areas. 
+ 
+1.6. 
+The Applicants seek authorisation for a joint tender process and a 15 year contract 
+term. This is to accommodate a ten year contract period from 2012 to 2022 with a five 
+year option to extend the contract to 2027. Authorisation is being sought now to allow 
+sufficient time for a tender process to be conducted and to provide for potential 
+construction of new processing facilities.  
+ 
+The arrangements 
+ 
+1.7. 
+SSROC submits that the purpose of the application is to develop new waste processing 
+facilities to enable the Applicants to meet tougher waste diversion targets in 2014. 
+Within that time frame all councils in the region will need to be able to access 
+Alternative Waste Technology (AWT) facilities that are capable of transforming their 
+general waste into re-useable products or materials. This capacity is not available in the 
+existing market. 
+ 
+                                                 
+1Application A91167 is to take account of amendments introduced by the Trade Practices Amendment (Cartel 
+Conduct and Other Measures) Act 2009 which commenced on 24 July 2009.  This application relates to and is in 
+the same terms as application A91143 lodged with the ACCC on 18 June 2009 under section 88(1) of the Act. 
+
+
+ 
+DETERMINATION 
+                                                           A91143 & A91167  
+ 
+2
+1.8. 
+The arrangements have been devised in response to the following key drivers:2 
+ 
+ The NSW Government has set a target to recover 66% of municipal solid waste 
+(MSW) by the year 2014. In 2008, SSROC conducted an audit of the waste stream 
+characteristics for 14 member councils and discovered that the current recovery rate 
+was only 51%. The study found that the maximum recovery rate possible, if all 
+recyclables and green waste in the waste stream were to be recovered, would still 
+fall short of the government’s target.  
+ 
+ The NSW Government has recently increased the levy on waste disposed to 
+landfill. The current levy of $46.70 per tonne will increase by $10 per year plus CPI 
+from July 2009. In addition, there is an estimated cost of $8 to $23 per tonne of 
+waste as a result of the proposed emissions trading scheme. The impact of the levies 
+and carbon costs will result in landfill disposal costs exceeding the anticipated cost 
+of treating waste at AWT facilities by 2010. 
+ 
+ There is insufficient AWT processing capacity in Sydney to handle the volume of 
+general waste that will need to be diverted from landfill by 2014. 
+ 
+The contracts 
+ 
+1.9. 
+SSROC has indicated that although a single tender process is being run, each council 
+will have an individual contract with the selected service provider(s). However, the 
+terms and conditions will be identical in each contract. 
+ 
+1.10. 
+The proposed contracts will not include provisions for the collection of material; the 
+Applicants will maintain their current collection arrangements.  
+ 
+Interim authorisation 
+ 
+1.11. 
+At the time of lodging its applications, the SSROC requested interim authorisation.  
+ 
+1.12. 
+The ACCC granted interim authorisation to application A91143 on 15 July 2009 and to 
+application A91167 on 29 July 2009 to allow the councils to engage in pre-contract 
+tender activities.  
+ 
+Draft determination 
+ 
+1.13. 
+Section 90A(1) requires that before determining an application for authorisation the 
+ACCC shall prepare a draft determination. 
+ 
+1.14. 
+On 16 September 2009 the ACCC issued a draft determination in respect of 
+applications A91143 & A91166 proposing to grant authorisation to the arrangements 
+until 31 December 2027. 
+ 
+1.15. 
+A conference was not requested in relation to the draft determination.   
+ 
+                                                 
+2 SSROC applications for authorisation A91143 & A91167, supporting submission, 18 June 2009, p. 9-10. 
+
+
+ 
+DETERMINATION 
+                                                           A91143 & A91167  
+ 
+3
+ 
+2. 
+Background to the application 
+ 
+The Applicants 
+ 
+2.1. 
+The Southern Sydney Regional Organisation of Councils (SSROC) is a voluntary 
+association representing 16 local councils in the southern Sydney metropolitan area. 
+The councils which constitute the membership of this association are: Botany Bay City, 
+Canterbury City, City of Sydney, Hurstville City, Kogarah, Marrickville, Randwick 
+City, Rockdale City, Sutherland Shire, Waverley, Woollahra, Leichhardt, Canada Bay, 
+Burwood, Ashfield and Bankstown City Councils.3 
+ 
+2.2. 
+SSROC was established to assist member councils to achieve regional solutions to 
+common issues and provide a focus for inter-council action.4 
+ 
+The waste management services industry 
+ 
+Existing waste management arrangements in the region 
+ 
+2.3. 
+Under the Local Government Act 1993 (NSW), each local council must provide 
+domestic waste services to their respective communities. Councils provide a regular 
+general waste collection service to collect non-recyclable domestic waste from all 
+residential properties. This type of waste is known as municipal solid waste (MSW) 
+and is the subject of this application. MSW comprises approximately 48% of the total 
+domestic waste stream in the Southern Sydney region.5  
+ 
+2.4. 
+The Applicants have contracts in place for disposal of their non-recyclable waste either 
+directly to landfills or via transfer stations to landfills. The majority of these contracts 
+have termination dates in 2010; the remainder have arrangements that are subject to 
+periodic review.6 All Applicants will be in a position to enter new contracts by 2011. 
+ 
+2.5. 
+The tonnages shown in Table 1 are the rounded amounts of MSW collected in each 
+council’s regular kerbside general waste collections. 
+ 
+                                                 
+3 Bankstown, Canterbury, Hurstville, Kogarah, Rockdale and Sutherland Councils are not parties to this application. 
+4 SSROC applications for authorisation A91143 & A91167, 18 June 2009, p. 5. 
+5 SSROC applications for authorisation A91143 & A91167, 18 June 2009, p. 8. 
+6 SSROC applications for authorisation A91143 & A91167, 18 June 2009, p. 9. 
+
+
+ 
+DETERMINATION 
+                                                           A91143 & A91167  
+ 
+4
+Table 1    Tonnages of MSW Collected Annually (rounded) 
+ 
+Council  
+Tonnages per 
+annum 
+Ashfield 
+10,500 
+Botany Bay 
+9,500 
+Burwood 
+7,000 
+Canada Bay 
+14,000 
+Leichhardt 
+10,500 
+Marrickville 
+16,500 
+Randwick 
+33,000 
+Sydney 
+39,000 
+Waverley 
+14,000 
+Woollahra  
+12,000 
+Total 
+166,000 
+ 
+ 
+Waste Avoidance and Resource Recovery Act 
+ 
+2.6. 
+In 2001, the NSW Government enacted the Waste Avoidance and Resource Recovery 
+Act (the WARR Act). The purpose of the WARR Act is to reduce the amount of waste 
+generated in NSW, to optimise the recovery of useable resources from waste and to 
+manage residual waste in a manner which is environmentally responsible.7  
+ 
+2.7. 
+Under the WARR Act, Resource NSW was created as a government agency 
+responsible for developing a framework for, and supporting the implementation of, 
+state-wide, regional and local programs for avoiding waste and recovering resources.8 
+ 
+2.8. 
+Resource NSW developed the Waste and Resource Recovery Strategy 2003 (Waste 
+Strategy 2003) which was designed to guide all sectors of the community in relation to 
+targets for waste avoidance and resource recovery, and to provide a framework for 
+action. The Waste Strategy 2003 was updated in 2007 (Waste Strategy 2007).  
+ 
+2.9. 
+One of the broad targets of the Waste Strategy 2007 is to increase to 66% the level of 
+diversion of municipal waste from landfill by 2014.9 SSROC submits that in order to 
+meet the government’s target, it will be necessary to introduce some form of alternative 
+waste technology capable of transforming more of the non-recyclable waste stream into 
+useable products.  
+ 
+2.10. 
+Specific policies that apply to Sydney metropolitan local government councils include: 
+ 
+ source separation of recyclables and organics should be maximised 
+ separate recycling systems should be maintained 
+ landfilling contracts should be limited to a maximum of five years 
+                                                 
+7 Resource NSW, NSW Waste Avoidance and Resource Recovery Strategy 2003. 
+8 Ibid. 
+9 Resource NSW, NSW Waste Avoidance and Resource Recovery Strategy 2007. 
+
+
+ 
+DETERMINATION 
+                                                           A91143 & A91167  
+ 
+5
+ waste processing should result in products that are fit for purpose, marketable and 
+do not cause harmful impacts.  
+ 
+Alternative Waste Technology 
+ 
+2.11. 
+Alternative Waste Technology (AWT) plants provide an alternative to landfill as a 
+means of disposing waste. AWT facilities are designed to minimise environmental 
+harm from waste management by recovering resources from the waste stream. AWT 
+facilities may produce marketable goods, such as garden compost, and facilitate capture 
+of greenhouse gases produced by decomposing organic matter. 
+ 
+Existing AWT facilities10 
+ 
+2.12. 
+Demand for the provision of AWT waste processing facilities in the Sydney 
+metropolitan area is changing rapidly, as councils prepare to move from landfilling 
+approximately half of their total waste stream towards the new legislated target of 66% 
+diversion of waste from landfill by 2014.  
+ 
+2.13. 
+SSROC submits that the transition from landfilling will require the development of 
+AWT capacity of around 1 million tonnes per annum to service the demand for waste 
+processing services in Sydney. The current operating capacities of existing AWT 
+facilities in the greater Sydney region are outlined below. 
+ 
+UR-3R – WSN Global Renewals at Eastern Creek 
+ 
+2.14. 
+This facility uses a mechanical/biological treatment that comprises mechanical 
+separation of recyclables followed by anaerobic digestion of volatile solids to create 
+biogas that is converted to energy to run the plant. The facility is reportedly receiving 
+175,000 tonnes of household waste (11% of total household waste in the Sydney 
+metropolitan area) and may have spare capacity of 60,000 tonnes (5% of total 
+household waste in the SMA).  
+ 
+WSN and ArrowBio at Jacks Gully, Camden 
+ 
+2.15. 
+This operational plant was developed by WSN Environmental Solutions, one of the 
+largest waste service providers in Sydney, and services councils in south-western 
+Sydney. The waste treatment process involves a water-based separation to achieve size 
+reduction of wastes and recovery of recyclables. It receives approximately 90,000 
+tonnes per annum (6% of total household waste in the SMA) and has little spare 
+capacity. 
+ 
+WSN and ArrowBio at Lucas Heights 
+ 
+2.16. 
+Another ArrowBio facility is being developed by WSN at Lucas Heights, to be 
+operational in 2011. WSN is actively developing capacity for approximately 100,000 
+tonnes (6% of total household waste in the SMA). 
+ 
+                                                 
+10 The information in this section is taken from the SSROC applications for authorisation A91143 & A91167, 
+supporting submission, pp. 18-20. 
+
+
+ 
+DETERMINATION 
+                                                           A91143 & A91167  
+ 
+6
+SITA’s AWT at Kemps Creek 
+ 
+2.17. 
+This facility is a mechanical biological treatment with resource recovery that recovers 
+recyclables and produces useable composts. It has a 134,000 tonne capacity (8% of 
+total household waste in the SMA ). 
+ 
+EarthPower – Transpacific and Veolia at Camellia 
+ 
+2.18. 
+Australia’s first regional food waste to energy facility, EarthPower accepts source 
+segregated food wastes from the industrial, commercial and domestic sectors and 
+converts them to green energy and nutrient rich fertilisers. The capacity of the plant is 
+around 80,000 tonnes per annum.  
+ 
+Existing SSROC authorisations 
+ 
+Authorisation A90926 
+ 
+2.19. 
+On 13 April 2005 the ACCC granted authorisation A90926 to SSROC for a joint tender 
+and contract in relation to the transfer, processing and disposal of residual (general) 
+waste. Authorisation was granted for a contract term of up to seven years. 
+ 
+2.20. 
+In granting the authorisation, the ACCC considered that the anti-competitive detriment 
+from the conduct would be minimal. The public benefits included improved service 
+efficiencies (resulting in lower fees to ratepayers) and increased competition in the 
+market, achieved by providing incentives in terms of critical mass for new providers to 
+compete to supply these services to SSROC. 
+ 
+2.21. 
+The current application is intended to replace the arrangements authorised under 
+A90926 when those contracts expire in 2012. 
+ 
+Authorisation A90980 
+ 
+2.22. 
+On 8 March 2006 the ACCC granted authorisation A90980 to SSROC to jointly seek 
+expressions of interest, tender and contract with service providers deemed suitable to 
+provide waste transfer, processing and disposal services for dry (or hard) waste 
+collected within their respective local government areas.  
+ 
+2.23. 
+The ACCC considered that the arrangements were likely to generate limited anti-
+competitive detriment; in fact, the conduct was likely to increase competition in the 
+market for waste transfer, processing and disposal services. Among the public benefits 
+that the ACCC identified were: potential improvement in business efficiency, 
+improvements in resource allocation, promotion of cost savings and environmental 
+benefits.  
+ 
+ 
+ 
+ 
+
+
+ 
+DETERMINATION 
+                                                           A91143 & A91167  
+ 
+7
+3. 
+Submissions received by the ACCC 
+ 
+3.1. 
+The ACCC tests the claims made by the applicants in support of an application for 
+authorisation through an open and transparent public consultation process. To this end 
+the ACCC aims to consult extensively with interested parties that may be affected by 
+the proposed conduct to provide them with the opportunity to comment on the 
+application.   
+ 
+Prior to the draft determination 
+ 
+3.2. 
+SSROC provided a supporting submission with its application. Broadly, SSROC 
+submits that the proposed arrangements will deliver public benefits in the form of 
+increased competition for the provision of waste management services, reduction in 
+waste disposed to landfill and cost savings to residents through reduced payment of 
+landfill levies.  
+ 
+3.3. 
+The ACCC also sought submissions from around 30 interested parties potentially 
+affected by the application, including federal and state environment departments, 
+industry bodies and waste management service providers. The ACCC received 
+submissions from: 
+ 
+ Department of Environment and Climate Change NSW 
+ 
+ Waste Contractors and Recyclers Association of NSW 
+ 
+ WSN Environmental Solutions.  
+ 
+3.4. 
+The views of SSROC and interested parties are outlined in the ACCC’s evaluation of 
+the proposed arrangements in Chapter 4 of this draft determination.  Copies of public 
+submissions may be obtained from the ACCC’s website 
+(www.accc.gov.au/AuthorisationsRegister) and by following the links to this matter. 
+ 
+Waste Contractors and Recyclers Association of NSW (WCRA) 
+ 
+3.5. 
+The WCRA supports the collective tender on the following basis: 
+ 
+ it is awarded strictly for the services requested in the application 
+ 
+ that any add-on services (kerbside collection & transport, provision of bins, etc) do 
+not constitute a part of this tender, and that if such services are to be awarded then 
+they will be the subject of another competitive tender process 
+ 
+ that this process follows the NSW Department of Environment & Climate Change 
+service timelines 
+ 
+ that all tender documents comply with the NSW Domestic Waste Code of Practice 
+(WorkCover). 
+
+
+ 
+DETERMINATION 
+                                                           A91143 & A91167  
+ 
+8
+ 
+Department of Environment and Climate Change NSW (DECC) 
+ 
+3.6. 
+DECC is interested in the environmental outcomes of the application and particularly 
+its potential to contribute to resource recovery and the reduction of waste disposed to 
+landfill.  
+ 
+3.7. 
+DECC has assumed responsibility for delivering improved waste management 
+programs including the NSW Waste Avoidance and Resource Recovery Strategy 2007. 
+DECC notes that the Strategy recognises the role that alternative waste treatment 
+(AWT) technologies will play in this process and DECC supports regional 
+arrangements that will contribute to that outcome. 
+ 
+3.8. 
+DECC submits that the type of material that will be collected and processed as part of 
+the SSROC’s proposed arrangements has the potential to have a high impact on 
+reduction of carbon emissions which might otherwise arise from untreated waste 
+entering landfill. DECC suggests that, in terms of the domestic residual waste stream, 
+these benefits will only be realised through improved resource recovery and the 
+application of AWT technology to the region.   
+ 
+WSN Environmental Solutions (WSN) 
+ 
+3.9. 
+WSN strongly supports: 
+ 
+ initiatives that encourage the introduction of alternative waste technology (AWT) 
+processing solutions that will provide superior and sustainable environmental 
+outcomes to the residents of Sydney and NSW 
+ 
+ awarding long-term contracts to the providers of genuine AWT solutions in order to 
+remove some of the risk of making the initial capital investment in the necessary 
+infrastructure 
+ 
+ a competitive market for AWT  
+ 
+ the waste policy of the NSW State Government, including its Waste Avoidance and 
+Resource Recovery Strategy. 
+ 
+3.10. 
+WSN is opposed to long term joint regional tenders where the method of waste disposal 
+is landfill (whether conventional or bioreactor).  
+ 
+3.11. 
+WSN submits that if granted, the SSROC application should be subject to conditions 
+that: 
+ 
+ joint tenders for waste disposal services should specify whether the required 
+method of disposal is landfill (conventional or bioreactor) or AWT 
+ 
+ joint tenders for landfill (if allowed at all) should be limited to a period of three 
+years 
+ 
+ joint tenders for AWT should specify the minimum level of waste diversion from 
+landfill and greenhouse gas performance. WSN recommends that a minimum of 
+
+
+ 
+DETERMINATION 
+                                                           A91143 & A91167  
+ 
+9
+65% diversion from landfill should be achieved for a process to claim to be a 
+genuine AWT. 
+ 
+Following the draft determination  
+ 
+3.12. 
+On 16 September 2009 the ACCC issued a draft determination in relation to the 
+application for authorisation. The draft determination proposed to grant authorisation. 
+ 
+3.13. 
+A conference was not requested to discuss the draft determination.  
+ 
+3.14. 
+The ACCC has received two submissions on the draft determination, from Hanson 
+Landfill Services and LMS Generation.  
+ 
+Hanson Landfill Services  
+ 
+3.15. 
+Hanson submits that modern best practice landfills are considered environmentally 
+benign when designed and operated to meet regulations. This was confirmed in the 
+Productivity Commission’s report into waste management in 2006.  
+ 
+3.16. 
+Hanson submits that a well managed landfill can reduce emissions by as much as 
+350kg CO2eq/tonnes of waste. This is because: 
+ 
+ methane collection efficiencies are 80-90%  
+ 
+ renewable electricity is generated from the methane 
+ 
+ around 50% of the carbon is permanently sequestered in the landfill 
+ 
+ a significant proportion of the residual methane not collected is oxidised in the 
+surface capping of the landfill.  
+ 
+3.17. 
+Hanson submits that alternative waste treatment cannot achieve the same carbon 
+benefits as landfill and these comparisons have been internationally reviewed and 
+confirmed. Hanson notes that AWT is more expensive than even the best practice 
+landfill; around 3-4 times more expensive per tonne.  
+ 
+LMS Generation Pty Ltd 
+ 
+3.18. 
+LMS submits that modern landfills servicing the Sydney metropolitan area, such as 
+Eastern Creek, are actively undertaking resource recovery with the conversion of waste 
+derived methane to electricity. This negates landfill greenhouse gas emissions and 
+produces a significant quantity of renewable electricity (nationally 14 per cent).  
+  
+3.19. 
+LMS considers that, to date, there is no alternative technology that has a comparable 
+renewable electricity export potential as is realised from waste (measured on a per 
+tonne basis). LMS argues that as it generates net export renewable electricity by 
+negating greenhouse gas emissions the net greenhouse profile can be negative with 
+existing landfills. LMS notes that no other mixed waste technology, including compost, 
+can make this claim. 
+ 
+
+
+ 
+DETERMINATION 
+                                                           A91143 & A91167  
+ 
+10
+3.20. 
+LMS advocates the continued landfilling of waste biomass but notes that its purpose in 
+doing so is to produce bioenergy. LMS does not advocate the landfilling of other 
+recoverable or valued resources, such as inorganic materials.   
+ 
+3.21. 
+LMS understands that the reasoning the ACCC relied on in making the draft 
+determination was that the proposed alternative would reduce the environmental 
+damage caused by landfill. LMS considers that given the available scientific 
+understanding, this is misleading, if not unfounded.  
+ 
+3.22. 
+LMS submits that the draft determination sets a potentially anticompetitive precedent 
+which threatens the long term viability of its company and the industry that is both 
+sustainable and highly competitive.  
+ 
+ 
+ 
+ 
+
+
+ 
+DETERMINATION 
+                                                           A91143 & A91167  
+ 
+11
+4. 
+ACCC evaluation 
+ 
+4.1. 
+The ACCC’s evaluation of the arrangements is in accordance with the tests found in the 
+following sections of the Act: 
+ 
+• sections 90(6) and 90(7) of the Act which state that the ACCC shall not authorise a 
+provision of a proposed contract, arrangement or understanding other than an 
+exclusionary provision, unless it is satisfied in all the circumstances that: 
+o the provision of the proposed contract, arrangement or understanding in the case 
+of section 90(6) would result, or be likely to result, or in the case of section 
+90(7) has resulted or is likely to result, in a benefit to the public and 
+o that benefit, in the case of section 90(6) would outweigh the detriment to the 
+public constituted by any lessening of competition that would result, or be likely 
+to result, if the proposed contract or arrangement was made and the provision 
+was given effect to, or in the case of section 90(7) has resulted or is likely to 
+result from giving effect to the provision. 
+• sections 90(5A) and 90(5B) of the Act which state that the ACCC shall not 
+authorise a provision of a proposed contract, arrangement or understanding that is 
+or may be a cartel provision, unless it is satisfied in all the circumstances that: 
+o the provision, in the case of section 90(5A) would result, or be likely to result, 
+or in the case of section 90(5B) has resulted or is likely to result, in a benefit to 
+the public and 
+o the benefit, in the case of section 90(5A) would outweigh the detriment to the 
+public constituted by any lessening of competition that would result, or be likely 
+to result, if the proposed contract or arrangement were made or given effect to, 
+or in the case of section 90(5B) outweighs or would outweigh the detriment to 
+the public constituted by any lessening of competition that has resulted or is 
+likely to result from giving effect to the provision. 
+4.2. 
+For more information about the tests for authorisation and relevant provisions of the 
+Act, please see Attachment C. 
+ 
+The market 
+ 
+4.3. 
+The first step in assessing the effect of the conduct for which authorisation is sought is 
+to consider the relevant market(s) affected by that conduct. 
+ 
+4.4. 
+The ACCC has not received any submissions regarding the relevant markets that may 
+be affected by the proposed conduct. 
+ 
+4.5. 
+There are a number of service providers operating in the Sydney metropolitan area that 
+provide waste transfer, processing and disposal services. It is likely that a number of 
+these suppliers could participate in the tender. 
+ 
+4.6. 
+The ACCC notes that different types of waste management services exist and that each 
+involves different technologies. There may be limited potential for substitution on both 
+the demand and supply sides for these services. For example, a facility that is purpose 
+built to process municipal solid waste (MSW) may not be able to accept other waste 
+streams and achieve the same level of resource recovery. Similarly, the Applicants’ 
+
+
+ 
+DETERMINATION 
+                                                           A91143 & A91167  
+ 
+12
+MSW may not achieve the same resource recovery results if it is processed by other 
+types of waste management services. 
+ 
+4.7. 
+Geographically, the ACCC considers the conduct for which authorisation is sought is 
+likely to impact upon the waste management services industry in the greater Sydney 
+region11 and particularly the Sydney metropolitan area (SMA). The ACCC notes that, 
+based on the experience of previous waste management authorisations for similar 
+arrangements, councils located in the SMA have favoured tenders from companies with 
+facilities in the SMA.  
+ 
+4.8. 
+Barriers to entry in this industry appear to be high and increasing. The ACCC 
+understands this is a result of the following factors: 12 
+ 
+ waste treatment and processing involves high initial capital costs13 
+ high levels of technical expertise and compliance with government regulation 
+required14 
+ long term contracts required to make facilities viable 
+ existing operators have established share of market and long term contracts15 
+ ‘new technologies’ carry greater risk 
+ vulnerable markets for end-products and concerns over end-product quality 
+ site-planning difficulties such as shortage of land16  
+ community concerns and uncertainty about having a new waste management 
+facility in their area. 
+ 
+4.9. 
+Given the above factors, for the purpose of assessing this application, the ACCC 
+considers the relevant area of competition affected by the proposed conduct is the 
+provision of waste management services in the greater Sydney metropolitan area. The 
+ACCC does not consider it necessary to define the market more precisely for the 
+purposes of this assessment.   
+ 
+The counterfactual 
+ 
+4.10. 
+The ACCC applies the ‘future with-and-without test’ established by the Tribunal to 
+identify and weigh the public benefit and public detriment generated by arrangements 
+for which authorisation has been sought.17 
+ 
+                                                 
+11    Australian Bureau of Statistics, 1338.1 – New South Wales in Focus, 2007, 12 June 2008, available at   
+      www.abs.gov.au.  
+12   IBIS World, Waste Disposal Services in Australia, 27 May 2009, p. 15. 
+13   IBIS World, Waste Disposal Services in Australia, 27 May 2009, p. 15 
+14   Ibid 
+15  Ibid,, p. 16.  
+16  Government of South Australia (Zero Waste SA), Position Paper: Alternative Waste Technologies, January 
+2006. Available at http://www.zerowaste.sa.gov.au/Content/Uploaded/Assets/alternative_waste_paper.pdf, 
+accessed 4 September 2009.  
+17  Australian Performing Rights Association (1999) ATPR 41-701 at 42,936.  See also for example: Australian 
+Association of Pathology Practices Incorporated (2004) ATPR 41-985 at 48,556; Re Media Council of Australia 
+(No.2) (1987) ATPR 40-774 at 48,419. 
+
+
+ 
+DETERMINATION 
+                                                           A91143 & A91167  
+ 
+13
+4.11. 
+Under this test, the ACCC compares the public benefit and anti-competitive detriment 
+generated by arrangements in the future if the authorisation is granted with those 
+generated if the authorisation is not granted. This requires the ACCC to predict how the 
+relevant markets will react if authorisation is not granted. This prediction is referred to 
+as the ‘counterfactual’. 
+ 
+4.12. 
+SSROC submits that, without authorisation, the Councils would continue to operate 
+their waste services and the disposal of waste on an individual council-by-council basis. 
+SSROC considers that the implications of this situation are as follows: 
+ 
+ without a critical mass of product available, large enough to secure capital 
+investment commitment, few competitors are likely to invest resources in securing 
+supply for smaller individual contracts 
+ 
+ without the promotion of new competitors into the AWT sector of the waste 
+industry, fresh investment is unlikely to be introduced, resulting in the continued 
+domination of the waste disposal market in this region 
+ 
+ smaller councils are likely to face high access costs and high transport costs 
+ 
+ GHG emissions from landfilling and waste transport operations will continue 
+ 
+ councils are less likely to meet legislative requirements 
+ 
+ community support for waste related environmental responsibility may be muted. 
+ 
+4.13. 
+The ACCC considers that if the Applicants contracted out individually, they would 
+release smaller volumes of waste and would be unable to achieve the critical mass 
+required for a new facility. They would also be likely to forego the regional capital 
+investment associated with a new AWT facility, which may be in the order of 
+$70 million.18 
+ 
+4.14. 
+On this basis, the ACCC considers that without authorisation, the Councils are likely to 
+run individual tender processes and enter into contracts for the provision of waste 
+management services on an individual basis. 
+ 
+Public benefit 
+ 
+4.15. 
+Public benefit is not defined in the Act. However, the Tribunal has stated that the term 
+should be given its widest possible meaning.  In particular, it includes: 
+ 
+…anything of value to the community generally, any contribution to the aims pursued by society 
+including as one of its principle elements … the achievement of the economic goals of efficiency 
+and progress.19 
+ 
+4.16. 
+The SSROC submits that the proposed joint tender and contract arrangements will 
+deliver public benefits, including: 
+                                                 
+18  IBIS World, Waste Disposal Services in Australia, 27 May 2009, p. 16.  
+19  Re 7-Eleven Stores (1994) ATPR 41-357 at 42,677.  See also Queensland Co-operative Milling Association Ltd 
+(1976) ATPR 40-012 at 17,242. 
+
+
+ 
+DETERMINATION 
+                                                           A91143 & A91167  
+ 
+14
+ 
+ encouragement of the recovery and re-use of resources and materials currently 
+disposed to landfill 
+ 
+ creation of employment through the recovery, processing and re-use of products 
+made available to market 
+ 
+ improvement in the quality and safety of work practices 
+ reduction in waste to landfill 
+ reduction in greenhouse gas emissions 
+ reduction in metropolitan land required for future landfill  
+ encouragement of the generation of green energy from waste processing 
+ increase in the diversion from landfill of product/material suitable for processing 
+and/or reuse 
+ 
+ cost savings to residents through reduced payment of landfill levies 
+ development of positive cash flow/income streams from product/material recovery 
+ promotion of competition and trading of recovered product/material recovery 
+ encourage of capital investment and expansion in the AWT industry sector. 
+4.17. 
+In considering public benefits, the ACCC considers the extent to which the benefit has 
+an impact on members of the community and the weight that should be given to it, 
+having regard to its nature, characterisation and the identity of the beneficiaries. In 
+relation to cost savings the ACCC will consider who is likely to take advantage of them 
+and the time period over which the benefits are likely to be received.  
+ 
+4.18. 
+The public benefits the ACCC has considered for the purposes of this assessment are 
+outlined below. 
+ 
+Environmental benefits  
+4.19. 
+Generally, the ACCC considers that an arrangement that achieves the goal of providing 
+greater protection of the environment is likely to result in a benefit to the public. 
+ 
+4.20. 
+SSROC submits that its proposed arrangements enable the Applicants to meet the 
+requirements of the NSW Government’s 2007 Waste Strategy, which encourages a 
+reduction in the use of landfill and an increase in the use of alternative waste 
+technologies.  
+ 
+4.21. 
+The ACCC notes that the submissions received from Hanson Landfill Services and 
+LMS Generation question the environmental benefits of AWT facilities. Similar issues 
+were considered in the Productivity Commission Inquiry Report, Waste Management, 
+published in December 2006, which questions the environmental benefits of AWT 
+facilities. A key finding of the report was that: 
+
+
+ 
+DETERMINATION 
+                                                           A91143 & A91167  
+ 
+15
+ 
+The financial costs of alternative waste technologies (AWTs) and most dedicated 
+energy-from-waste facilities are much higher than the financial costs of landfills. The 
+environmental and other external benefits of using an AWT or energy-from-waste facility, 
+rather than sending waste directly to a properly-located, engineered and managed landfill, 
+appear to be small. Therefore, on balance modern landfills appear to have lower overall costs for 
+the community than AWT or energy-from-waste facilities, and are likely to be preferred from a 
+net community benefits perspective.20 
+4.22. 
+While there are arguments for and against greater resource recovery, it would appear 
+that there is some community concern about the issue and that this concern has been 
+reflected in the NSW Government’s action to legislate and impose a tax on sending 
+waste to landfill (in the form of the Waste Levy).  
+ 
+4.23. 
+The ACCC accepts there are likely to be some environmental benefits associated with 
+greater investment in and use of AWT facilities. In 2006 greenhouse gas emitted from 
+landfills accounted for 2.3% of total Australian emissions.21 The ACCC understands 
+that AWT facilities can reduce these emissions and produce significant carbon credits.  
+ 
+4.24. 
+A 2008 report on waste and recycling commissioned by the Department of 
+Environment, Water, Heritage and the Arts noted that the lack of appropriate 
+infrastructure is a barrier to improved resource recovery in Australia.22 The report 
+considered that significant infrastructure expansion of alternative waste treatment 
+would be necessary to substantially increase resource recovery levels from current 
+household residual waste.  
+. 
+4.25. 
+In this context, the ACCC notes DECC’s submission that the type of material that will 
+be collected and processed as part of the proposed arrangements has the potential to 
+have a high net impact on reduction of carbon emissions which might otherwise arise 
+from untreated waste entering landfill. Importantly, DECC considers that the 
+environmental benefits of the arrangements will only be realised through improved 
+resource recovery and the application of AWT technology to the region.  
+ 
+4.26. 
+The ACCC also notes that WSN strongly supports initiatives that encourage the 
+introduction of AWT processing solutions that will provide superior and sustainable 
+environmental outcomes to the residents of Sydney and NSW. 
+ 
+4.27. 
+The ACCC considers that the proposed arrangements are likely to deliver public 
+benefits by helping to reduce landfill and greenhouse gas emissions. The ACCC also 
+considers there is potential to create useable products and hence value from the 
+treatment process.  
+ 
+4.28. 
+The ACCC considers that all these benefits may be enjoyed by those within the region 
+as well as the broader community. 
+ 
+                                                 
+20  Australian Productivity Commission, Productivity Commission Inquiry Report – Waste Management, No. 38, 19 
+December 2006, page 61. 
+21   Department of Climate Change 2008. 
+22   Hyder Consulting, Waste and Recycling in Australia – Final Report, 3 November 2008, p. 111. 
+
+
+ 
+DETERMINATION 
+                                                           A91143 & A91167  
+ 
+16
+Efficiencies and cost savings 
+ 
+4.29. 
+SSROC submits that the proposed arrangements will result in significant cost savings. 
+As evidence to support this claim, SSROC cites a previous SSROC regional general 
+waste tender that produced the following outcomes: 
+ 
+ significant transport savings 
+ reduced gate fee costs  
+ shared educational costs  
+ wider range of product for disposal at lower cost 
+ transaction cost sharing for procurement of services. 
+4.30. 
+The ACCC accepts that a single joint tender process will result in transaction cost 
+savings compared to a situation where each council individually tendered for the 
+provision of general waste services. In particular, the joint tender and contract 
+arrangements are likely to deliver some efficiency gains and cost reductions in service 
+delivery, particularly in administration of the arrangements and transportation and 
+processing of the waste.  
+ 
+4.31. 
+Under the Local Government Act 1993 (NSW) domestic waste management charges 
+can only be levied on a cost recovery basis. This means any disposal cost savings the 
+Applicants obtain are likely to be reflected in lower domestic waste management 
+charges to ratepayers which the ACCC considers would be a public benefit. 
+ 
+Creation of employment opportunities  
+ 
+4.32. 
+SSROC submits that the arrangements will create local employment opportunities 
+through the construction of new facilities and the processing of previously landfilled 
+waste into reusable products. 
+ 
+4.33. 
+The ACCC considers that any employment gains associated with the establishment of a 
+new facility would benefit residents of the region but may come at the cost of 
+opportunities for employment at landfill sites. 
+ 
+ACCC conclusion on public benefits 
+ 
+4.34. 
+The ACCC considers that the joint tender and contract arrangements are likely to 
+deliver public benefits in the form of increased efficiencies, reduced cost to ratepayers 
+and environmental benefits associated with reduction in waste disposed to landfill. 
+ 
+Public detriment 
+ 
+4.35. 
+Public detriment is also not defined in the Act but the Tribunal has given the concept a 
+wide ambit, including: 
+ 
+
+
+ 
+DETERMINATION 
+                                                           A91143 & A91167  
+ 
+17
+…any impairment to the community generally, any harm or damage to the aims pursued by the 
+society including as one of its principal elements the achievement of the goal of economic 
+efficiency.23 
+ 
+Potential allocative inefficiencies 
+ 
+4.36. 
+The ACCC notes that the proposed conduct involves aggregation on the demand side of 
+the market. This has the potential to result in allocative inefficiency arising from an 
+increase in demand side market power, that is, the power to depress prices below 
+competitive levels.  
+ 
+4.37. 
+However, the ACCC considers that, as there are a number of other buyers of waste 
+management services in the Sydney region, demand side market power is unlikely to be 
+an issue. If the chosen contractor(s) build an AWT facility for the Applicants, it is 
+unlikely to be entirely dependent on the Applicants’ supply of MSW, as it is likely to 
+be able to sell its services to other buyers.  
+ 
+4.38. 
+The ACCC notes that the Applicants intend to enter into contracts with the successful 
+waste management service provider for the period required for the provider to amortise 
+its investment costs. The ACCC considers that the Applicants are unlikely to be able to 
+negotiate reduced payments to the provider during this contract period.  
+ 
+4.39. 
+The ACCC also considers that the aggregation of demand and use of long term 
+contracts are likely to open up the supply side of the market to greater chance of new 
+entry and more price competition.  
+ 
+4.40. 
+On this basis, the ACCC considers the proposed conduct is unlikely to result in 
+allocative inefficiencies.  
+ 
+Reduced number of providers for an extended period 
+ 
+4.41. 
+SSROC submits that it is very likely the conduct will increase the range of Advanced 
+Waste Technologies and the number of AWT facilities available to the region. It is 
+unlikely there will be detrimental impact upon the market. 
+ 
+4.42. 
+SSROC envisages that more than one service provider may be selected as part of the 
+joint tender and contract process. However, by potentially allowing a single company 
+to provide waste management services to the Applicants for a minimum of ten years, 
+the arrangements may create a barrier to entry if new entrants were unable to secure the 
+necessary contract volumes to underwrite investment.  
+ 
+4.43. 
+SSROC submits that if the Applicants had approached the market seeking to tender and 
+contract on an ad hoc basis rather than as a group, the ability of a minor or an aspiring 
+service provider to enter the market or take a larger share of the market would be 
+limited. This is because the ‘drip feed’ of relatively small amounts of waste to the 
+AWT market would advantage the large established operators and not be sufficient to 
+underwrite investment in a new facility. The ACCC agrees that it is unlikely that 
+councils seeking to tender on an individual basis would be able to offer the critical 
+mass of waste necessary to provide sufficient return on the investment.  
+                                                 
+23  Re 7-Eleven Stores (1994) ATPR 41-357 at 42,683. 
+
+
+ 
+DETERMINATION 
+                                                           A91143 & A91167  
+ 
+18
+ 
+4.44. 
+The ACCC notes that the proposed arrangements conform to industry practice, in 
+which contracts are generally long term.24 The ACCC understands that this gives 
+successful tenderers sufficient time to amortise the considerable equipment costs 
+required to perform their contracts. The capital costs for AWT facilities are high; for 
+example, the AWT facility at Sydney’s Eastern Creek involved a $70 million 
+investment.25  
+ 
+4.45. 
+In addition, a shorter contract period might not improve competition in the market, 
+particularly if it had the effect of diminishing the commercial value of the contract and 
+discouraging potential tenderers from submitting bids. 
+ 
+4.46. 
+Another relevant consideration is that the arrangements apply to only ten of the 38 
+councils in the Sydney metropolitan area and these councils generate only a proportion 
+of the total volume of general waste generated. The ACCC considers that suppliers of 
+waste transfer, processing and disposal services will continue to have opportunities to 
+bid for other contracts that will be put to tender in the region. The ACCC notes that no 
+concerns have been raised by potential entrants or existing providers of these services.  
+ 
+4.47. 
+The ACCC also notes that any public detriment potentially resulting from any loss of 
+competition during the contract term, for example, increased prices or lower quality 
+services would ultimately be borne by the Applicants and their ratepayers. As such, it is 
+unlikely that the Applicants would seek to engage in conduct which would diminish the 
+welfare of their ratepayers. 
+ 
+ACCC conclusion on public detriments  
+ 
+4.48. 
+The ACCC considers that the public detriment generated by the proposed arrangements 
+is likely to be minimal.  
+ 
+Balance of public benefit and detriment  
+ 
+4.49. 
+In general, the ACCC may only grant authorisation if it is satisfied that, in all the 
+circumstances, the proposed arrangements are likely to result in a public benefit, and 
+that public benefit will outweigh any likely public detriment. 
+ 
+4.50. 
+In the context of applying the net public benefit test at section 90(8)26 of the Act, the 
+Tribunal commented that: 
+ 
+… something more than a negligible benefit is required before the power to grant authorisation can be 
+exercised.27 
+ 
+4.51. 
+For the reasons outlined in this chapter, the ACCC is satisfied that the proposed 
+arrangements are likely to generate public benefits, in particular:  
+                                                 
+24 IBIS World, Waste Disposal Services in Australia, 27 May 2009, p. 16. 
+25 IBIS World, Waste Disposal Services in Australia, 27 May 2009, p. 16. 
+26  The test at 90(8) of the Act is in essence that conduct is likely to result in such a benefit to the public that it 
+should be allowed to take place. 
+27  Re Application by Michael Jools, President of the NSW Taxi Drivers Association [2006] ACompT 5 at 
+paragraph 22. 
+
+
+ 
+DETERMINATION 
+                                                           A91143 & A91167  
+ 
+19
+ 
+ increased efficiencies and cost reductions 
+ environmental benefits. 
+4.52. 
+The ACCC considers that the proposed joint tender and contract is likely to result in 
+limited public detriments. 
+ 
+4.53. 
+Accordingly, the ACCC considers the public benefit that is likely to result from the 
+arrangements is likely to outweigh the public detriment. The ACCC is therefore 
+satisfied that the tests in sections 90(6), 90(7), 90(5A) and 90(5B) are met. 
+ 
+4.54. 
+The Act allows the ACCC to grant authorisation subject to conditions.28  Generally, the 
+ACCC may impose conditions to ensure that the net public benefit test is met or 
+continues to be met over the proposed period of authorisation. 
+ 
+4.55. 
+WSN submits that if the ACCC decides to grant authorisation to the joint tender and 
+contract arrangements, it should impose conditions that: 
+ 
+ joint tenders for waste disposal services should specify whether the required 
+method of disposal is landfill or AWT 
+ 
+ joint tenders for landfill should be limited to a period of three years 
+ 
+ joint tenders for AWT must specify the minimum level of waste diversion from 
+landfill and greenhouse gas performance.  
+ 
+4.56. 
+The ACCC normally considers imposing conditions in an authorisation where it would 
+be necessary to sufficiently increase the benefit to the public or reduce the public 
+detriment.  In this instance, the ACCC considers that the proposed arrangements are 
+likely to result in a net public benefit, and as such already meets the statutory test.  In 
+these circumstances the ACCC does not consider it necessary to impose conditions. 
+ 
+4.57. 
+The ACCC notes that given the requirements of the NSW Government regarding 
+decreasing the proportion of waste that is landfilled and the stated objective of the 
+Applicants in running the tender, the concerns sought to be addressed by WSN’s 
+proposed conditions are unlikely to arise. 
+ 
+Length of authorisation 
+ 
+4.58. 
+The Act allows the ACCC to grant authorisation for a limited period of time.29  The 
+ACCC generally considers it appropriate to grant authorisation for a limited period of 
+time, so as to allow an authorisation to be reviewed in the light of any changed 
+circumstances. 
+ 
+4.59. 
+In this instance, SSROC seeks authorisation for a tender process and a 15 year contract 
+term. This is to accommodate a 10 year contract period from 2012 to 2022 with a five 
+year option to extend the contract up to 2027. 
+ 
+                                                 
+28  Section 91(3). 
+29  Section 91(1). 
+
+
+ 
+DETERMINATION 
+                                                           A91143 & A91167  
+ 
+20
+4.60. 
+In its draft determination, the ACCC proposed to grant authorisation to the 
+arrangements until 31 December 2027. 
+ 
+4.61. 
+The ACCC considers that, given the significant capital outlays required to invest in 
+AWT facilities and perform a contract for the transfer, processing and disposal of 
+municipal waste, a 10-15 year contract is likely to encourage competition for the 
+provision of waste management services in the Sydney metropolitan area. This is 
+because a longer contractual period will make the tender attractive to a larger pool of 
+industry participants than if authorisation were granted for a shorter period of time.  
+  
+4.62. 
+As such, the ACCC grants authorisation to the SSROC to jointly tender and contract for 
+the provision of waste services and to enter contracts with the successful tenderer(s) 
+until 31 December 2027. 
+ 
+
+
+ 
+DETERMINATION 
+                                                           A91143 & A91167  
+ 
+21
+5. 
+Draft determination 
+ 
+The application 
+ 
+5.1. 
+On 18 June 2009 and 24 July 2009 the Southern Sydney Regional Organisation of 
+Councils lodged applications for authorisation A91143 and A91167 with the Australian 
+Competition and Consumer Commission (the ACCC). 
+ 
+5.2. 
+Application A91143 was made using Form B of the Trade Practices Regulations 1974. 
+The application was made under subsection 88(1) of the Act to: 
+ 
+ make and give effect to a contract, arrangement or understanding, a provision of 
+which would have the purpose, or would have or might have the effect, of 
+substantially lessening competition.  
+ 
+5.3. 
+Application A91167 was made using Form B of the Trade Practices Regulations 1974. 
+The application was made under subsection 88(1A) of the Act to: 
+ 
+ make and give effect to a contract or arrangement, or arrive at an understanding a 
+provision of which would be, or might be, a cartel provision (other than a provision 
+which would also be, or might also be, an exclusionary provision within the 
+meaning of section 45 of the Act.  
+ 
+5.4. 
+In particular, SSROC seeks authorisation for an agreement between Ashfield, Botany 
+Bay, Burwood, Canada Bay, City of Sydney, Leichhardt, Marrickville, Randwick, 
+Waverley and Woollahra Councils to jointly tender and contract for the provision of 
+waste transfer, disposal and processing/recovery services to their respective local 
+government areas. 
+ 
+The net public benefit test 
+ 
+5.5. 
+For the reasons outlined in Chapter 4 of this draft determination, the ACCC considers 
+that in all the circumstances the arrangements for which authorisation is sought are 
+likely to result in a public benefit that would outweigh the detriment to the public 
+constituted by any lessening of competition arising from the arrangements. 
+ 
+5.6. 
+The ACCC therefore grants authorisation to applications A91143 and A91167. 
+ 
+Conduct for which the ACCC grants authorisation 
+ 
+5.7. 
+The ACCC grants authorisation to Ashfield, Botany Bay, Burwood, Canada Bay, City 
+of Sydney, Leichhardt, Marrickville, Randwick, Waverley and Woollahra Councils to 
+jointly tender and contract for the provision of waste transfer, disposal and 
+processing/recovery services to their respective local government areas until 31 
+December 2027. 
+ 
+5.8. 
+This determination is made on 22 October 2009. 
+ 
+5.9. 
+Section 90(4) requires that the ACCC state in writing its reasons for a determination. 
+The attachments form part of the written reasons for this determination.  
+
+
+ 
+DETERMINATION 
+                                                           A91143 & A91167  
+ 
+22
+ 
+Interim authorisation 
+ 
+5.10. 
+At the time of lodging its applications, SSROC requested interim authorisation for the 
+proposed arrangements. The ACCC granted interim authorisation to application 
+A91143 on 15 July 2009 and to application A91167 on 29 July 2009. 
+ 
+5.11. 
+Interim authorisation will remain in place until the date the ACCC’s final determination 
+comes into effect or until the ACCC decides to revoke interim authorisation. 
+ 
+Date authorisation comes into effect 
+ 
+5.12. 
+This determination is made on 22 October 2009. If no application for review of the 
+determination is made to the Australian Competition Tribunal (the Tribunal), it will 
+come into force on 13 November 2009. 
+ 
+ 
+ 
+
+
+ 
+DETERMINATION 
+                                                           A91143 & A91167  
+ 
+23
+Attachment A — the authorisation process  
+ 
+The Australian Competition and Consumer Commission (the ACCC) is the independent 
+Australian Government agency responsible for administering the Trade Practices Act 1974 
+(the Act).  A key objective of the Act is to prevent anti-competitive conduct, thereby 
+encouraging competition and efficiency in business, resulting in a greater choice for consumers 
+in price, quality and service. 
+ 
+The Act, however, allows the ACCC to grant immunity from legal action in certain 
+circumstances for conduct that might otherwise raise concerns under the competition provisions 
+of the Act.  One way in which parties may obtain immunity is to apply to the ACCC for what is 
+known as an ‘authorisation’. 
+ 
+The ACCC may ‘authorise’ businesses to engage in anti-competitive conduct where it is 
+satisfied that the public benefit from the conduct outweighs any public detriment.   
+ 
+The ACCC conducts a public consultation process when it receives an application for 
+authorisation.  The ACCC invites interested parties to lodge submissions outlining whether they 
+support the application or not, and their reasons for this.   
+ 
+After considering submissions, the ACCC issues a draft determination proposing to either grant 
+the application or deny the application. 
+ 
+Once a draft determination is released, the applicant or any interested party may request that the 
+ACCC hold a conference.  A conference provides all parties with the opportunity to put oral 
+submissions to the ACCC in response to the draft determination.  The ACCC will also invite the 
+applicant and interested parties to lodge written submissions commenting on the draft. 
+ 
+The ACCC then reconsiders the application taking into account the comments made at the 
+conference (if one is requested) and any further submissions received and issues a final 
+determination.  Should the public benefit outweigh the public detriment, the ACCC may grant 
+authorisation.  If not, authorisation may be denied.  However, in some cases it may still be 
+possible to grant authorisation where conditions can be imposed which sufficiently increase the 
+benefit to the public or reduce the public detriment. 
+
+
+ 
+DETERMINATION 
+                                                           A91143 & A91167  
+ 
+24
+Attachment B — chronology of ACCC assessment for applications 
+A91143 & A91167 
+ 
+The following table provides a chronology of significant dates in the consideration of the 
+application by SSROC.   
+ 
+DATE 
+ACTION 
+18 June 2009 
+Application for authorisation A91143 lodged with the ACCC, including an 
+application for interim authorisation. 
+3 July 2009 
+Closing date for submissions from interested parties in relation to the 
+request for interim authorisation. 
+15 July 2009 
+The ACCC granted interim authorisation (A91143). 
+20 July 2009 
+Closing date for submissions from interested parties in relation to the 
+substantive application for authorisation. 
+24 July 2009 
+Application for authorisation A91167 lodged with the ACCC, including an 
+application for interim authorisation. 
+29 July 2009 
+The ACCC granted interim authorisation (A91167). 
+16 September 2009 Draft determination issued (A91143 & A91167). 
+1 October 2009 
+Closing date for submissions from interested parties in response to the 
+draft determination. 
+22 October 2009 
+Final determination issued. 
+ 
+
+
+ 
+DETERMINATION 
+                                                           A91143 & A91167  
+ 
+25
+Attachment C — the tests for authorisation and other relevant 
+provisions of the Act 
+ 
+Trade Practices Act 1974 
+Section 90—Determination of applications for authorisations 
+(1) 
+The Commission shall, in respect of an application for an authorization:  
+(a) 
+make a determination in writing granting such authorization as it considers appropriate; or 
+(b) 
+make a determination in writing dismissing the application. 
+(2)  
+The Commission shall take into account any submissions in relation to the application made to it by the 
+applicant, by the Commonwealth, by a State or by any other person.  
+Note: Alternatively, the Commission may rely on consultations undertaken by the AEMC: see 
+section 90B.  
+(4)  
+The Commission shall state in writing its reasons for a determination made by it.  
+(5)  
+Before making a determination in respect of an application for an authorization the Commission shall 
+comply with the requirements of section 90A.  
+Note: Alternatively, the Commission may rely on consultations undertaken by the AEMC: see 
+section 90B.  
+(6)  
+The Commission shall not make a determination granting an authorization under subsection 88(1), (5) or 
+(8) in respect of a provision (not being a provision that is or may be an exclusionary provision) of a 
+proposed contract, arrangement or understanding, in respect of a proposed covenant, or in respect of 
+proposed conduct (other than conduct to which subsection 47(6) or (7) applies), unless it is satisfied in all 
+the circumstances that the provision of the proposed contract, arrangement or understanding, the proposed 
+covenant, or the proposed conduct, as the case may be, would result, or be likely to result, in a benefit to 
+the public and that that benefit would outweigh the detriment to the public constituted by any lessening of 
+competition that would result, or be likely to result, if:  
+(a) 
+the proposed contract or arrangement were made, or the proposed understanding were arrived at, 
+and the provision concerned were given effect to; 
+(b) 
+the proposed covenant were given, and were complied with; or 
+(c)  
+the proposed conduct were engaged in; 
+as the case may be. 
+(7) 
+The Commission shall not make a determination granting an authorization under subsection 88(1) or (5) in 
+respect of a provision (not being a provision that is or may be an exclusionary provision) of a contract, 
+arrangement or understanding or, in respect of a covenant, unless it is satisfied in all the circumstances that 
+the provision of the contract, arrangement or understanding, or the covenant, as the case may be, has 
+resulted, or is likely to result, in a benefit to the public and that that benefit outweighs or would outweigh 
+the detriment to the public constituted by any lessening of competition that has resulted, or is likely to 
+result, from giving effect to the provision or complying with the covenant.  
+(8) 
+The Commission shall not:  
+(a) 
+make a determination granting: 
+
+
+ 
+DETERMINATION 
+                                                           A91143 & A91167  
+ 
+26
+(i) 
+an authorization under subsection 88(1) in respect of a provision of a proposed contract, 
+arrangement or understanding that is or may be an exclusionary provision; or 
+(ii) 
+an authorization under subsection 88(7) or (7A) in respect of proposed conduct; or 
+(iii)  
+an authorization under subsection 88(8) in respect of proposed conduct to which 
+subsection 47(6) or (7) applies; or 
+(iv)  
+an authorisation under subsection 88(8A) for proposed conduct to which section 48 
+applies; 
+unless it is satisfied in all the circumstances that the proposed provision or the proposed conduct 
+would result, or be likely to result, in such a benefit to the public that the proposed contract or 
+arrangement should be allowed to be made, the proposed understanding should be allowed to be 
+arrived at, or the proposed conduct should be allowed to take place, as the case may be; or 
+(b)  
+make a determination granting an authorization under subsection 88(1) in respect of a provision 
+of a contract, arrangement or understanding that is or may be an exclusionary provision unless it 
+is satisfied in all the circumstances that the provision has resulted, or is likely to result, in such a 
+benefit to the public that the contract, arrangement or understanding should be allowed to be 
+given effect to. 
+(9)  
+The Commission shall not make a determination granting an authorization under subsection 88(9) in 
+respect of a proposed acquisition of shares in the capital of a body corporate or of assets of a person or in 
+respect of the acquisition of a controlling interest in a body corporate within the meaning of section 50A 
+unless it is satisfied in all the circumstances that the proposed acquisition would result, or be likely to 
+result, in such a benefit to the public that the acquisition should be allowed to take place.  
+(9A)  
+In determining what amounts to a benefit to the public for the purposes of subsection (9):  
+(a)  
+the Commission must regard the following as benefits to the public (in addition to any other 
+benefits to the public that may exist apart from this paragraph): 
+(i) 
+a significant increase in the real value of exports; 
+(ii) 
+a significant substitution of domestic products for imported goods; and 
+(b)  
+without limiting the matters that may be taken into account, the Commission must take into 
+account all other relevant matters that relate to the international competitiveness of any Australian 
+industry. 
+ 
+Variation in the language of the tests 
+ 
+There is some variation in the language in the Act, particularly between the tests in sections 
+90(6) and 90(8).  
+ 
+The Australian Competition Tribunal (the Tribunal) has found that the tests are not precisely the 
+same.  The Tribunal has stated that the test under section 90(6) is limited to a consideration of 
+those detriments arising from a lessening of competition but the test under section 90(8) is not 
+so limited.30 
+ 
+                                                 
+30  Australian Association of Pathology Practices Incorporated [2004] ACompT 4; 7 April 2004.  This view was 
+supported in VFF Chicken Meat Growers’ Boycott Authorisation [2006] AcompT9 at paragraph 67. 
+
+
+ 
+DETERMINATION 
+                                                           A91143 & A91167  
+ 
+27
+However, the Tribunal has previously stated that regarding the test under section 90(6): 
+ 
+[the] fact that the only public detriment to be taken into account is lessening of competition does not mean that 
+other detriments are not to be weighed in the balance when a judgment is being made.  Something relied upon as a 
+benefit may have a beneficial, and also a detrimental, effect on society.  Such detrimental effect as it has must be 
+considered in order to determine the extent of its beneficial effect.31 
+ 
+Consequently, when applying either test, the ACCC can take most, if not all, public detriments 
+likely to result from the relevant conduct into account either by looking at the detriment side of 
+the equation or when assessing the extent of the benefits. 
+ 
+Given the similarity in wording between sections 90(6) and 90(7), the ACCC considers the 
+approach described above in relation to section 90(6) is also applicable to section 90(7). 
+ 
+Conditions 
+ 
+The Act allows the ACCC to grant authorisation subject to conditions.32 
+ 
+Future and other parties  
+ 
+Applications to make or give effect to contracts, arrangements or understandings that might 
+substantially lessen competition or constitute exclusionary provisions may be expressed to 
+extend to: 
+• persons who become party to the contract, arrangement or understanding at some time 
+in the future33 
+• persons named in the authorisation as being a party or a proposed party to the contract, 
+arrangement or understanding.34 
+ 
+Six- month time limit 
+ 
+A six-month time limit applies to the ACCC’s consideration of new applications for 
+authorisation35.  It does not apply to applications for revocation, revocation and substitution, or 
+minor variation. The six-month period can be extended by up to a further six months in certain 
+circumstances. 
+                                                 
+31  Re Association of Consulting Engineers, Australia (1981) ATPR 40-2-2 at 42788.  See also: Media Council 
+case (1978) ATPR 40-058 at 17606; and  Application of Southern Cross Beverages Pty. Ltd., Cadbury 
+Schweppes Pty Ltd  and Amatil Ltd  for review (1981) ATPR 40-200 at 42,763, 42766. 
+32  Section 91(3). 
+33  Section 88(10). 
+34  Section 88(6). 
+35   Section 90(10A) 
+
+
+ 
+DETERMINATION 
+                                                           A91143 & A91167  
+ 
+28
+ 
+Minor variation 
+ 
+A person to whom an authorisation has been granted (or a person on their behalf) may apply to 
+the ACCC for a minor variation to the authorisation.36 The Act limits applications for minor 
+variation to applications for: 
+… a single variation that does not involve a material change in the effect of the authorisation.37 
+When assessing applications for minor variation, the ACCC must be satisfied that: 
+• 
+the proposed variation satisfies the definition of a ‘minor variation’ and 
+• 
+if the proposed variation is minor, the ACCC must assess whether it results in any 
+reduction to the net benefit of the arrangements. 
+Revocation; revocation and substitution  
+ 
+A person to whom an authorisation has been granted may request that the ACCC revoke the 
+authorisation.38  The ACCC may also review an authorisation with a view to revoking it in 
+certain circumstances.39 
+The holder of an authorisation may apply to the ACCC to revoke the authorisation and substitute 
+a new authorisation in its place.40 The ACCC may also review an authorisation with a view to 
+revoking it and substituting a new authorisation in its place in certain circumstances.41 
+ 
+                                                 
+36  
+Subsection 91A(1) 
+37  
+Subsection 87ZD(1). 
+38  
+Subsection 91B(1) 
+39  
+Subsection 91B(3) 
+40  
+Subsection 91C(1) 
+41  
+Subsection 91C(3) 

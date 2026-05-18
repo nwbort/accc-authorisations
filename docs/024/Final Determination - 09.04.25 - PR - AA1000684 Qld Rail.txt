@@ -1,0 +1,782 @@
+ 
+ 
+ 
+ 
+ 
+ 
+Determination  
+ 
+Application for authorisation AA1000684 
+lodged by 
+Queensland Rail Limited and Aurizon Network Pty Ltd 
+in respect of 
+joint tender process for rail profiling services  
+Authorisation number: AA1000684 
+ 
+9 April 2025 
+ 
+Commissioners:   Keogh 
+                                   Ridgeway 
+                                   Williams 
+ 
+
+
+ 
+1 
+Summary 
+The ACCC has decided to grant authorisation to enable the Applicants to jointly conduct 
+a tender process for rail profiling services and make, give effect to and (if necessary) 
+jointly administer aspects of the resulting agreements. 
+The ACCC has decided to grant authorisation for 15 years, until 1 May 2040.  
+The ACCC considers that the proposed conduct is likely to result in public benefits in the 
+form of increased competition for the provision of rail profiling services, increased 
+potential innovation and deployment of new technologies, transactional and contract 
+cost savings and environmental benefits. The ACCC considers that the proposed 
+conduct may result in a public benefit in the form of reduced disruptions and schedule 
+inefficiencies. 
+The ACCC considers that the proposed conduct is likely to result in minimal public 
+detriment because: 
+• 
+Participation is to be voluntary for all potential suppliers and no collective boycott 
+activity is proposed. 
+• 
+The proposed conduct is limited to a single rail profiling service in the broader 
+supply of rail maintenance services. 
+ 
+1. 
+The application for authorisation  
+1.1. On 6 November 2024, Queensland Rail Limited and Aurizon Network Pty Ltd (together, 
+the Applicants) lodged application for authorisation AA1000684 with the Australian 
+Competition and Consumer Commission (the ACCC).1 The Applicants are seeking 
+authorisation to jointly conduct a tender process for rail profiling services for 15 years. 
+1.2. This application for authorisation was made under subsection 88(1) of the 
+Competition and Consumer Act 2010 (Cth) (the Act). If granted, an authorisation 
+provides the relevant parties with protection from legal action under the specified 
+provisions in Part IV of the Act in respect of the specified conduct. The ACCC has a 
+discretion to grant authorisation, but must not do so unless it is satisfied in all the 
+circumstances that the conduct would result, or be likely to result, in a benefit to the 
+public and that benefit would outweigh the detriment to the public that would result, or 
+be likely to result, from the conduct (ss 90(7) and 90(8) of the Act (the Authorisation 
+Test)). 
+The Applicants  
+1.3. Queensland Rail Limited (Queensland Rail) and Aurizon Network Pty Ltd (Aurizon) 
+supply ‘below rail’ services (related to rail track infrastructure) on separate but 
+interlinked narrow-gauge rail networks in Queensland. 
+1.4. ‘Below rail’ services are the provision of access to and management of railway 
+networks, including network safety, signalling and communication systems, train 
+ 
+1  
+Queensland Rail Limited and Aurizon Network Pty Ltd Application 6 November 2024. 
+
+
+ 
+2 
+control, rail construction, and maintenance. This is distinct from the ‘above rail’ 
+services associated with running the locomotives and wagons that transport 
+passengers, bulk freight and intermodal freight over the railway networks.  
+1.5. As below rail network operators, the Applicants undertake rail maintenance activities, 
+which include rail profiling services in respect of their individual networks.  
+Queensland Rail 
+1.6. Queensland Rail is a Queensland government-owned body that operates rail transport 
+services including passenger services and is responsible for the management of 2 rail 
+networks and associated ‘below rail’ services. 
+(a) A Queensland regional network which is used for passenger and freight services 
+covering more than 5,700 kilometres of track and comprises 8 major rail systems. 
+(b) The South East Queensland network, which is a city network that is used for 
+integrated passenger services and also intermodal and bulk freight. 
+Aurizon 
+1.7. In Queensland, Aurizon is responsible for ‘below rail’ services on the Central 
+Queensland Coal Network which is used by rail freight companies to primarily haul 
+coal and some intermodal freight. This open access network is the largest coal rail 
+network in Australia and connects more than 40 mines to 3 ports. As an accredited rail 
+transport operator, Aurizon’s responsibilities include managing access to the network, 
+safety, signalling and communication systems, train control, rail construction and 
+maintenance. 
+The Proposed Conduct  
+1.8. The Applicants are seeking authorisation to engage in the following conduct: 
+(a) jointly conduct a tender process for rail profiling services, including joint 
+preparation and issuance of requests for proposals, joint evaluation of tender 
+responses and joint negotiation of terms 
+(b) enter into and give effect to agreements with the preferred supplier(s), either jointly 
+or individually on the same or similar agreed terms and conditions 
+(c) if required, consult with each other and make joint decisions regarding the ongoing 
+administration and operation of certain aspects of the agreements during the term 
+of the agreements. The matters discussed may include scheduling of rail profiling 
+activities, supplier performance and other reviews, the exercise of contract options, 
+events materially impacting performance by the supplier, and changes to or 
+breaches of terms and conditions 
+(the Proposed Conduct). 
+Interim authorisation 
+1.9. The Applicants requested interim authorisation to enable them to engage in the full 
+tender process referred to in paragraph (a) of the Proposed Conduct while the ACCC 
+
+
+ 
+3 
+considered the substantive application. On 4 December 2024, the Applicants provided 
+a supplementary submission refining the scope of interim authorisation in the event 
+the ACCC was not in a position to grant the original scope that was requested. 
+1.10. On 18 December 2024, the ACCC granted interim authorisation in accordance with 
+subsection 91(2) of the Act.2 Interim authorisation was granted to allow the parties to 
+engage in a refined scope of the Proposed Conduct, being: ‘to collaborate and share 
+information only for the purposes of preparing the joint tender process for rail profiling 
+services while the ACCC continues its assessment of the substantive application for 
+authorisation’.3 
+1.11. On 12 February 2025, the ACCC revoked the interim authorisation granted on 18 
+December 2024 and granted a new interim authorisation to allow the parties to engage 
+in the full tender process referred to in paragraph (a) of the Proposed Conduct, as 
+originally sought in the application. This interim authorisation will remain in place until 
+the ACCC’s final determination comes into effect, the application for authorisation is 
+withdrawn, or until the ACCC decides to revoke interim authorisation. 
+2. 
+Background 
+Overview of the Australian track maintenance industry 
+2.1. Rail networks require a diverse range of maintenance services and undertake rail 
+profiling activities as part of a broader maintenance program. 
+2.2. For the purposes of this application, the maintenance service concerned is rail 
+profiling. Rail profiling is generally recognised as a preventative and corrective 
+maintenance practice for railway systems to maintain optimal wheel/rail interface and 
+remove fatigued material caused by wheel contact stressors. In doing so, rail profiling 
+extends the life of existing rail assets and defers the need to replace them. 
+2.3. The goals of rail profiling include: 
+(a) reduce rail and rollingstock wheel wear 
+(b) control growth of defects on the rail surface, the propagation of defects and the 
+risk of unstable vehicle performance known as “hunting” 
+(c) control existing rail surface defects, and hence reduce the risk of rail failures such 
+as breaks and track deterioration 
+(d) establish and maintain the transverse and longitudinal profiles of the rail and wheel 
+to reduce noise and improve comfort for passengers 
+(e) extends weld life by managing plastic deformation due to heat 
+(f) ensure that the rail surface condition is suitable for efficient ultrasonic testing and 
+that defects such as rolling contact fatigue do not shield or prevent detection of 
+sub-surface defects which left undetected may result in rail breaks.  
+ 
+2  
+See ACCC decision of 18 December 2024 available on the ACCC’s public register. 
+3  
+ACCC Queensland Rail Limited and Ors – Application for authorisation AA1000684 - Interim Authorisation 18 December 
+2024 paragraph 2. See ACCC decision of 18 December 2024 available on the ACCC’s public register. 
+
+
+ 
+4 
+2.4. Rail profiling can be performed using 2 main methods. 
+(a) Rail grinding, which involves using specialised grinding machines to smooth the 
+track surface and shape and remove fatigued material. 
+(b) Rail milling, which is an alternative technology that performs metal removal using 
+a cutting head instead of the abrasive grinding stones used for rail grinding. 
+2.5. 
+The kind of profiling and the frequency with which that profiling is conducted will 
+depend on the use of the network and its specific profiling needs. The Applicants 
+note that some network operators (such as Queensland Rail) arrange for both rail 
+grinding and rail milling services to be performed on the same network. For example, 
+a supplier may predominantly re-profile the rail using grinding but may apply milling 
+in certain parts such as those that require aggressive re-profiling or those where rail 
+grinding is not safe or convenient (e.g. on certain turnouts, tunnels with heat 
+restrictions, steel bridges or level crossings). In addition, there are service providers 
+that conduct profiling in a manner that combines both grinding and milling in the one 
+process. 
+2.6. 
+The purchase price of rail grinders varies considerably depending on its type, 
+application, and customer requirements. The Applicants indicate this represents a 
+significant upfront capital cost. 
+2.7. 
+Production grinders are the largest machines and perform rail grinding on mainline 
+(open) track as well as secondary tracks located on sidings and rail yards. 
+Production grinders generally operate at speeds up to approximately 30 kilometres 
+per hour, with high production rates per grinding pass. Speciality grinders are mid-
+sized and are generally intended to grind turnouts and level crossings. 
+The major providers of rail profiling services in Australia 
+• 
+Loram (a subsidiary of US company Loram Maintenance of Way, Inc)4 
+-1983, supplied rail grinding services to a number of customers in Australia 
+-1997, supplied Australian customers with rail profiling plant manufactured by 
+its American parent company 
+-early 2000s, exited from providing rail grinding services in Australia  
+-2015, re-commenced supplying rail grinding services in Australia when it 
+commenced supplying Fortescue Metals Group 
+-2019, acquired Aurizon's Australian rail grinding business, which enabled 
+Loram to expand its operations 
+-currently, the incumbent supplier of rail grinding services to both Applicants 
+and also supplies rail grinding services to Bravus with respect to the 
+Carmichael Rail Network 
+ 
+4  
+Queensland Rail Limited and Aurizon Network Pty Ltd Submission 6 November 2024 paragraph 58(a). 
+
+
+ 
+5 
+• 
+Speno (a subsidiary of Swiss company Speno International SA)5 
+-1969, commenced operations in Australia providing rail grinding services 
+using plant manufactured in Western Australia 
+-currently, Speno's customers for rail testing and grinding services in Australia 
+include major mining, resource and rail infrastructure companies including 
+BMP, Rio Tinto, Roy Hill, the WA Public Transport Authority, ARC Infrastructure, 
+Sydney Trains, ARTC, Metro Trains Melbourne and Aurizon on the Darwin to 
+Tarcoola railway 
+• 
+LINMAG (a subsidiary of Austrian company LINMAG GmbH)6 
+-2013, commenced offering services in Australia using plant manufactured by 
+its affiliate Linsinger Maschinenbau GmbH, including the Linsinger SF02 Rail 
+Milling truck which is a combination milling and grinding machine capable of 
+operating on all Australian railroad gauges and travelling on roads at up to 
+100km/h in order to transfer between networks7 
+-2015, started supplying its services to the Australian Railtrack Corporation on 
+the Hunter Valley Coal Network8 
+-currently, LINMAG's customers for rail profiling services include Queensland 
+Rail, Australia Rail Track Corporation, Sydney Trains and V/Line 
+• 
+Thermit Australia (a subsidiary of the German based Goldschmidt Thermit 
+Group)9 
+-1986, founded in Australia and took over existing Goldschmidt Thermit Group 
+operations in Australia using machines developed within the Goldschmidt 
+Thermit Group10 
+-currently, supplies welding and minor production rail grinding to a range of 
+clients, including ARTC and Sydney Metro 
+• 
+Autech Rail Australia (a subsidiary of the Swiss company Autech AG)11 
+-2016, commenced operation in Australia 
+-currently, provides rail grinding services for Metro Trains Melbourne. 
+Rationale and operation of the Proposed Conduct 
+ 
+5  
+Queensland Rail Limited and Aurizon Network Pty Ltd Submission 6 November 2024 paragraph 58(b). 
+6  
+Queensland Rail Limited and Aurizon Network Pty Ltd Submission 6 November 2024 paragraph 58(c). 
+7  
+https://www.globalrailwayreview.com/article/70378/milling-australian-rail-conditions/  
+8  
+https://www.globalrailwayreview.com/article/92856/rail-milling-as-the-next-level-of-rail-maintenance-technology-in-
+australia/  
+9  
+Queensland Rail Limited and Aurizon Network Pty Ltd Submission 6 November 2024 paragraph 58(d). 
+10  
+https://www.goldschmidt.com/en/goldschmidt-group/history/  
+11  
+Queensland Rail Limited and Aurizon Network Pty Ltd Submission 6 November 2024 paragraph 58(e). 
+
+
+ 
+6 
+2.8. The Applicants consider the market dynamics for rail profiling services in Australia, 
+and specifically Queensland, are such that collective procurement will bring a range of 
+benefits to both the Applicants, potential suppliers and the broader public.  
+2.9. The Applicants also seek to engage in the Proposed Conduct to encourage potential 
+overseas entrants to participate in the tender process. The Applicants note many 
+international operators have developed systems and technologies that are not 
+currently available in Australia yet are attractive to prospective customers. 
+2.10. Engagement in the joint procurement process(es) within the Proposed Conduct will be 
+voluntary. Either Applicant (or any other acquirer of rail profiling services) is free to 
+engage with suppliers directly to negotiate terms and conditions for the acquisition of 
+rail profiling services. Likewise, suppliers of rail profiling services are not obliged to 
+negotiate collectively with the Applicants. 
+Timeline and duration of the Proposed Conduct 
+2.11. An indicative timeline for the Proposed Conduct is set out in Table 1 below: 
+Table 1 – Indicative timeline for the Proposed Conduct 
+ 
+2.12. Due to the high capital cost of rail profiling and the long planning cycles involved in 
+track maintenance, customers in Australia generally acquire rail profiling services 
+under long-term contracts, with terms lasting from 3 to more than 10 years. 
+Consequently, opportunities for new entry or expansion by rail profiling service 
+businesses into Australia are infrequent and staggered. 
+2.13. On the basis of the above, the Applicants requested authorisation for a period of 15 
+years, which they consider is an appropriate time to cover procurement activities, the 
+design, manufacture and commissioning of purpose-built profiling plant 
+(approximately 2 years), and the contract period for the proposed arrangements (up to 
+12 years). 
+
+
+ 
+7 
+3. 
+Consultation 
+3.1. The ACCC invited submissions from a range of potentially interested parties including 
+major rail profiling manufacturers and suppliers, relevant industry associations, state 
+and federal government and relevant regulatory bodies. 
+3.2. The ACCC received 1 submission from an interested party in relation to the 
+application.  
+3.3. Loram Pty Ltd (Loram) submits it is a leading supplier of track maintenance equipment 
+in Australia, and currently provides production and specialty rail grinding services to 
+both Applicants. Loram generally agrees that the Proposed Conduct has the potential 
+to result in significant public benefits such as increased competition for the combined 
+scope of works, increased innovation, cost savings from greater utilisation of a 
+specialised plant, and environmental benefits. However, Loram submits some 
+concerns that: 
+• 
+The Applicants may obtain unfair leverage resulting from the joint tender. 
+• 
+The Applicants may ultimately disagree on the outcome of a joint tender and 
+instead re-tender separately, substantially increasing the transaction costs for 
+bidders. 
+• 
+Tenderers may be prevented from robust discussions with the Applicants due 
+to an increased number of participants. 
+• 
+Tender and contractual negotiations should promote efficiencies for the 
+delivery of the services, and not just for the operational or administration 
+convenience of the Applicants.12 
+3.4. In response to the concerns raised by Loram, the Applicants submit that: 
+• 
+The parties have no intention of imposing unfair contract terms, or allocating 
+risk unfairly, and in any case will not have the ability to do so due to the 
+voluntary participation by tenderers. 
+• 
+If parties ultimately disagreed on the outcome of a tender, they would be in a 
+position to quickly move and finalise agreements with their respective 
+preferred tenderer. 
+• 
+The parties anticipate that prospective tenderers will have the opportunity to 
+raise any issues during the procurement process, and engage in regular open 
+and good faith negotiations with the parties. 
+• 
+The parties anticipate that the Proposed Conduct addresses current 
+inefficiencies in the market and will benefit the provider(s) of rail grinding 
+services just as much as it will benefit the parties themselves.13 
+ 
+12  
+See submission from Loram dated 2 December 2024, available on the public register. 
+13  
+See Applicants’ response to interested party submission, dated 10 December 2024, available on the public register. 
+
+
+ 
+8 
+3.5. The ACCC received no submissions regarding the application for interim authorisation 
+or in response to the interim authorisation granted to the Applicants on 18 December 
+2024. 
+3.6. On 12 February 2025, the ACCC issued a draft determination proposing to grant 
+authorisation for 15 years. The ACCC received no submissions and a pre-decision 
+conference was not requested following the draft determination. 
+3.7. Public submissions by the Applicants and interested parties are on the public register 
+for this matter.  
+4. 
+ACCC assessment 
+4.1. The Applicants have sought authorisation for the Proposed Conduct in relation to 
+Division 1 of Part IV of the Act (cartel conduct) and section 45 of the Act (contracts, 
+arrangements or understandings that restrict dealings or affect competition). 
+Consistent with subsections 90(7) and 90(8) of the Act, the ACCC must not make a 
+determination granting authorisation unless it is satisfied, in all the circumstances, 
+that the conduct would result, or be likely to result, in a benefit to the public and that 
+benefit would outweigh the detriment to the public that would result, or be likely to 
+result, from the conduct. 
+Relevant areas of competition 
+4.2. To assess the likely effect of the Proposed Conduct, the ACCC identifies the relevant 
+areas of competition likely to be impacted. 
+4.3. The Applicants submit that the relevant area of competition should be assessed on the 
+basis of the global supply of rail profiling services.  
+• 
+For suppliers of rail profiling services via plant, the relevant machinery is 
+generally manufactured wholly (or at least predominantly) outside of 
+Australia.14  
+• 
+There are a number of suppliers of rail profiling services currently operating in 
+Australia, but service providers do not need to be established suppliers in 
+Australia to be seen by prospective customers as credible bidders for long-
+term rail profiling contracts.15  
+4.4. Further, the Applicants submit that both Applicants are 2 of many Australian and 
+global customers for rail profiling services who present opportunities to mobile global 
+suppliers of rail profiling services to expand and enter new domestic territories when 
+they seek bids for new contracts.  
+4.5. The ACCC considers that it is not necessary at this stage to precisely delineate the 
+relevant area of competition. The heterogenous nature of the services supplied and 
+the entities involved means that it seems more appropriate to consider the closeness 
+of competition to supply and acquire rail profiling services.  
+ 
+14  
+Queensland Rail Limited and Aurizon Network Pty Ltd Submission 6 November 2024 paragraph 71. 
+15  
+Queensland Rail Limited and Aurizon Network Pty Ltd Submission 6 November 2024 paragraph 72. 
+
+
+ 
+9 
+4.6. Through this lens, suppliers which have ready access to: 
+• 
+existing plant (or at least plant technology) of an appropriate type  
+• 
+maintenance facilities 
+• 
+other business facilities  
+in close proximity to a rail network that is to be the subject of a new tender are 
+likely to have significant cost advantages in bidding in the new tender. Suppliers 
+with such benefits are likely to be each other’s closest competitors.  
+4.7. At the same time, the history of Loram, Autech and LINMAG appears to indicate that 
+the multi-national nature of the suppliers of rail profiling services means that local 
+subsidiaries are able to win Australian contracts without necessarily having the 
+advantages of incumbency. The multi-national head companies appear to be able to 
+deploy capital at need in Australia in response to winning tenders and redeploy it 
+overseas if they have no active contracts on foot. 
+4.8. The ACCC notes that Loram is an example of a company that has entered, exited and 
+re-entered Australia and that Autech and LINMAG have both entered Australia and won 
+contracts in the past 10 years. 
+Future with and without the Proposed Conduct 
+4.9. In applying the authorisation test, the ACCC compares the likely future with the 
+Proposed Conduct that is the subject of the authorisation to the likely future in which 
+the Proposed Conduct does not occur. 
+4.10. The Applicants submit that in a future without the Proposed Conduct, the Applicants 
+would likely run 2 separate tenders through standalone agreements. The Applicants 
+submit this would result in inefficient outcomes for those involved and cause the 
+Applicants to incur significant costs.  
+4.11. The ACCC considers that, in a future without the Proposed Conduct, the Applicants 
+would likely independently and bilaterally negotiate contracts for rail profiling services 
+on their respective networks.  
+Public benefits 
+4.12. The Act does not define what constitutes a public benefit. The ACCC adopts a broad 
+approach. This is consistent with the Australian Competition Tribunal (the Tribunal) 
+which has stated that in considering public benefits:  
+…we would not wish to rule out of consideration any argument coming within the 
+widest possible conception of public benefit. This we see as anything of value to the 
+community generally, any contribution to the aims pursued by the society including as 
+one of its principal elements … the achievement of the economic goals of efficiency 
+and progress.16 
+ 
+16  
+Re Queensland Co-operative Milling Association Ltd (1976) ATPR 40-012 at 17,242; cited with approval in Re 7-Eleven 
+Stores Pty Limited (1994) ATPR 41-357 at 42,677. 
+
+
+ 
+10 
+4.13. The ACCC has considered the following public benefits:  
+• 
+increased competition for the provision of rail profiling services 
+• 
+increased innovation and the deployment of new technologies in Australia 
+• 
+transactional and contract cost savings 
+• 
+environmental benefits 
+• 
+reduced disruptions and schedule inefficiencies. 
+Increased competition for the provision of rail profiling services 
+4.14. The Applicants submit that by procuring rail profiling services on a collective basis, the 
+Applicants increase the value of the contract(s) for bidders to provide their services, 
+promoting competition. The Applicants submit their aggregated profiling requirements, 
+combined with the duration of the rail profiling services, is likely to increase 
+competition for the supply of such services as opposed to each Applicant negotiating 
+independently. 
+4.15. The Applicants submit the Proposed Conduct also has the potential to attract new 
+entrants from outside Australia due to the volume and certainty for suppliers. It is 
+submitted that this will enable suppliers to be more confident about making the 
+significant investment of establishing operations in Australia. Aurizon submits 
+companies such as Martinus Rail Pty Ltd, Plasser Australia Pty Ltd, Rhomberg Sersa 
+Australia Pty Ltd and Vossioh AG, that do not currently provide rail profiling services in 
+Australia, could potentially enter in response to a joint tender coordinated by the 
+Applicants. 
+4.16. The Applicants submit the entry of a new supplier could expand the number of 
+domestic alternatives for other acquirers of rail profiling services, particularly for 
+smaller acquirers that may not have sufficient demand to incentivise new entry from 
+outside of Australia alone, as well as increase competition in adjacent markets to the 
+extent that a new entrant may wish to supply other types of rail maintenance services. 
+The Applicants submit this would likely result in better terms and conditions (including 
+lower prices) and a higher quality of services for network operations. 
+Interested party views 
+4.17. Loram generally agrees a joint tender may result in greater opportunities from an 
+increased number of participants. However, Loram expresses concerns that this 
+potential benefit may be diminished to the extent that tenderers are prevented from 
+robust discussions with the Applicants. 
+4.18. In response to this concern, the Applicants submit the Proposed Conduct is unlikely to 
+limit such discussions, and rather that it is likely that parties will be motivated to share 
+relevant information and closely engage with tenderers on strategies and goals of rail 
+grinding programs. 
+ACCC view 
+4.19. The ACCC considers there is a likely public benefit in the form of increased 
+competition for the provision of rail profiling services. The ACCC considers this is due 
+
+
+ 
+11 
+to the Applicants’ aggregated profiling requirements, duration and broadened scope of 
+the rail profiling services agreements being sought. The ACCC recognises these 
+features will likely be attractive to prospective bidders and provide confidence for 
+overseas suppliers about making the significant investment of establishing operations 
+in Australia.  
+4.20. The ACCC also considers the increased competition may cause the number of 
+domestic alternatives to expand and increase competition in adjacent markets to the 
+extent that a new entrant may wish to supply other types of rail maintenance services. 
+4.21. The ACCC understands that there are a number of customers for rail profiling services 
+in Australia (other network operators) that may benefit from increased competition. 
+Demand from these other networks also provides a mechanism for competitors who 
+do not secure the proposed 15 year contract to remain active in Australia long term. 
+The examples of Loram, Autech and LINMAG indicate that it is also possible for 
+suppliers to enter and exit Australia in response to winning individual contracts. 
+4.22. Further, the ACCC considers the increased participants is likely to result in robust 
+discussions with the Applicants due to the joint procurement process allowing for 
+close engagement between parties. 
+Increased innovation and the deployment of new technologies in Australia 
+4.23. The Applicants submit the significant contracting scale of the Proposed Conduct will 
+incentivise innovation and the deployment of new technologies in Australia. Aurizon 
+notes that since engaging their profiling contract to Loram Pty Ltd, there have been 
+significant overseas improvements in the ability of plant to profile more effectively. 
+The Applicants note these technological improvements include: 
+(a) the development of new plant that can, in a single pass, obtain condition data, 
+develop optimal profiling plans, profile the rail, capture data again, and assess the 
+final result 
+(b) improved profiling of turnouts 
+(c) the ability to profile through level crossings and close to trackside equipment such 
+as axle counters (which until recently was not possible). 
+4.24. The Applicants submit that even if an incumbent Australian supplier is selected, the 
+competitive pressure from overseas suppliers may encourage those incumbents to 
+offer a better, more technologically advanced offering than would otherwise be the 
+case in the absence of the Proposed Conduct. 
+4.25. The Applicants further submit that capacity permitting, as the plant is not required to 
+be made bespoke to a particular network (other than being compatible with the 
+relevant rail gauge), the investment in new technologies may also benefit other 
+customers. 
+4.26. The ACCC considers that the Proposed Conduct is likely to result in a public benefit in 
+the form of incentivised and increased innovation and the deployment of new 
+technologies in Australia. The ACCC considers the contracting scale and duration of 
+the Proposed Conduct is likely to encourage potential new market entrants of 
+overseas operators that are already involved in more advanced technology. 
+
+
+ 
+12 
+4.27. The ACCC also considers that if the Applicants were to select an incumbent Australian 
+supplier rather than an overseas supplier, the competitive pressure is likely to 
+encourage more technologically advanced offerings. 
+4.28. The ACCC accepts that customers other than the Applicants may benefit from the 
+technologically advanced investment plant. The ACCC notes however, this would be 
+dependent on capacity and the other customers’ relevant rail gauge and requirements. 
+Transactional and contract cost savings 
+4.29. The Applicants submit a single joint tender process will be significantly less costly 
+than 2 separate tender processes, for both the Applicants and for suppliers who 
+choose to participate in the process. 
+4.30. The Applicants also submit the Proposed Conduct will likely deliver contract cost 
+savings accrued to the Applicants and the selected supplier(s). The Applicants submit 
+they are likely to achieve better commercial terms and more favourable rates for the 
+services as a result of the joint tender process. The Applicants also submit a supplier 
+who enters into a contract with both Applicants as a result of the joint procurement 
+process could obtain the following range of savings: 
+(a) fixed costs such as an investment in new plant being shared across both 
+Applicants where both Applicants require common plant 
+(b) employee costs and rostering savings as operators of profiling plant will be shared 
+across both Applicants 
+(c) reduced travel costs and network access fees as the Proposed Conduct will 
+optimise the schedule of services between the 2 Applicants, reducing the need of 
+moving the plant around the Applicants’ respective networks 
+(d) being able to ‘right size’ the relevant plant and equipment to service both contracts 
+from the outset, rather than having to make modifications to perform the second 
+contract. 
+4.31. The Applicants note any projected maintenance cost savings arising from securing 
+attractive rail profiling service terms may directly pass through to the users of the 
+network. 
+Interested party views 
+4.32. Loram agrees that there are potential transactional cost savings from a joint tender 
+process. However, Loram submits that the Applicants may ultimately disagree on the 
+outcome of a joint tender and re-tender separately, which would substantially increase 
+the transaction costs for bidders.  
+4.33. Additionally, Loram submits concern that the joint tender may give the Applicants 
+unfair leverage in obtaining better commercial terms, including terms that may unfairly 
+allocate risks to tenderers. Loram submits tender and contractual negotiations should 
+promote efficiencies for the delivery of services, and not just for the operational or 
+administration convenience of the Applicants. 
+4.34. In response, the Applicants submit that if parties ultimately disagreed on the outcome 
+of a tender, they would be in a position to quickly move to finalise agreements with 
+
+
+ 
+13 
+their respective preferred tenderer as they would have already spent time with 
+prospective tenderers learning about their offerings, conveying the parties’ needs and 
+negotiating terms. The Applicants submit it would not be necessary for parties to start 
+the procurement process anew. 
+4.35. With regard to Loram’s concerns of unfair contract terms and risk allocation, the 
+Applicants submit the parties have no intention of imposing unfair contract terms or 
+allocating risk unfairly. The Applicants further submit in any case they will not have the 
+ability to do so due to the voluntary participation by tenderers. The Applicants also 
+submit the Proposed Conduct is anticipated to benefit providers of rail grinding 
+services just as much as it will benefit the parties themselves. 
+ACCC view 
+4.36. The ACCC accepts that without the Proposed Conduct, the Applicants would contract 
+and conduct 2 separate tender processes, resulting in greater costs for both the 
+Applicants and suppliers. The ACCC accepts these transactional and contract costs 
+would be significant given the scope of the Proposed Conduct and the industry costs 
+involved in procurement processes. 
+4.37. The ACCC considers there is a likely public benefit in transactional cost savings due to 
+reducing duplication in the procurement process, compared to if the Applicants 
+undertook 2 separate processes. The ACCC considers separate negotiations are 
+unlikely to provide the most efficient outcomes for the public, the Applicants, and any 
+potential suppliers due to the significant costs and scope of the contracts involved. 
+The ACCC also considers there is a likely public benefit in contract cost savings for 
+suppliers of rail profiling services through sharing fixed costs such as investment in 
+new plant due to the commonalities required by both Applicants, reduced employee 
+costs, reduced travel costs and network access fees and reduced modification costs 
+as plant and equipment can be designed with the intention to service both contracts 
+from the outset. 
+4.38. The ACCC acknowledges concerns about increased transactional costs and unfair 
+contract costs and terms. The ACCC considers that in the event the parties ultimately 
+disagree on a joint tender outcome after discussions with tenderers, they would likely 
+not incur significant additional transactional costs as the procurement process would 
+have already taken place. The ACCC notes that the ability of the multi-national 
+suppliers of the rail profiling services to redeploy capital globally and the history of the 
+entry and exit of suppliers (including Loram) from Australia is likely to limit the 
+Applicants’ ability to impose unfair contract terms. 
+4.39. The ACCC understands that the Applicants anticipate releasing the requests for 
+proposals early in the proposed timeline. The ACCC supports this being released in 
+advance of the Request for Proposal closing date. Further, the ACCC considers that 
+release of contract information would likely be beneficial if it provides prospective 
+tenderers with transparency around the Proposed Conduct during the contract term, 
+such as the scheduling of rail profiling activities, supplier performance and other 
+reviews, the exercise of contract options, events materially impacting performance by 
+the supplier, and changes to or breaches of terms and conditions.  
+Environmental benefits 
+4.40. The Applicants submit that a joint tender would support the same volume of services 
+being provided with less manufacturing of equipment being required as a single 
+
+
+ 
+14 
+provider would work for both Applicants. The Applicants submit this in turn will result 
+in reducing railway noise, saving fuel and lowering carbon emissions. 
+4.41. The ACCC considers the Proposed Conduct is likely to result in public benefit in the 
+form of reduced railway noise, reduced carbon emissions and fuel savings. The ACCC 
+notes this public benefit is dependent on a single tenderer winning. The ACCC 
+considers these environmental benefits will likely be due to the joint tender supporting 
+the same volume of services and requiring less manufacturing. 
+Reduced disruptions and schedule inefficiencies  
+4.42. The Applicants submit in the event one supplier is selected for both Applicants, this 
+will result in schedule efficiencies that will ultimately reduce disruption for local 
+communities. 
+4.43. Currently, the Applicants cannot plan or schedule profiling services as fixed timeslots 
+are provided by the supplier at the beginning of each year. The Applicants submit a 
+single supplier will allow them to have additional transparency, allowing for scheduling 
+and planning teams to coordinate to optimise profiling schedules. The Applicants 
+submit this in turn will minimise noise and disruption to nearby communities, 
+particularly in more densely populated areas such as those adjacent to Queensland 
+Rail’s South East Queensland network. 
+Interested party views 
+4.44. Loram agrees that the current scheduling of services could benefit from greater 
+coordination. However, Loram submits the current timeslots of scheduling is largely 
+driven by the projected tonnage, maintenance conflicts and closures of Aurizon’s 
+network. 
+4.45. In response, the Applicants submit this observation is a consequence of the 2 parties 
+separately contracting for services. The Applicants submit this inefficiency is 
+anticipated to be avoided through the joint nature of the Proposed Conduct. 
+ACCC view 
+4.46. The ACCC considers that there may be a public benefit in reduced disruptions and 
+schedule inefficiencies. However, the ACCC notes that this public benefit is reliant on 
+both Applicants selecting the same supplier and there being transparency from the 
+supplier regarding their capacity to conduct rail profiling activities at particular times. 
+ACCC conclusion on public benefit 
+4.47. The ACCC considers that the Proposed Conduct is likely to result in public benefits 
+from: 
+• 
+increased competition for the provision of rail profiling services due to the 
+Applicants’ aggregated profiling requirements and the scope and duration of the 
+agreements sought 
+• 
+increased potential for innovation and the deployment of new technologies in 
+Australia due to overseas technological improvements 
+
+
+ 
+15 
+• 
+transactional and contract cost savings due to reduced duplication and the 
+significant costs involved in rail profiling tender processes 
+• 
+environmental benefits due to less equipment manufacturing being required, fuel 
+use savings and consequent reductions in carbon emissions, dependent on a 
+single tenderer winning. 
+4.48. The ACCC considers that the Proposed Conduct may result in public benefits from 
+reduced disruptions and schedule inefficiencies in the event that the Proposed 
+Conduct joint procurement process leads to one supplier being selected for both 
+Applicants. 
+Public detriments 
+4.49. The Act does not define what constitutes a public detriment. The ACCC adopts a 
+broad approach. This is consistent with the Tribunal which has defined it as: 
+…any impairment to the community generally, any harm or damage to the aims 
+pursued by the society including as one of its principal elements the achievement of 
+the goal of economic efficiency.17 
+4.50. The Applicants submit that the Proposed Conduct is not likely to result in any public 
+detriment on the basis that it facilitates a preferrable outcome for rail profiling 
+suppliers, participation for all potential suppliers is to be voluntary and no collective 
+boycott activity is proposed, and the Proposed Conduct is limited to a narrowly defined 
+set of services in that it only relates to collective procurement of rail profiling services 
+in Queensland. 
+4.51. Joint tendering by competitors has the ability in theory to result in public detriments by 
+reducing competition between suppliers and thus raising prices in the long term. The 
+ACCC has considered that the Proposed Conduct is likely to result in minimal public 
+detriment because: 
+• 
+Participation in the Proposed Conduct for all potential suppliers is voluntary (that 
+is, they will still be free to approach each Applicant individually and each Applicant 
+is able to continue to contract individually) and there is no collective boycott 
+proposed. 
+• 
+The Proposed Conduct is limited to a narrowly defined single service, rail profiling, 
+in the broader supply of rail maintenance services. 
+4.52. Therefore, for the reasons outlined in this determination, the ACCC is satisfied that the 
+Proposed Conduct is likely to result in a public benefit and that this public benefit 
+would outweigh any likely detriment to the public from the Proposed Conduct.  
+Length of authorisation   
+4.53. The Act allows the ACCC to grant authorisation for a limited period of time.18  This 
+enables the ACCC to be in a position to be satisfied that the likely public benefits will 
+outweigh the detriment for the period of authorisation. It also enables the ACCC to 
+ 
+17  
+Re 7-Eleven Stores Pty Limited (1994) ATPR 41-357 at 42,683. 
+18  
+Subsection 91(1) 
+
+
+ 
+16 
+review the authorisation, and the public benefits and detriments that have resulted, 
+after an appropriate period. 
+4.54. In this instance, the Applicants seek authorisation for 15 years.  
+4.55. The ACCC considers that the time period sought in the current application is 
+appropriate. This is because of the high capital cost of rail profiling and track 
+maintenance, as well as the long planning cycles involved in procurement activities 
+and the design, manufacture and commissioning of a purpose-built plant. The ACCC 
+also notes that generally rail profiling services in Australia are acquired under long-
+term contracts. 
+4.56. Accordingly, the ACCC has decided to grant authorisation for 15 years. 
+5. Determination 
+The application 
+5.1. On 6 November 2024, the Applicants lodged application AA1000684 with the ACCC, 
+seeking authorisation under subsection 88(1) of the Act.  
+5.2. The Applicants seek authorisation to engage in the following conduct: 
+(a) jointly conduct a tender process for rail profiling services, including joint 
+preparation and issuance of requests for proposals, joint evaluation of tender 
+responses and joint negotiation of terms 
+(b) enter into and give effect to agreements with the preferred supplier(s), either jointly 
+or individually on the same or similar agreed terms and conditions 
+(c) if required, consult with each other and make joint decisions regarding the ongoing 
+administration and operation of certain aspects of the agreements during the term 
+of the agreements. The matters discussed may include scheduling of rail profiling 
+activities, supplier performance and other reviews, the exercise of contract options, 
+events materially impacting performance by the supplier, and changes to or 
+breaches of terms and conditions 
+(the Proposed Conduct). 
+The authorisation test  
+5.3. Under subsections 90(7) and 90(8) of the Act, the ACCC must not make a 
+determination granting an authorisation unless it is satisfied in all the circumstances 
+that the Proposed Conduct would result, or be likely to result in a benefit to the public 
+and the benefit would outweigh the detriment to the public that would result, or be 
+likely to result, from the Proposed Conduct.  
+5.4. For the reasons outlined in this determination, the ACCC is satisfied, in all the 
+circumstances, that the Proposed Conduct would be likely to result in a benefit to the 
+public and the benefit to the public would outweigh the detriment to the public that 
+would result or be likely to result from the Proposed Conduct, including any lessening 
+of competition.  
+
+
+ 
+17 
+5.5. Accordingly, the ACCC has decided to grant authorisation. 
+Conduct which the ACCC has decided to authorise  
+5.6. The ACCC has decided to grant authorisation AA1000684 to allow Queensland Rail 
+Limited and Aurizon Network Pty Ltd to engage in the joint tender process for rail 
+profiling services as defined above at paragraph 5.2 of this determination.  
+5.7. The ACCC has decided to grant authorisation in relation to Division 1 of Part IV of the 
+Act, and section 45 of the Act.  
+5.8. The ACCC has decided to grant authorisation AA1000684 for 15 years until 1 May 
+2040. 
+6. Date authorisation comes into effect 
+6.1. This determination is made on 9 April 2025. If no application for review of the 
+determination is made to the Australian Competition Tribunal it will come into force on 
+1 May 2025. 

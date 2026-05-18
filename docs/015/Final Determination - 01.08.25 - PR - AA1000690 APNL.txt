@@ -1,0 +1,924 @@
+ 
+ 
+ 
+ 
+ 
+ 
+Determination  
+ 
+Application for authorisation AA1000690 
+lodged by 
+Australian Payments Network Limited and Australian Payments Plus 
+in respect of 
+conduct relating to account-to-account payments infrastructure in 
+Australia 
+ 
+Authorisation number: AA1000690 
+ 
+1 August 2025 
+ 
+ 
+ 
+ 
+
+
+ 
+1 
+Summary 
+The ACCC has decided to grant authorisation with conditions to enable Australian 
+Payments Network Limited, Australian Payments Plus Limited, members of the Bulk 
+Electronic Clearing System Framework, members of the New Payments Platform 
+Scheme and other businesses relevantly concerned in the supply, acquisition or use of 
+account-to-account payments services in Australia to meet, discuss and share 
+information for the purpose of developing a common industry approach for the future of 
+account-to-account payments infrastructure in Australia, including the future of the Bulk 
+Electronic Clearing System (BECS) and to reach (but not give effect to) an in-principle 
+agreement reflecting the common industry approach regarding the desired future state 
+of account-to-account payments. This is in line with the Government’s announcement in 
+2023 that it supported an industry-led phased transition from BECS.  
+Authorisation is granted with conditions requiring the presence of an external lawyer 
+with expertise in competition law, approved by the ACCC, at meetings and reporting to 
+the ACCC every 3 months about material activities, discussions and developments.  
+The ACCC considers that the conduct the ACCC has decided to authorise is likely to 
+result in public benefits by supporting a more timely and efficient process for the 
+modernisation of Australia’s account-to-account payments infrastructure, better 
+management of the risk associated with changes to Australia’s account-to-account 
+infrastructure framework and greater transparency about the planned future state of 
+Australia’s account-to-account infrastructure framework for both participants and non-
+participants. 
+The ACCC considers that, with the conditions, and having regard to the involvement and 
+oversight of the conduct that will be provided by the Reserve Bank of Australia and 
+Commonwealth Treasury, the conduct the ACCC has decided to authorise is not likely to 
+have a material impact on competition or otherwise is not likely to result in any material 
+public detriment. 
+The ACCC has decided to grant authorisation for 18 months until 31 January 2027.  
+ 
+1. The application for 
+authorisation  
+1.1. On 21 February 2025, Australian Payments Network Limited (AusPayNet) and 
+Australian Payments Plus Limited (AP+) (together, the Applicants) lodged application 
+for authorisation AA1000690 with the Australian Competition and Consumer 
+Commission (the ACCC). The Applicants seek authorisation for themselves and on 
+behalf of members of the Bulk Electronic Clearing System (BECS) Framework (BECS 
+Members), members of the New Payments Platform (NPP) Scheme (NPP Members) 
+and other businesses relevantly concerned in the supply, acquisition or use of account-
+to-account payments services in Australia (together, the Proposed Authorised 
+Parties). The Applicants are seeking authorisation for the Proposed Authorised Parties 
+to engage in discussion and the sharing of information to develop a common industry 
+
+
+ 
+2 
+vision regarding the future of account-to-account payments infrastructure in Australia 
+and to reach an in-principle agreement as to how that desired future state should be 
+achieved.   
+1.2. This application for authorisation was made under subsection 88(1) of the 
+Competition and Consumer Act 2010 (Cth) (the Act). If granted, an authorisation 
+provides the relevant parties with protection from legal action under the specified 
+provisions in Part IV of the Act in respect of the specified conduct. The ACCC has a 
+discretion to grant authorisation, but must not do so unless it is satisfied in all the 
+circumstances that the conduct would result, or be likely to result, in a benefit to the 
+public and that benefit would outweigh the detriment to the public that would result, or 
+be likely to result, from the conduct (ss 90(7) and 90(8) of the Act (the authorisation 
+test)). 
+1.3. The Applicants also requested interim authorisation to enable them to establish 
+processes, gather information, commence planning and prepare for the Proposed 
+Conduct while the ACCC is considering the substantive application. On 1 May 2025, 
+the ACCC granted interim authorisation in accordance with subsection 91(2) of the 
+Act.1 Interim authorisation will remain in place until the date the ACCC’s final 
+determination comes into effect, the application for authorisation is withdrawn, or until 
+the ACCC decides to revoke interim authorisation. 
+The Applicants  
+1.4. The Applicants are AusPayNet and AP+, on behalf of members of the BECS 
+Framework, members of the New Payments Platform Scheme, and other relevant 
+businesses.  
+1.5. AusPayNet is the industry association and self-regulatory body for the Australian 
+payments industry. It manages and develops regulations, procedures, policies and 
+standards governing various payments clearing and settlement systems, including the 
+BECS Framework. Each system, including BECS, is managed by a committee of 
+management with delegated powers and responsibilities. Other systems include: 
+• 
+the Australian Paper Clearing System, which deals with processing of payments 
+made using paper instruments, primarily cheques (which itself is in the process 
+of being phased out)2 
+• 
+the High Value Clearing System, which relates to the exchange of high value 
+payments between financial institutions  
+• 
+the Australian Cash Distribution and Exchange System, which governs the 
+exchange and distribution of wholesale cash. 
+1.6. AusPayNet coordinates the arrangements for clearing most payment instruments in 
+Australia, with the exception of credit cards, eftpos and BPAY.  
+1.7. BECS membership is functionality based and includes authorised deposit-taking 
+institutions and financial institutions. Tier 1 BECS Members clear and settle payments 
+ 
+1  
+See ACCC decision of 1 May 2025 available at Interim Authorisation Decision. 
+2  
+The winding down of APCS is subject to another application for authorisation currently being considered by the ACCC – 
+see Australian Payment Network Limited application for authorisation AA1000689. 
+
+
+ 
+3 
+directly using an Exchange Settlement Account held at the Reserve Bank of Australia 
+(Reserve Bank). Tier 2 BECS Members indirectly clear and settle payments using an 
+appointed representative. 
+1.8. AP+ was formed in 2022 from the amalgamation of the 3 domestic payment schemes: 
+BPAY Group, eftpos and New Payments Platform Australia (NPPA). AP+ is an unlisted 
+public company that owns, operates and manages the NPP via its subsidiary NPPA. 
+AP+ manages the infrastructure for New Payments Platform, supplies a range of NPP-
+enabled products to its members including Osko, PayID, PayTo, data rich payments 
+and international payment services and sets the fees and pricing for the wholesale 
+NPP transaction costs and other relevant charges. The Reserve Bank manages the 
+infrastructure for the settlement component of the NPP, known as the Fast Settlement 
+Service. 
+1.9. NPP Members include 14 authorised deposit-taking institutions: the Reserve Bank, 
+Australia and New Zealand Banking Group Limited, Australian Settlements Limited, 
+Bendigo and Adelaide Bank Limited, Citibank N.A., Commonwealth Bank of Australia, 
+Cuscal Limited, HSBC Bank Australia, Indue Limited, ING Bank Limited, Macquarie 
+Bank Limited, National Australia Bank Limited, Westpac Banking Corporation, Wise 
+Australia Pty Ltd.  
+The Proposed Conduct  
+1.10. In summary, the Applicants seek authorisation for 18 months for 2 or more of the 
+Proposed Authorised Parties (defined at 1.11 below) to: 
+a) meet, discuss and share information for the purpose of, and only to the extent it 
+is reasonably necessary for the development of a common industry vision, 
+supported by the Reserve Bank and Treasury, regarding the future of account-to-
+account payments infrastructure in Australia  
+b) reach an in-principle agreement as to how that desired future state of account-
+to-account payments in Australia should be achieved. 
+(the Proposed Conduct, as defined in section 2.2 at paragraph 10 of the application 
+for authorisation lodged by the Applicants on 21 February 2025). 
+1.11. The Applicants seek authorisation for themselves and for the benefit of the following 
+parties:  
+a) current and potentially future members of the BECS Framework 
+b) current and potentially future members of the NPP Scheme 
+c) other businesses that are relevantly concerned in the supply, acquisition or use 
+of account-to-account payment services in Australia that may be invited to 
+participate in roundtable discussions. 
+1.12. The meetings, discussions and information sharing will comprise: 
+a) a roundtable for discussions between the Applicants, the Reserve Bank, Treasury 
+and any invited businesses concerned in the supply, acquisition or use of 
+
+
+ 
+4 
+account-to-account payment services in Australia (together, the Roundtable 
+Members)  
+b) 2 forums, the AusPayNet PRC-Sponsored Member Workshop (the Member 
+Workshop) and the AP+ Review Standing Committee (Standing Committee) for 
+separate discussions between BECS and NPP Members. 
+1.13. The Proposed Conduct does not include final agreement on the implementation of the 
+desired future state. Any final agreement will be subject to a separate assessment 
+and, if appropriate, a separate application for authorisation. 
+1.14. The Member Workshop is comprised of BECS Members and will be AusPayNet’s 
+working group for the Proposed Conduct. The Member Workshop will provide input to 
+the roundtable via AusPayNet Payments Review Committee. 
+1.15. The Standing Committee is a subcommittee of the Move to New Payments Platform 
+Steering Committee. The Standing Committee is comprised of AP+, NPP Members 
+and, if required, may include observers from the Reserve Bank and Fast Settlement 
+Service, Treasury and AusPayNet. The Standing Committee would advise and consult 
+on specific matters relevant to the Proposed Conduct, and provide input to AP+ and 
+the roundtable.  
+1.16. The Applicants state that the Proposed Conduct will only be conducted in accordance 
+with the following structure and principles set out in section 2.8 at paragraphs 19-20 of 
+the application for authorisation (the Governance Structure). The Applicants are not 
+seeking that the Governance Structure be authorised as part of the Proposed Conduct.  
+1.17. The Governance Structure for the Proposed Conduct has been established in 
+accordance with the following principles:  
+1) First, ensuring that the Reserve Bank and Treasury will play a key role, in turn 
+ensuring that there is adequate consideration of policy issues and stakeholder 
+perspectives.  
+2) Second, each of AusPayNet and AP+ will hold separate discussions with its 
+respective members on matters that are relevant to the members of each 
+scheme. AusPayNet will rely on the Member Workshop and AP+ will rely on the 
+Standing Committee (to the extent it is constituted by AP+).  
+3) Third, matters that are of relevance to other businesses that are relevantly 
+concerned in the supply, acquisition or use of account-to-account payment 
+services in Australia will be addressed during the roundtable discussions by 
+invitation of the Roundtable Members.  
+4) Fourth, the Applicants will each ensure appropriate stakeholder engagement 
+with their respective members to ensure broad input is received from the 
+industry and stakeholders. In particular, we note that AusPayNet is planning to 
+run the PSMW and AP+ may form the ARSC, if required.  
+1.18. The Governance Structure is expected to operate as follows:  
+a) Roundtable: This will be comprised of the Roundtable Members, with AusPayNet 
+acting as host and facilitator. As stated above, the Roundtable Members may 
+invite scheme members and other businesses that are relevantly concerned in 
+
+
+ 
+5 
+the supply, acquisition or use of account-to-account payment services in 
+Australia to roundtable discussions but only on an as needed basis and if the 
+Roundtable Members determine that the topics of discussion would benefit from 
+those parties’ direct input. The roundtable will be the primary forum that guides 
+the Proposed Conduct, clarifies the future state of account-to-account payments 
+in Australia, and considers the best options for a sensible migration plan to a 
+desired future state.  
+b) The AusPayNet PRC-Sponsored Member Workshop: the Member Workshop is 
+comprised of BECS Members and will be AusPayNet’s working group for the 
+Proposed Conduct. The Member Workshop will provide input to the roundtable 
+via the Payments Review Committee (and Board as appropriate).  
+c) The AP+ Review Standing Committee: AP+ may, to the extent necessary, 
+constitute a subcommittee of the AP+ Move to New Payments Platform Steering 
+Committee to advise and consult on specific matters relevant to the Proposed 
+Conduct. The Standing Committee would provide input to AP+ and the 
+roundtable and comprise AP+, New Payments Platform Members and, if required 
+as observers or for discussions, including observers from the Reserve Bank 
+Policy and Fast Settlement Service, Treasury and AusPayNet.  
+d) AusPayNet Board and AP+ Board: the Governance Structure does not purport to 
+supersede the ultimate decision-making powers of the respective scheme 
+Boards. However, it is expected that the decision-making by the respective 
+AusPayNet and AP+ Boards will be informed by the recommendations from their 
+respective forums.  
+1.19. The Proposed Conduct includes the activities of the Roundtable, the Member 
+Workshop, and the Standing Committee only. It does not include the respective 
+company’s independent operation of their Boards or other ongoing or pre-existing 
+committees overseeing the operation of BECS or New Payments Platform.  
+1.20. The Applicants have also proposed that authorisation be subject to the following 
+conditions: 
+• 
+that a lawyer with expertise in competition law (and approved by the ACCC) 
+attend meetings of the Roundtable and committees, and is instructed to advise 
+attendees if they develop any concerns that conduct may be occurring that is 
+outside of the scope of authorisation and risks a breach of the Act 
+• 
+the Applicants will provide the ACCC (and copy to the Reserve Bank and 
+Treasury) a regular report regarding minutes of meetings of the Roundtable, 
+material activities, discussions, and/or developments that involved the Proposed 
+Conduct, and any changes to the Governance Structure or membership of the 
+committees as set out in the Governance Structure 
+• 
+no “in-principle” agreement as referred to in paragraph 10(b) of the application 
+for authorisation will be reached without the involvement of the Reserve Bank 
+and Treasury. 
+
+
+ 
+6 
+2. Background 
+2.1. Authorised deposit-taking institutions, including banks, credit unions and building 
+societies, provide a means for consumers and businesses to make payments to one 
+another. The payments system is the infrastructure used to transfer funds between 
+financial institutions, carried through various payment instruments such as cash, credit 
+cards, cheques and electronic funds transfers. 
+2.2. A payment clearing and settling process is used to facilitate the transfer of funds 
+between financial institutions and/or other payment providers. Clearing refers to the 
+cross-institutional exchange of payment information for the purpose of obtaining 
+settlement, which is the exchange of value between institutions. When payments are 
+cleared between financial institutions, obligations accrue which must be settled. 
+Settlement of these obligations occurs through a financial institution’s Exchange 
+Settlement Account3 held with the Reserve Bank.  
+2.3. In Australia, electronic transactions between financial institutions, including payroll, 
+recurring payments to merchants and some one-off account-to-account transfers are 
+typically processed via BECS. BECS was established in 1994 and in 2022/23 
+processed around three-quarters of non-cash payments by value in Australia. BECS 
+facilitates direct entry payments such as direct debits and direct credits between 
+accounts held at different Australian financial institutions. The suspension and 
+termination provisions in the BECS Regulations, which govern the participation of 
+BECS Members in the overall BECS framework, have been subject to authorisation by 
+the ACCC or its predecessor, the Trade Practices Commission, since 1994, and were 
+most recently re-authorised on 12 February 2025.4 
+2.4. Examples of the direct entry payments that BECS covers include payroll, recurring 
+payments to merchants, and some one-off account-to-account transfers. The direct 
+entry system is available for payments of up to $100 million, but is generally used for 
+day-to-day payments. Around 90 financial institutions are BECS Members, who settle 
+payments with one another in accordance with the BECS Framework, using the 
+Reserve Bank Information and Transfer System.  
+2.5. The Applicants submit that, while BECS is a reliable payment system, over time it has 
+become apparent that it has various technical limitations, including a delayed 
+settlement model that processes payments in batches and only on business days, 
+restricted messaging formats, no real time transfers, and an inability to process 
+payments 24 hours a day, 7 days a week. The Applicants state that BECS limitations 
+reflect the limitations of the technology available at the time of its development and 
+therefore it does not have the capabilities available to a modern payments system. 
+2.6. Use of BECS has been in gradual decline as more account-to-account transfer have 
+migrated to the NPP.  
+2.7. The NPP commenced development in August 2014, and was rolled out to the public in 
+February 2018 to serve as a centralised platform to facilitate real-time clearing and 
+ 
+3  
+Exchange Settlement Accounts are the means by which providers of payments services settle obligations that have 
+accrued in the clearing process. For more information, see the ‘Exchange Settlement Account Policy’, Reserve Bank of 
+Australia. 
+4  
+See ACCC Determination regarding the revocation of authorisations A91473 & A91474 and substitution of authorisation 
+AA1000678, 12 February 2025.  
+
+
+ 
+7 
+settlement of payments between participating Australian financial institutions. Unlike 
+BECS, the NPP allows for real-time, data-rich addressed payments to be made 24/7, 
+with the ability to confirm payee details to limit the risk of mistaken payments or 
+scams. Since its launch in 2018, use of the NPP has grown and as of 2022-23 it 
+annually processed over 1.3 billion transactions worth over $1.5 trillion in total. 
+However, most account-to-account payments continue to occur over the older direct 
+entry system.  
+2.8. From 2020 to 2023, AusPayNet carried out consultation with BECS Members and other 
+relevant stakeholders on the strategic direction of the BECS Framework. This 
+consultation process identified that there was support within the industry for a 
+transition from BECS to a more modern payments system and a decommissioning of 
+BECS with a set target end-date would be positive for the industry and end-users. 
+AusPayNet has announced a conditional target end-date of June 2030 for the closure 
+of the BECS Framework.  
+2.9. In June 2023, the Australian Government announced that it supported an industry-led, 
+phased transition away from BECS, with the plan to be settled by the industry led by 
+AusPayNet.5  
+Role of the Reserve Bank 
+2.10. The Reserve Bank is the primary payments system regulator. It is required to control 
+risk and promote efficiency and competition in the payments system. The Reserve 
+Bank has a presumption in favour of industry self-regulation and it only intervenes 
+where the industry is unable to address a public interest concern.6 The Reserve Bank’s 
+payment system policy is determined by the Payments System Board. The Chair of the 
+ACCC, Gina Cass-Gottlieb, is a non-executive member of the Payments Systems 
+Board.7 
+2.11. The Reserve Bank’s role is to oversee the safety and stability of payment systems that 
+are systemically important since they handle high-value payments for key financial 
+market infrastructures. There are only 2 ‘systemically important’ payment systems in 
+Australia.8 In 2023 the Reserve Bank’s oversight was extended to include prominent 
+payment systems, where an outage could cause significant economic disruption and 
+damage confidence in the financial system. BECS, the New Payments Platform, eftpos, 
+Mastercard and Visa are all prominent payment systems.  
+2.12. Under the Payment Systems (Regulation) Act 1998 (Cth), the Reserve Bank can 
+designate a payment system.9 The Reserve Bank has the power to impose an access 
+regime, make standards for or give directors to participants in a designated payment 
+system.10 BECS is not a designated payment system and therefore is currently self-
+regulated by AusPayNet. 
+ 
+5  
+Australia Government, ‘A Strategic Plan for Australia’s Payments System’, Commonwealth of Australia (June 2023), 
+accessed 23 April 2025, p.22. 
+6  
+Reserve Bank of Australia, Approach to regulation, accessed 2 July 2025. 
+7  
+Reserve Bank of Australia, Payments System Board, accessed 20 June 2025 
+8  
+The Reserve Bank has designated 2 payment systems as systemically important: the Reserve Bank Information and 
+Transfer System (RITS) and CLS Bank International (CLS). Reserve Bank of Australia, Payments System Board, Annual 
+Report 2024, accessed 2 June 2025, p.17. 
+9  
+Section 10(1), Payment Systems (Regulation Act) 1998 (Cth). 
+10  
+Section 10(2), Payment Systems (Regulations) Act 1998 (Cth) 
+
+
+ 
+8 
+The Reserve Bank’s BECS decommissioning risk assessment    
+2.13. In its ‘Strategic Plan for Australia’s Payments System’, the Government noted that the 
+transition from BECS to a modern payment system like the NPP presents both 
+opportunity and a challenge for the Australian financial system, and encouraged 
+industry to consider how ‘the process of transitioning bulk payments away from BECS 
+could be made as efficient as possible for users in minimising the cost of internal 
+system changes’.   
+2.14. On 11 March 2025, the Reserve Bank released a report entitled Decommissioning of 
+the Bulk Electronic Clearing System: RBA Risk Assessment. In this report the Reserve 
+Bank states that consensus on the desired end state of Australia’s payments 
+infrastructure is essential, and that a successful migration away from BECS will require 
+sufficient engagement and coordination to effectively plan, prioritise and sequence 
+across industry.11  
+2.15. In its risk assessment, the Reserve Bank lists 20 recommendations for the future of 
+account-to-account payments, BECS and NPP. Relevant recommendations are outlined 
+below.  
+Recommendation 1: Industry, with input from government, needs to formulate a 
+clear vision and strategic objectives for the future of the account-to-account 
+payments system that is consistent with the public interest (i.e. benefits society as 
+a whole) and considers a broader set of stakeholder requirements.  
+Recommendation 3: Industry should establish a centralised forum (compliant with 
+relevant competition laws) responsible for governance and coordination of the 
+BECS migration. The roles and responsibilities of relevant parties should be clearly 
+set out and communicated, including which industry bodies are leading and being 
+held accountable for coordination.12 
+Recommendation 4 (Holistic planning by industry): Industry needs to establish 
+high-level deliverables and milestones for achieving the vision for account-to-
+account payments, including clear prioritisation and sequencing. As part of this:  
+• 
+Risk mitigations and plans for alternative options need to be established and 
+a process akin to stage- gating implemented to guide industry’s progression.  
+• 
+The feasibility of options to achieve the overall vision/objectives needs to be 
+assessed with a degree of transparency and independence across a number 
+of agreed success criteria, including satisfying end user requirements and 
+financial viability.  
+• 
+Change management requirements on members and end users, including 
+impacts on customers and timing of other large parallel industry initiatives 
+should be considered.  
+2.16. The Reserve Bank’s report includes a range of further recommendations about risk 
+management of the migration, contingency planning, and broad consultation about the 
+ 
+11  
+Reserve Bank of Australia, ‘Decommissioning of the Bulk Electronic Clearing System: RBA Risk Assessment’, accessed 11 
+March 2025, p.12. 
+12  
+Reserve Bank of Australia, ‘Decommissioning of the Bulk Electronic Clearing System: RBA Risk Assessment’, accessed 11 
+March 2025, p.15 
+
+
+ 
+9 
+migration implementation, which requires cooperation and coordination between 
+industry participants.  
+3. Consultation 
+3.1. The ACCC invited submissions from a range of potentially interested parties including 
+BECS Members, NPP Members, industry stakeholders, regulators, and other 
+AusPayNet members. 
+3.2. The ACCC received 2 submissions, from the Commonwealth Bank of Australia 
+(CommBank) and the Customer Owned Banking Association (COBA).  
+3.3. CommBank submitted that it is strongly supportive of the Application, because the 
+CommBank wishes to ensure an orderly transition away from BECS to a new system, 
+and highlights the mitigation of various risks associated with the exit of BECS. 
+CommBank stated that public detriments arising from the Proposed Conduct would be 
+limited and mitigated by the Governance Structure.13 
+3.4. COBA submitted that while the definition of Proposed Authorised Parties in the 
+application includes its members, it does not consider that the definition includes 
+COBA itself. COBA submitted that while it does not have any immediate intention to 
+participate in the Proposed Conduct it may wish to do so in the future. COBA 
+submitted that any authorisation granted should specifically include COBA as an 
+Authorised Party.14 
+3.5. The Applicants provided a response to COBA’s submission stating that they intend to 
+consult with COBA in respect of the Proposed Conduct. The Applicants submitted that 
+COBA was not listed in the Application as a Proposed Authorised Party because its 
+members are listed as Proposed Authorised Parties, and COBA itself is an industry 
+association that is not engaged in trade or commerce for the supply or acquisition of 
+goods or services potentially in competition with other Proposed Authorised Parties 
+and therefore does not require authorisation.  
+3.6. To provide certainty to COBA in relation to any future conduct, the ACCC has included 
+COBA as an Authorised Party in this determination. 
+3.7. The Applicants also provided a letter of support for the application from the Reserve 
+Bank with their application for authorisation.15 The Reserve Bank stated that the 
+industry lacks a common vision for the future of the account-to-account payments 
+system. The Reserve Bank considers consensus on the desired end state to be 
+essential for the industry to be able to effectively manage a modernisation program of 
+this scale and avoid generating major inefficiencies and risks for the payments 
+system. The Reserve Bank stated that it would be difficult to achieve a successful and 
+orderly transition without a common vision and central industry governance and 
+coordination. 
+3.8. The Reserve Bank further stated that the role of the Reserve Bank Payments Policy 
+Department at the roundtable will be to help define and represent the public interest 
+ 
+13  
+Commonwealth Bank of Australia, interested party submission, 12 March 2025. 
+14  
+Customer Owned Banking Association, interested party submission, 7 April 2025. 
+15   See Attachment B to the Application for Authorisation, which is available on the ACCC's public register.  
+
+
+ 
+10 
+objectives that the Reserve Bank would want to see incorporated into the vision, 
+provide feedback on any industry options for a migration plan (through the lens of the 
+public interest test) and contribute to reaching an in-principle agreement as to how the 
+desired future state could be achieved. It would then be up to industry to determine its 
+own solutions, conduct appropriate cost-benefit analysis, and formulate a detailed 
+plan for reaching the desired future state with appropriate milestones, review points 
+and decision triggers.  
+3.9. On 3 July 2025, the ACCC issued a draft determination proposing to grant 
+authorisation for 18 months. A pre-decision conference was not requested following 
+the draft determination.  
+3.10. The ACCC received 3 submissions in response to its draft determination, from the ANZ 
+Banking Group Ltd, CommBank and the Applicants. Each of the submissions support 
+authorisation being granted, and submit that the Proposed Conduct will realise public 
+benefits as outlined in the draft determination of: 
+• 
+a more timely and efficient process for the modernisation of Australia’s account-
+to-account payments infrastructure   
+• 
+better management of risk in any transition 
+• 
+greater transparency for both participants and non-participants. 
+3.11. Each of the submissions in response to the draft determination also acknowledge or 
+support the conditions proposed in the draft determination. 
+3.12. Public submissions by the Applicants and interested parties are on the public register 
+for this matter.  
+4. ACCC assessment 
+4.1. The Applicants have sought authorisation for Proposed Conduct in relation to Division 
+1 of Part IV of the Act (cartel conduct) and section 45 of the Act (contracts, 
+arrangements or understandings, including concerted practices, that restrict dealings 
+or affect competition). Consistent with subsections 90(7) and 90(8) of the Act, the 
+ACCC must not make a determination granting authorisation unless it is satisfied, in all 
+the circumstances, that the conduct would result, or be likely to result, in a benefit to 
+the public and that benefit would outweigh the detriment to the public that would 
+result, or be likely to result, from the conduct. 
+Relevant areas of competition 
+4.2. To assess the likely effect of the Proposed Conduct, the ACCC identifies the relevant 
+areas of competition likely to be impacted.   
+4.3. At a broad level, BECS is one of many payment options made available by financial 
+institutions. Further, the payments system ecosystem is undergoing considerable 
+change, with new technologies and new participants providing more payment options. 
+
+
+ 
+11 
+4.4. The ACCC considers the relevant area of competition likely to be affected by the 
+Proposed Conduct is the clearing and settlement of account-to-account transactions.  
+4.5. Clearing and settlement of account-to-account transactions are necessary functions in 
+the supply of retail banking services. Accordingly, the ACCC considers that the 
+Proposed Conduct may also affect competition in the downstream markets in which 
+the Proposed Authorised Parties operate. 
+Future with and without the Proposed Conduct 
+4.6. In applying the authorisation test, the ACCC compares the likely future with the 
+Proposed Conduct that is the subject of the authorisation to the likely future in which 
+the Proposed Conduct does not occur.  
+4.7. The Applicants submit that absent the Proposed Conduct, BECS would continue to 
+wind down with the target end-date of June 2030. However, in this scenario, 
+stakeholders would only be able to rely on bilateral meetings in order to transition 
+away from BECS, and as a result would not be able to deal with matters such as: 
+• 
+arriving at a common plan for the future of account-to-account payments in 
+Australia 
+• 
+industry arriving at a view on whether decommissioning BECS is feasible or 
+appropriate 
+• 
+industry communicating jointly with the public regarding the transition  
+• 
+transparency of process and direct input by the Reserve Bank and Treasury.  
+ 
+4.8. The ACCC considers that without the Proposed Conduct, each BECS member would be 
+individually responsible for independently managing their own account-to-account 
+infrastructure frameworks, including, potentially, decisions about the manner and 
+timing of any changes to or transitioning from the BECS framework.  
+Public benefits 
+4.9. The Act does not define what constitutes a public benefit. The ACCC adopts a broad 
+approach. This is consistent with the approach of the Australian Competition Tribunal 
+(the Tribunal) which has stated that in considering public benefits:  
+…we would not wish to rule out of consideration any argument coming within the 
+widest possible conception of public benefit. This we see as anything of value to the 
+community generally, any contribution to the aims pursued by the society including as 
+one of its principal elements … the achievement of the economic goals of efficiency 
+and progress.16 
+4.10. The Applicants submit that the Proposed Conduct will result in the following public 
+benefits:  
+ 
+16  
+Re Queensland Co-operative Milling Association Ltd (1976) ATPR 40-012 at 17,242; cited with approval in Re 7-Eleven 
+Stores Pty Limited (1994) ATPR 41-357 at 42,677. 
+
+
+ 
+12 
+• 
+better planning for the migration of governance and coordination risks, capacity 
+risks and contingency planning and resilience risks associated with a disorderly 
+exit from BECS 
+• 
+better decision making by industry and regulators regarding the modernisation of 
+account-to-account payments infrastructure  
+• 
+better regulatory involvement and transparency of the BECS Framework 
+decommissioning process  
+• 
+reduced costs and inefficiencies in the monitoring and evaluation process for the 
+transition away from BECS  
+• 
+increased opportunity for the industry to develop a plan that achieves the 
+Government’s objectives of ensuring the transition away from BECS is done 
+efficiently while minimising costs. 
+4.11. The ACCC considers that the Proposed Conduct will likely result in the following public 
+benefits: 
+• 
+a more timely and efficient process for the modernisation of Australia’s account-
+to-account payments infrastructure   
+• 
+better management of risk in any transition 
+• 
+greater transparency for both participants and non-participants. 
+A more timely and efficient process 
+4.12. The Applicants submit that the Proposed Conduct will result in public benefits through 
+better decision making by industry and regulators regarding the modernisation of 
+account-to-account payments infrastructure, reduced costs and inefficiencies in the 
+monitoring and evaluation process for the transition away from BECS, and  increased 
+opportunity for the industry to develop a plan that achieves the Government’s 
+objectives of ensuring the transition away from BECS is done efficiently while 
+minimising costs.  
+4.13. The ACCC considers that while the Proposed Conduct is likely to realise these benefits, 
+these benefits contribute to the overarching public benefit of a more timely and 
+efficient process for the modernisation of Australia’s account-to-account payments 
+infrastructure. 
+4.14. This is because through facilitating broader stakeholder engagement and consultation, 
+industry and regulators are enabled to make better decisions by taking into account a 
+range of perspectives. A common approach is also likely to reduce cost duplication 
+amongst participants in formulating plans to manage the transition. 
+4.15. In this respect the ACCC notes the Reserve Bank’s conclusion in its risk assessment of 
+the decommissioning of BECS that consensus on the desired end state of Australia’s 
+payments infrastructure is essential, and that a successful migration away from BECS 
+will require sufficient engagement and coordination to effectively plan, prioritise and 
+sequence across industry. To achieve this the Reserve Bank recommended that 
+industry establish a centralised forum responsible for governance and coordination of 
+the BECS migration. 
+
+
+ 
+13 
+4.16. The ACCC considers that the Proposed Conduct supports the Reserve Bank’s 
+recommendations and is likely to result in a more efficient and inclusive agreed 
+position regarding future account-to-account payments infrastructure, including 
+through joint engagement by BECS members with the Reserve Bank and Government. 
+Better management of risk 
+4.17. The Applicant submits that the Proposed Conduct will result in better planning for the 
+migration of governance and coordination risks, capacity risks and contingency 
+planning and resilience risks associated with a disorderly exit from BECS. 
+4.18. The Reserve Bank’s risk assessment outlined the following risks associated with a 
+disorderly exit of BECS: 
+• 
+Capacity risks, as the NPP ecosystem cannot currently accommodate the timely 
+delivery of all payments currently made over BECS in regularly occurring high 
+volume scenarios. Further, planned capacity increases will not be sufficient to 
+clear and settle some larger bulk files if processed as individual transactions 
+within existing end-to-end service level agreements. 
+• 
+Contingency risks, as due to the NPP’s technical complexity it is difficult to 
+develop contingency file sharing arrangements similar to that of BECS. If 
+contingency arrangements are not developed for outages there is a risk that 
+time-critical payments makers will be unwilling to migrate these payments. 
+• 
+Resilience risks, as the Reserve Bank states that the NPP is less resilient than 
+BECS. Due to the different processing targets for BECS (transfer processed by 
+end of day) and NPP (transfer processed in near real time) the share of 
+participants experiencing unplanned outages for BECS is typically much lower 
+than for NPP.17 
+4.19. The Reserve Bank’s risk assessment states that timely and broad stakeholder 
+engagement is paramount to ensuring the BECS migration is informed by relevant 
+views and that the future state meets stakeholder needs. This includes the views of 
+end users, who are a critical stakeholder group that have largely been unaware of the 
+intention to decommission BECS to date, and to which industry stakeholders have 
+given little consideration. Critical service providers supporting future account-to-
+account payments infrastructure also need to be engaged to ensure that solutions are 
+feasible, both technically and financially. The Reserve Bank emphasises the 
+importance of the consideration of the legitimate interests of stakeholders, and notes 
+that without input from end users, industry will not be able to plan and design 
+functionalities at a price point that would enable end users to migrate.18  
+4.20. The ACCC considers that a common approach to agreeing and implementing account-
+to-account payment infrastructure is likely to reduce risk in the payments system and 
+support more efficient payment and settlement, including timeliness and certainty for 
+customers.  
+ 
+17  
+Reserve Bank of Australia, ‘Decommissioning of the Bulk Electronic Clearing System: RBA Risk Assessment’, accessed 11 
+March 2025, pp.18-24 
+18  
+Reserve Bank of Australia, ‘Decommissioning of the Bulk Electronic Clearing System: RBA Risk Assessment’, accessed 11 
+March 2025, pp.12-14 
+
+
+ 
+14 
+4.21. Without the Proposed Conduct, the ACCC considers that each BECS member would be 
+individually responsible for independently managing their own account-to-account 
+infrastructure frameworks, including, potentially, decisions about the manner and 
+timing of changes to or transitioning from the BECS framework. The ACCC considers 
+that in this scenario there would likely be greater potential for risk in this process.  
+4.22. It is also possible that BECS members would not allocate the necessary resources, 
+attention or priority to the future of account-to-account payments infrastructure, 
+absent central coordination and the associated greater confidence in the future state 
+of account-to account payments infrastructure that the Proposed Conduct is likely to 
+provide.  
+4.23. As such, the ACCC considers the Proposed Conduct is likely to result in public benefits 
+in the form of better planning and less risk of disorderly changes to Australia’s 
+account-to-account infrastructure framework, including the potential transition from 
+BECS to a new account-to-account infrastructure framework.  
+Greater transparency 
+4.24. The Applicants submit that the Proposed Conduct is likely to result in public benefits 
+through better regulatory involvement and transparency of the BECS Framework 
+decommissioning process. 
+4.25. As noted above, the Reserve Bank supports timely and broad stakeholder engagement 
+in transitioning to the future of account-to-account processing. The ACCC considers 
+that through supporting wide stakeholder engagement and the ability to share 
+information, the Proposed Conduct could result in greater transparency about the 
+future state of account-to-account payments infrastructure for both participants and 
+non-participants. 
+4.26. The ACCC considers that the presence of the Reserve Bank and Treasury within the 
+proposed Governance Structure and Roundtable will likely allow for the input of these 
+important regulators into the transition and shape industry’s approach, and likely allow 
+for greater regulatory oversight.   
+4.27. The ACCC considers the Proposed Conduct is likely to result in greater transparency 
+(for participants and non-participants) about the planned future state for account-to-
+account payments infrastructure and process for migration. While the ACCC notes that 
+the Proposed Conduct includes discussions to be had regarding transparency and 
+information reporting (and as such there remains uncertainty as to the precise level of 
+transparency), the ACCC nevertheless considers that the Conduct is more likely to lead 
+to transparency and opportunities for input and consultation by parties likely to be 
+impacted by any transition. The ACCC considers that the reporting condition outlined 
+at 1.20 provides sufficient certainty to realise this benefit. 
+Public detriments 
+4.28. The Act does not define what constitutes a public detriment. The ACCC adopts a 
+broad approach. This is consistent with the Tribunal which has defined it as: 
+
+
+ 
+15 
+…any impairment to the community generally, any harm or damage to the aims 
+pursued by the society including as one of its principal elements the achievement of 
+the goal of economic efficiency.19 
+4.29. The ACCC has considered the following public detriments: 
+• 
+development of an industry position that does not address broader public 
+interest considerations 
+• 
+reduced competition between Participants 
+• 
+likelihood of an increased risk of facilitating anti-competitive conduct beyond 
+that authorised. 
+Development of an industry position that does not address broader 
+public interest considerations 
+4.30. The ACCC recognises the importance of the future state of account-to-account 
+payments infrastructure in Australia and the significant impact any changes it will have 
+on many stakeholders. Reinforcing the importance of this, the ACCC also notes that, 
+as discussed at paragraphs 2.14 to 2.16, the Reserve Bank recommends that the 
+industry’s strategic objectives for the future of account-to-account payments in 
+Australia are consistent with public interest considerations such as safety, resilience, 
+competition, cost-effectiveness and access.  
+4.31. The ACCC considers that if the development of a common industry position about the 
+future of account-to-account payments infrastructure in Australia was to be reached in 
+a manner that did not have regard to the broad range of industry stakeholders likely to 
+be impacted, that this may reduce the likelihood of an effective way forward being 
+developed, which supports the broader public interest considerations identified by the 
+Reserve Bank.  
+4.32. In this respect, the ACCC’s clear expectation is that the Applicants will involve a range 
+of direct and indirect stakeholders in the process, including critical service providers 
+and end users, in their consultation and consider the legitimate interests of these 
+stakeholders when developing the future account-to-account payments system. 
+Should this expectation to consider the needs of end users not be met, there is an 
+increased risk of these users being reluctant or unable to migrate, potentially 
+undermining an orderly transition.  
+4.33. The ACCC also recognises the broader public interest and policy context surrounding 
+account-to-account payments services in Australia, and the importance of the Reserve 
+Bank and Treasury’s involvement in respect of the Proposed Conduct.  
+4.34. The ACCC considers that the likelihood of this public detriment being material is 
+unlikely because: 
+• 
+The Proposed Authorised parties represent a broad cross section of 
+stakeholders including any businesses that are relevantly concerned in the 
+supply, acquisition or use of account-to-account services in Australia.  
+ 
+19  
+Re 7-Eleven Stores Pty Limited (1994) ATPR 41-357 at 42,683. 
+
+
+ 
+16 
+• 
+The Proposed Conduct, in accordance with the Governance Structure, is subject 
+to oversight through the participation of the Reserve Bank and Commonwealth 
+Treasury which is likely to support: 
+o participation by a broad cross section of stakeholders in the Proposed 
+Conduct 
+o the interests of those stakeholders who do not participate directly in the 
+Proposed Conduct being represented 
+o broader public interest considerations being prioritised in considering the 
+future state of account-to-account payments infrastructure in Australia.  
+• 
+The condition of authorisation set out at paragraph 5.10 that requires quarterly 
+reporting to the ACCC regarding progress and discussions will provide oversight 
+and transparency of the progress of discussions. 
+4.35. Further, implementation of any in-principle agreement on the future of account-to-
+account payments infrastructure in Australia will be the subject of a separate 
+application for authorisation. The extent to which any agreed position does not 
+address broader public interest consideration, including the impact of implementing 
+any agreed position on the broad range of relevant stakeholders, will be relevant 
+considerations for the ACCC in assessing any future application. This in itself is likely 
+to support the Applicants and Authorised Parties having regard to these broader public 
+interest considerations in reaching any in-principle agreement under the Proposed 
+Conduct the subject of the current application. 
+Reduced competition between participants 
+4.36. As a general proposition, the ACCC considers that any coordination between 
+competitors leads to a reduction in competition in some form, and this constitutes a 
+public detriment. The ACCC also considers that collaboration and sharing of 
+information between competitors has the potential to reduce competition between 
+them.  
+4.37. However, the ACCC does not consider that the Proposed Authorised Parties having 
+greater visibility about their competitors’ views about the future of account-to-account 
+payments infrastructure in Australia, or reaching an in-principle agreement about this 
+future state, is likely to materially impact the way they compete in the downstream 
+markets in which they operate.  
+4.38. The ACCC considers that an efficient transition to the future state of account-to-
+account payments infrastructure in Australia is important to maintain stability in 
+downstream markets. As discussed at paragraphs 4.12 to 4.23 the ACCC considers 
+the Proposed Conduct is likely to support better planning and lower the risk of 
+disorderly changes to Australia’s account-to-account infrastructure framework, 
+providing greater certainty for downstream markets. 
+4.39. For these reasons, the ACCC considers that the Proposed Conduct is not likely to 
+result in any material public detriment in the form of reduced competition between 
+participants to the Proposed Conduct. 
+
+
+ 
+17 
+Increased risk of facilitating anti-competitive conduct beyond that 
+authorised 
+4.40. The ACCC considers that public detriments may arise if the Proposed Conduct creates 
+or enhances the potential for coordinated and anti-competitive conduct on other 
+matters that are beyond the scope of the Proposed Conduct.  
+4.41. The ACCC considers that discussions and the sharing of information between the 
+Proposed Authorised Parties pursuant to the Proposed Conduct may increase the 
+opportunities for parties to discuss and coordinate on other matters which may affect 
+competition in retail banking more broadly.  
+4.42. The ACCC notes that such conduct would not fall within the scope of the Proposed 
+Conduct and may constitute a breach of the Act. 
+4.43. However, the ACCC considers that the likelihood of this public detriment resulting from 
+the Proposed Conduct is likely to be immaterial, because the Proposed Conduct is 
+narrow in scope, only relating to the development of a common industry vision 
+regarding the future of account-to-account payments infrastructure in Australia and 
+the in-principle agreement as to how that desired future state should be achieved. In 
+addition, the Proposed Conduct is subject to oversight through the participation of the 
+Reserve Bank and Treasury. 
+4.44. The ACCC considers that the likelihood of this public detriment resulting from the 
+Proposed Conduct is further mitigated by the conditions of authorisation set out at 
+paragraph 5.10. Specifically, the ACCC has decided to impose a condition of 
+authorisation that requires that an external lawyer with competition law expertise 
+attend all relevant meetings and immediately advise the attendees if, during the course 
+of the meeting, they develop concerns that there is conduct occurring that is outside 
+the scope of the authorisation and risks breaching the Act. In addition, the ACCC has 
+decided to impose a condition of authorisation that requires quarterly reporting to the 
+ACCC regarding progress and discussions, ensuring oversight and transparency of the 
+matters discussed by the Proposed Authorised Parties. 
+Balance of public benefit and detriment  
+4.45. For the reasons outlined in this determination, and with the conditions below, the 
+ACCC is satisfied that the Proposed Conduct is likely to result in a public benefit and 
+that this public benefit would outweigh any likely detriment to the public from the 
+Proposed Conduct.  
+5. Determination 
+The application 
+5.1. On 21 February 2025, the Applicants lodged application AA1000690 with the ACCC, 
+seeking authorisation under subsection 88(1) of the Act.  
+
+
+ 
+18 
+5.2. The Applicants seek authorisation for 18 months for 2 or more of the Proposed 
+Authorised Parties to discuss and share information for the purpose of, and only to the 
+extent it is reasonably necessary for the development of a common industry vision, 
+supported by the Reserve Bank and Treasury, regarding the future of account-to-
+account payments infrastructure in Australia and to reach an in-principle agreement as 
+to how that desired future state should be achieved.  
+The authorisation test  
+5.3. Under subsections 90(7) and 90(8) of the Act, the ACCC must not make a 
+determination granting an authorisation unless it is satisfied in all the circumstances 
+that the Proposed Conduct would result, or be likely to result in a benefit to the public 
+and the benefit would outweigh the detriment to the public that would result, or be 
+likely to result, from the Proposed Conduct.  
+5.4. For the reasons outlined in this determination, and with the conditions below, the 
+ACCC is satisfied, in all the circumstances, that the below Conduct would be likely to 
+result in a benefit to the public and the benefit to the public would outweigh the 
+detriment to the public that would result or be likely to result from the Conduct, 
+including any lessening of competition.  
+5.5. Accordingly, with the conditions, the ACCC has decided to grant authorisation. 
+Conduct which the ACCC has decided to authorise  
+5.6. The ACCC grants authorisation AA1000690, with conditions, to the Applicants and the 
+following parties: 
+a) current and future members of the Bulk Electronic Clearing System framework  
+b) current and future members of the New Payments Platform Scheme  
+c) the Customer Owned Banking Association  
+d) other businesses that are relevantly concerned in the supply, acquisition or use 
+of account-to-account services in Australia 
+(collectively with the Applicants, the Authorised Parties). 
+5.7. The ACCC grants authorisation for the Authorised Parties to: 
+a) meet, discuss and share information for the purpose of, and only to the extent 
+reasonably necessary for, developing a common industry approach for the future 
+of account-to-account payments infrastructure, including the future of the Bulk 
+Electronic Clearing System, and  
+b) reach (but not give effect to) an in-principle agreement reflecting the common 
+industry approach regarding the desired future state of account-to-account 
+payments 
+(the Conduct). 
+
+
+ 
+19 
+5.8. Authorisation has not been sought, and is not granted, to give effect to any agreement 
+reflecting the common industry approach regarding the desired future state of 
+account-to-account payments. 
+5.9. The ACCC may specify conditions in an authorisation. The legal protection provided by 
+the authorisation does not apply if any conditions are not complied with.20 
+5.10. Authorisation is granted with the following conditions: 
+1) Condition 1 – presence of competition lawyer: The Applicants will engage an 
+external lawyer with expertise in competition law, and approved by the ACCC, to 
+attend meetings of the Roundtable, and scheme-specific committees (being the 
+AusPayNet Member Workshop and, if formed, the AP+ Standing Committee) with 
+instructions to immediately advise the attendees if, during the course of a 
+meeting, they develop concerns that there is conduct occurring that is outside 
+the scope of the authorisation and risks breaching the Act.  
+2) Condition 2 – reporting condition: The Applicants will provide each 3 months, in 
+a form suitable for publication on the ACCC’s public register, a report to the 
+ACCC, the Reserve Bank and Commonwealth Treasury setting out minutes of 
+meetings of the Roundtable, material activities, discussions, and/or 
+developments in the previous period that involved the conduct enabled by this 
+authorisation, and any changes to the Governance Structure or membership of 
+the committees as set out in the Governance Structure. 
+5.11. The ACCC may authorise a Committee or Division of the ACCC, a member of the ACCC 
+or a member of the ACCC staff to exercise a decision making function under the 
+conditions of this authorisation on its behalf. 
+5.12. The ACCC grants authorisation in relation to Division 1 of Part IV of the Act, and 
+section 45 of the Act.  
+5.13. The ACCC grants authorisation AA1000690 for 18 months until 31 January 2027. 
+5.14. This determination is made on 1 August 2025. If no application for review of the 
+determination is made to the Australian Competition Tribunal it will come into force on 
+23 August 2025.  
+ 
+ 
+20  
+Section 88(3) of the Act. 

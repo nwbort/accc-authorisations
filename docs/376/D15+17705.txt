@@ -1,0 +1,420 @@
+ 
+ 
+ 
+ 
+ 
+Determination  
+Applications for authorisation 
+ 
+lodged by 
+ 
+Racing and Wagering Western Australia 
+ 
+in respect of 
+ 
+international pooling arrangements 
+ 
+ 
+Date: 12 February 2015 
+ 
+Authorisation numbers: A91460-A91462 
+ 
+ 
+ 
+ 
+Commissioners: Sims 
+Rickard 
+Schaper 
+Cifuentes 
+Court 
+Featherston 
+Walker 
+
+
+ 
+ 
+Determination A91460 – A91462 
+1 
+Summary 
+The ACCC has decided to grant authorisation to Racing and Wagering Western 
+Australia (RWWA) to continue to give effect to, or enter and give effect to 
+international pooling arrangements for the transmission of bets by RWWA’s 
+customers into pools operated by overseas wagering operators.   
+The ACCC grants authorisation for seven years. 
+ 
+The application for authorisation 
+1. On 17 September 2014, RWWA lodged applications for authorisation to: 
+ 
+enter into and give effect to an agreement with HKJC Horse Race Betting 
+Limited (HKJC), a subsidiary of the Hong Kong Jockey Club (the HKJC 
+Agreement). This agreement will govern RWWA's participation in the 
+totalisator pool operated by HKJC. 
+ 
+continue to give effect to its international pooling arrangements with 
+wagering operators in New Zealand, Singapore and South Africa. 
+ 
+to make and/or give effect to potential international pooling arrangements 
+with other overseas wagering operators on substantially the same terms, 
+and 
+ 
+extend or enter into any new arrangements at the expiry of any of the 
+existing arrangements.  
+2. RWWA identified six specific provisions in relation to the HKJC Agreement and 
+other international pooling agreements that may raise concerns under the 
+Competition and Consumer Act 2010 (Cth) (the CCA) (the Specified Provisions): 
+a. 
+Pooling services are supplied to RWWA on condition that RWWA also 
+acquires: 
+(i) pooling services from a third party hub (Hub Requirement) 
+(ii) broadcast services from telecasters authorised by the overseas wagering 
+operators (Broadcast Provision)  
+b. 
+the overseas wagering operators will allow broadcast services to be 
+provided to RWWA on the condition that they are only used in the course of 
+RWWA accepting approved bet types within a defined territory (Broadcast 
+Restriction) 
+
+
+ 
+ 
+Determination A91460 – A91462 
+2 
+c. 
+RWWA must comply with and be subject to the overseas wagering 
+operator’s betting rules and may only offer the same bet types and odds on 
+the Races1 as those offered by the host to its customers (Same Rule 
+Provision) 
+d. 
+RWWA must comply with legislation regulating the wagering activities of the 
+host and in doing so must not transmit bets made from outside an approved 
+territory or from people who are existing customers of the host (Geographic 
+Restriction) 
+e. 
+RWWA must not offer incentives, discounts, rebates, bonuses or credits 
+relating to placements of bets unless that incentive program is approved by 
+the host (Rebate Provisions). 
+3. RWWA is seeking authorisation for seven years. 
+The applicants and relevant parties 
+4. RWWA is a body corporate established under the Racing and Wagering Western 
+Australia Act 2003 (WA).  It is the controlling statutory authority for thoroughbred, 
+harness and greyhound racing in Western Australia.  RWWA is licensed to offer 
+off-course totalisator betting services and also offers fixed odds wagering on 
+sports, racing and other events in Western Australia. 
+5. The Hong Kong Jockey Club (the Club) owns and manages horse racing tracks 
+in Hong Kong and operates horse racing events, and through its subsidiaries 
+engages in horse race betting, football betting and lottery operations. The Club 
+operates on a not-for-profit basis.  HKJC is a wholly owned subsidiary of the 
+Club. 
+6. The New Zealand Racing Board is the sole provider of totalisator services in New 
+Zealand.  
+7. Phumelela Gold Enterprises and Phumelela Gaming and Leisure Limited provide 
+totalisator services in South Africa.  
+8. Singapore Turf Club is the sole licensed provider of totalisator services in 
+Singapore. 
+Background 
+Wagering 
+9. In Australia, wagering is traditionally divided into pari-mutuel wagering and fixed 
+odds wagering (also known as ‘bookmaking’). Recently, other forms of wagering 
+have been introduced, such as tote odds bookmaker betting (a derivative of pari-
+mutuel wagering schemes) and betting exchanges. Wagering primarily occurs on 
+racing and sports events. 
+ 
+                                               
+1  Means the horse races of Race Meetings to be conducted by the Hong Kong Jockey Club in Hong Kong. 
+
+
+ 
+ 
+Determination A91460 – A91462 
+3 
+Pari-mutuel wagering 
+10. Pari-mutuel or totalisator wagering was, until recently, the main form of wagering 
+in Australia. 
+11. In pari-mutuel wagering, an operator establishes ‘totalisator pools’ for individual 
+racing and sporting events. All pari-mutuel wagering bets accepted by the 
+operator on the relevant event are consolidated into the totalisator pool created 
+for that event, and the pari-mutuel operator deducts from the pool a 
+predetermined commission percentage. The remainder of the pool is divided by 
+the number of units bet on the successful outcome to arrive at the dividend per 
+unit wagered. Therefore, the final odds are not calculated until after the close of 
+betting on the relevant event, and the odds for a pari-mutuel wager can continue 
+to vary until the close of betting. 
+12. Pari-mutuel wagering is classified as either on-course or off-course, depending 
+on whether the betting takes place within a racecourse. The vast majority of pari-
+mutuel turnover in Australia is off-course, that is, processed by operators who 
+may accept bets from people not physically present at a racecourse.  
+13. In each Australian state and territory, one operator is licensed to conduct off-
+course pari-mutuel wagering and may operate totalisator pools. These operators 
+are known as totalisator agency boards, or more commonly, TABs.  
+Pooling arrangements 
+14. Pooling (or ‘co-mingling’) arrangements allow TABs in multiple jurisdictions to 
+combine their respective totalisator pools for particular events, instead of 
+operating their own individual, smaller pools for those events. This generally 
+involves a ‘host’ TAB with a large pool offering pooling services, for a fee, to one 
+or more ‘guest’ TABs. This arrangement allows TABs to access larger totalisator 
+pools, which provides increased liquidity resulting in more stable odds.  
+15. Pooling also enables guest TABs to offer pari-mutuel wagering that their 
+customers would not otherwise be able to access. This is because some events 
+may not generate sufficient interest in a particular jurisdiction to justify the TAB in 
+that jurisdiction establishing a totalisator pool for that event. 
+Domestic pooling 
+16. Pooling arrangements exist domestically in Australia, with TABs in most states 
+and territories pooling into a totalisator pool operated by Tabcorp or a totalisator 
+pool offered by TattsBet.  
+17. TABs in Victoria, Western Australia and the Australian Capital Territory combine 
+their respective pools on particular events into Tabcorp’s SuperTAB totalisator 
+pool for those events. TABs in Queensland, South Australia, Tasmania and the 
+Northern Territory combine their respective pools on particular events into Tatts 
+Group Limited’s TattsBet totalisator pool for those events. A separate pool 
+operates in NSW due to different regulatory and industry approval requirements 
+in that jurisdiction. 
+
+
+ 
+ 
+Determination A91460 – A91462 
+4 
+International pooling 
+18. As in domestic pooling, international pooling allows a wagering operator to offer 
+pari-mutuel wagering on events that might not garner sufficient local interest to 
+justify the operator offering a stand-alone totalisator pool. Therefore, international 
+pooling arrangements enable overseas wagering operators to offer pari-mutuel 
+wagering on Australian events and in this case, enable RWWA to offer its 
+customers pari-mutuel wagering on foreign events. 
+19. RWWA currently has international pooling arrangements with wagering operators 
+in New Zealand, Singapore and South Africa and transmits bets to the relevant 
+international pools through the SuperTAB pool operated by Tabcorp Wagering 
+Manager (Vic) Pty Ltd.  The ACCC considered RWWA’s participation in the 
+SuperTAB Pool, including the International Pool Requirement and Foreign 
+Totalisator provisions in 2012.2 
+Consultation  
+20. The ACCC invited submissions from 51 interested parties seeking comment on 
+the applications for authorisation.  The ACCC did not receive any submissions. 
+ACCC assessment  
+21. The ACCC’s assessment of the proposed arrangements is in accordance with 
+the relevant net public benefits tests3 contained in the CCA. 
+22. In its assessment of the applications the ACCC has taken into account:   
+ 
+the applications and supporting submission received from RWWA4 
+ 
+other relevant information available to the ACCC, including information 
+from consideration of relevant previous matters.5  
+ 
+the likely future without the arrangements that are the subject of the 
+authorisation.6 In particular, the ACCC considers that without the 
+Specified Provisions, overseas wagering operators would be unlikely to 
+enter into or renew pooling arrangements with RWWA and RWWA would 
+be unable to participate in international pooling arrangements 
+                                               
+2  A91323 – A91328, Tabcorp Wagering Manager (Vic) was authorised to give effect to 
+agreements governing the participation of ACTTAB and RWWA in the SuperTAB Pool, 
+including International Pool Requirement and Foreign Totalisator provisions.   
+3  Subsections 90(5A), 90(5B), 90(6), 90(7) and 90(8) of the CCA. 
+4  Please see the ACCC’s Public Register for more details, including a list of parties consulted. 
+5  See: A91419 - A91424, the ACCC granted authorisation to Tabcorp & Ors to give effect, or 
+make and give effect to a number of international pooling arrangements; N96031 the 
+notification was in relation to arrangements where Ubetpro would supply wagering software 
+services on condition that customers use the interface services of a nominated intermediary 
+hub to acquire Tabcorp’s wagering services. The notification was allowed to stand on 13 
+August 2012; Notifications N96121 – N96122 were allowed to stand on 4 October 2012. The 
+notifications were in relation to arrangements where Tabcorp would supply pari-mutuel 
+pooling services to overseas wagering operators on condition that the operators acquire 
+interface services from a nominated intermediary hub; In 2012, the ACCC granted 
+authorisation A91323 – A91328, Tabcorp Wagering Manager (Vic). Similar arrangements 
+were authorised on 9 September 2009 albeit without the international elements (A91127 – 
+A91165). 
+6  For more discussion see paragraphs 5.20-5.23 of the ACCC’s Authorisation Guidelines. 
+
+
+ 
+ 
+Determination A91460 – A91462 
+5 
+ 
+the relevant areas of competition likely to be affected by the 
+arrangements, particularly competition for the provision of wagering 
+services to the Australian public  
+ 
+the seven year authorisation period requested and 
+ 
+that it did not receive any submissions in relation to the applications.  
+Public benefits 
+23. The ACCC considers that these international pooling arrangements are likely to 
+result in public benefits from: 
+ 
+providing punters with access to larger, more liquid pools  
+ 
+ preventing revenue being lost from bets being placed with an overseas 
+wagering operator 
+ 
+providing additional racing products on which Western Australian punters 
+can bet. 
+24. The ACCC is satisfied, based on the information before it that the arrangements 
+are likely to result in some public benefit. 
+Public detriments 
+25. The ACCC has previously considered similar restrictions7 in relation to 
+international pooling arrangements and is of the view that any detriment from the 
+Specified Provisions is likely to be limited because: 
+ 
+there is little, if any relevant competition between RWWA and overseas 
+wagering operators 
+ 
+some of the restrictions merely ensure compliance with the jurisdiction’s 
+legislation or regulations and 
+ 
+the arrangements do not prevent competition between totalisators and 
+corporate bookmakers. 
+Balance of public benefit and detriment 
+26. For the reasons outlined in this determination, on balance, the ACCC considers 
+that the proposed arrangements are likely to result in public benefit that would 
+outweigh any public detriment, including from any lessening of competition. 
+Accordingly, the ACCC is satisfied that the relevant net public benefit tests are 
+met. 
+                                               
+7  A91419-A91424, Tabcorp Wagering Manager (Vic) Pty Ltd, 29 October 2014. 
+
+
+ 
+ 
+Determination A91460 – A91462 
+6 
+Determination 
+The application 
+27. Applications A91460 – A91462 were made using Forms A, B and E of 
+Schedule 1, of the Competition and Consumer Regulations 2010.  The 
+Applications were made under subsections 88(1A), 88(1) and 88(8) of the CCA.  
+RWWA is seeking authorisation to continue to give effect to, and to make and 
+give effect to, current and future international pooling arrangements. 
+28. Authorisation is sought as the proposed arrangements may contain a cartel 
+provision, a provision that has or may have the purpose or effect of substantially 
+lessening competition, or an exclusionary provision within the meaning of section 
+45 of the CCA. Authorisation is also sought as the proposed arrangements may 
+result in conduct that constitutes exclusive dealing. 
+The net public benefit test 
+29. For the reasons outlined in this determination, the ACCC is satisfied, pursuant to 
+sections 90(5A), 90(5B), 90(6) and 90(7) of the CCA, that, in all the 
+circumstances, the likely benefits to the public resulting from the making and/or 
+giving effect to international pooling arrangements that contain the Specified 
+Provisions will outweigh the detriment to the public constituted by any lessening 
+of competition that is likely to result from those international pooling 
+arrangements. 
+30. The ACCC is also satisfied pursuant to section 90(8) of the CCA that, in all the 
+circumstances, the making and/or giving effect to international pooling 
+arrangements that contain the Specified Provisions is likely to result in such a 
+benefit to the public that the arrangements should be allowed to be made and/or 
+given effect to. 
+Conduct authorised 
+31. The ACCC  grants authorisation A91460 – A91462 to RWWA to: 
+  make an agreement with HKJC that contains any of the Specified 
+Provisions (as set out at paragraph 2), and give effect to the Specified 
+Provisions  
+ continue to give effect to any or all of the Specified Provisions contained 
+in existing international pooling arrangements with wagering operators 
+in Singapore, South Africa and New Zealand 
+ to make international pooling arrangements with overseas wagering 
+operators which contain any of the Specified provisions, and to give 
+effect to those Specified Provisions, and 
+ extend, or enter into new international pooling arrangements with 
+overseas wagering operators that contain any of the Specified 
+Provisions, and to give effect to those Specified Provisions, at the expiry 
+of any of the arrangements identified above. 
+32. The ACCC grants authorisation until 12 February 2022. 
+
+
+ 
+ 
+Determination A91460 – A91462 
+7 
+Conduct not authorised 
+33. The ACCC cannot grant authorisation to provide protection from legal action in 
+other jurisdictions (to the extent that this may be necessary). 
+34. The ACCC does not grant authorisation for RWWA to make or give effect to any 
+provisions of agreements that may contravene the CCA, other than the Specified 
+Provisions.  
+Interim authorisation 
+35. At the time of lodging the application RWWA requested interim authorisation to 
+make and give effect to the HKJC Agreement and to continue to give effect to its 
+existing international guesting agreements. 
+36. The ACCC granted interim authorisation under subsection 91(2) of the CCA on 
+24 September 2014. for RWWA to: 
+ make and give effect to the Specified Provisions in an agreement with 
+HKJC and 
+ continue to give effect to any or all of the Specified Provisions in existing 
+international pooling arrangements with wagering operators in 
+Singapore, South Africa and New Zealand. 
+37. Interim will remain in place until the date the ACCC’s final determination comes 
+into effect or until the ACCC decides to revoke interim authorisation.  
+Date authorisation comes into effect 
+38. This determination is made on 12 February 2015.  If no application for review of 
+the determination is made to the Australian Competition Tribunal (the Tribunal), it 
+will come into force on 6 March 2015. 
+
+
+ 
+ 
+Determination A91460 – A91462 
+8 
+Attachment A - Summary of relevant statutory tests 
+Subsections 90(5A) and 90(5B) provide that the ACCC shall not authorise a provision 
+of a proposed contract, arrangement or understanding that is or may be a cartel 
+provision, unless it is satisfied in all the circumstances that: 
+ 
+the provision, in the case of subsection 90(5A) would result, or be likely 
+to result, or in the case of subsection 90(5B) has resulted or is likely to 
+result, in a benefit to the public; and 
+ 
+that benefit, in the case of subsection 90(5A) would outweigh the 
+detriment to the public constituted by any lessening of competition that 
+would result, or be likely to result, if the proposed contract or 
+arrangement were made or given effect to, or in the case of subsection 
+90(5B) outweighs or would outweigh the detriment to the public 
+constituted by any lessening of competition that has resulted or is likely 
+to result from giving effect to the provision. 
+Subsections 90(6) and 90(7) state that the ACCC shall not authorise a provision of a 
+proposed contract, arrangement or understanding, other than an exclusionary provision, 
+unless it is satisfied in all the circumstances that: 
+ 
+the provision of the proposed contract, arrangement or understanding in 
+the case of subsection 90(6) would result, or be likely to result, or in the 
+case of subsection 90(7) has resulted or is likely to result, in a benefit to 
+the public; and 
+ 
+that benefit, in the case of subsection 90(6) would outweigh the 
+detriment to the public constituted by any lessening of competition that 
+would result, or be likely to result, if the proposed contract or 
+arrangement was made and the provision was given effect to, or in the 
+case of subsection 90(7) has resulted or is likely to result from giving 
+effect to the provision. 
+Subsection 90(8) states that the ACCC shall not: 
+ 
+make a determination granting: 
+i. 
+an authorization under subsection 88(1) in respect of a provision of a 
+proposed contract, arrangement or understanding that is or may be 
+an exclusionary provision; or 
+ii. an authorization under subsection 88(7) or (7A) in respect of 
+proposed conduct; or 
+iii. an authorization under subsection 88(8) in respect of proposed 
+conduct to which subsection 47(6) or (7) applies; or 
+iv. an authorisation under subsection 88(8A) for proposed conduct to 
+which section 48 applies; 
+unless it is satisfied in all the circumstances that the proposed provision or 
+the proposed conduct would result, or be likely to result, in such a benefit to 
+the public that the proposed contract or arrangement should be allowed to 
+be made, the proposed understanding should be allowed to be arrived at, or 
+the proposed conduct should be allowed to take place, as the case may be; 
+or 
+
+
+ 
+ 
+Determination A91460 – A91462 
+9 
+ 
+make a determination granting an authorization under subsection 88(1) 
+in respect of a provision of a contract, arrangement or understanding that 
+is or may be an exclusionary provision unless it is satisfied in all the 
+circumstances that the provision has resulted, or is likely to result, in 
+such a benefit to the public that the contract, arrangement or 
+understanding should be allowed to be given effect to. 
+ 

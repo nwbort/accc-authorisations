@@ -1,0 +1,557 @@
+ 
+ 
+ 
+Determination 
+Application for revocation of authorisations A91203 & 
+A91213 and substitution of new authorisations 
+A91464 & A91465 
+ 
+lodged by 
+ 
+Australian Payments Clearing Association Limited 
+ 
+in respect of 
+ 
+certain provisions in the regulations for the 
+Australian Paper Clearing System 
+ 
+Date: 12 February 2015 
+ 
+Authorisation numbers: A91464 & A91465 
+ 
+ 
+ 
+ 
+Commissioners: Sims 
+Rickard 
+Schaper 
+Cifuentes 
+Court 
+Featherston 
+Walker 
+
+
+Determination A91464 & A91465 
+1 
+Summary 
+The ACCC has decided to grant re-authorisation to the Australian Payments 
+Clearing Association in relation to the suspension and termination provisions of 
+its Australian Paper Clearing System regulations.  
+The ACCC grants re-authorisation until 6 March 2025. 
+The applications for authorisation 
+1. On 29 October 2014, the Australian Payments Clearing Association (APCA) lodged 
+with the ACCC applications for the revocation of authorisations A91203 & A91213 
+and the substitution of authorisations A91464 & A91465 for the ones revoked  
+(re-authorisation). Re-authorisation was sought because the existing authorisations 
+are due to expire on 7 May 2015. 
+2. On 15 December 2014 the ACCC issued a draft determination proposing to re-
+authorise the arrangements for ten years.  
+The conduct 
+3. APCA seeks re-authorisation of the following provisions of its regulations in relation 
+to its Australian Paper Clearing System (APCS):  
+ 
+4.14 - Suspension 
+ 
+4.15 – 4.19  - Effect of Suspension 
+ 
+4.20 - Termination 
+ 
+4.21 - Effect of Termination 
+ 
+11.11- Financial Claims Scheme Processing Requirements 
+ 
+12.5 - Failure to Settle – Suspension 
+(the suspension and termination provisions). 
+4. The Trade Practices Commission (now the ACCC) first authorised APCA’s APCS 
+regulations in 1993. The ACCC re-authorised aspects of the arrangements in 2005 
+and 2010. 
+The applicant – APCA  
+5. APCA is a public company limited by guarantee, incorporated on 18 February 
+1992. APCA’s charter, as set out in its constitution, is: 
+(a) to enable competition and innovation, promote efficiency, and control and 
+manage risk in the Australian payments system, and to generate and collate 
+ideas and information in support of that objective; and  
+(b)  to facilitate industry collaboration, self-regulation and system-wide 
+standards, and to co-ordinate the operation of effective payment systems.  
+6. APCA does not process payments. It co-ordinates and manages payments clearing 
+arrangements for each of the clearing systems it administers. Individual institutions 
+are responsible for their own clearing operations and must conduct their operations 
+according to APCA’s rules as set out in the regulations and procedures for each of 
+APCA’s clearing systems. These clearing systems are discussed further below. 
+
+
+Determination A91464 & A91465 
+2 
+7. APCA’s Board is comprised of three independent directors (including the Chair), 
+one director appointed by the Reserve Bank of Australia (RBA), the CEO of APCA 
+(non-voting) and a number of directors appointed by APCA members (currently 
+eight directors are appointed by APCA members). 
+Background 
+Payments, clearing and settlement 
+8. In Australia, banks, building societies, credit unions, some card organisations and 
+some major retailers provide a means for individuals and businesses to make 
+payments to each other and thus transfer financial assets of value. The institutional 
+infrastructure within which such transactions occur and which give effect to the 
+transactions is referred to as the payment system. A payment system carries 
+payment messages (in the form of payment instruments such as cheque, credit 
+card etc) via delivery mechanisms, which result in the transfer of funds from one 
+party’s account to another’s. 
+9. Where the parties to transactions within a payment system maintain accounts with 
+different payment organisations, a payments clearing and settling process is 
+required between the payment organisations. Clearing and settling allows payment 
+organisations to reflect the changes in their customers’ accounts and for value to 
+pass between the payment organisations to reflect the net effect of the transactions 
+upon the value of financial assets held by each payment organisation.  
+10. Clearing involves the cross-institutional exchange of individual payment messages 
+for the purpose of obtaining settlement. Settlement is the exchange of value 
+between institutions. 
+11. Settlement in Australia is achieved through transfers of Exchange Settlement 
+Account balances held with the RBA. For transactions encompassed by APCS, 
+settlement is deferred, taking place on the morning of the next business day. 
+Deferred settlement systems carry an inherent risk of an institution processing a 
+third party transaction and then not receiving settlement from the third party’s 
+organisation. The APCS regulations include processes to deal with situations 
+where an institution fails to settle. These procedures have been approved by the 
+RBA under the Payment Systems and Netting Act 1998 and the Cheques Act 1986.  
+Membership of APCA 
+12. Membership of APCA is open to participants in and operators of Australian 
+payment systems which are recognised by the Board of APCA to meet a set of 
+recognition criteria. APCA currently has two classes of members, voting members 
+and operator members.  
+13. Voting membership confers rights in relation to governance of APCA including 
+rights to appoint or elect directors and vote at company meetings. Voting members 
+include: 
+ 
+appointing members, being participants in three or more recognised 
+Australian Payment Systems with a payment system market share of at 
+least 5 per cent 
+ 
+electing members, being participants in at least one recognised Australian 
+Payment System, irrespective of payment system market share, and 
+ 
+the RBA.  
+
+
+Determination A91464 & A91465 
+3 
+14. Operator members are administrators or operators of a recognised Australian 
+Payment System or operators of other entities (such as a purchased payment 
+facility) determined by APCA’s Board from time to time. Operator members have 
+rights to engage in and contribute to discussion of industry issues and policy 
+development but may not vote at general meetings or participate in the election or 
+appointment of directors. 
+15. APCA oversees six payments system frameworks (five clearing systems including 
+APCS and one payments infrastructure system) as described further below. Most 
+voting members of APCA are also day to day operational participants in one or 
+more of APCA’s payments system frameworks. Participants in a framework who 
+are members of APCA have the ability to appoint committees of management for 
+the framework and vote at meetings of such committees. The rights and obligations 
+of each framework participant member vary from framework to framework and may 
+also depend upon the participant’s category of membership within the framework.  
+Australian Paper Clearing System (APCS) 
+16. The APCS coordinates, manages and ensures the implementation and operation of 
+effective systems, policies and procedures for the processing of payments made 
+using paper instruments, primarily cheques.  
+17. Financial institutions and other businesses may participate in the clearing and 
+settlement of paper transactions by becoming members of APCS. Currently, there 
+are 68 APCS members, referred to as APCS Framework Participants. A full list of 
+APCS members is at Attachment A. 
+18. Entitlement to membership is functionally based. That is, members must be 
+“issuers” or “collectors” (or represent and settle for such bodies) of payment 
+instruments cleared under the APCS regulations. Members can participate in APCS 
+in three capacities according to whether they directly clear and directly settle to the 
+system for their own obligations (Tier 1A members), appoint a representative to 
+clear on their behalf while settling directly (Tier 1B members), or appoint a 
+representative to clear and settle on their behalf (i.e. indirectly clear and settle) 
+(Tier 2 members).  
+19. New APCS members pay an entrance fee of $6,600. After this initial fee, the price 
+of APCS membership is currently $10,000 per annum plus a proportionate 
+corporate fee set according to the member’s payment system market share. Tier 1 
+members also pay an annual framework fee, currently $10,000. An operational 
+change fee of $34,000 is levied on members that require other members to deliver 
+items to a new BSB (Bank-State-Branch) address. 
+20. The APCS standards are set out in the APCS regulations. The APCS regulations 
+encompass membership criteria, suspension and termination provisions, 
+representation arrangements, fees, the management committee of the system, 
+member meetings, settlement and dispute resolution.  
+The termination and suspension provisions  
+21. APCA has sought re-authorisation for particular provisions within the APCS 
+regulations, specifically clauses 4.14, 4.15 – 4.19, 4.20, 4.21, 11.11 and 12.5: 
+ 
+Clause 4.14, Suspension: permits the APCS Management Committee to 
+suspend a member for a number of reasons, including if requested by any 
+relevant prudential supervisor; by agreement with the member; if the 
+
+
+Determination A91464 & A91465 
+4 
+member no longer satisfies the membership requirements; for insolvency; 
+and for breach of obligations without satisfactory explanation or rectification. 
+ 
+Clauses 4.15 – 4.19, Effect of Suspension: provides for the consequences 
+of a suspension of APCS membership. Suspended members are not 
+entitled to participate in the APCS, clear and settle items in accordance with 
+the APCS regulations and procedures, vote at any APCS meetings or be 
+represented on the APCS Management Committee.  In lieu of suspending a 
+member, the APCS Management Committee may impose conditions of 
+membership on the member, including changing the capacity in which the 
+member can participate in the APCS or varying the procedures relating to 
+the exchange of items addressed to, or drawn on, the member.  
+ 
+Clause 4.20, Termination: establishes the circumstances and processes by 
+which a member of APCS may cease to be a member. In particular, the 
+APCA Board may terminate a membership of APCS if a suspension event 
+has occurred and not been remedied, the Board has consulted with any 
+relevant prudential supervisor and the member has had an opportunity to 
+make submissions to the Board regarding the termination. The APCA Board 
+is not required to give any reasons for such a decision. Membership can 
+also be terminated where a member resigns, becomes insolvent, is wound 
+up, dissolved or otherwise ceases to exist.  
+ 
+Clause 4.21, Effect of Termination: provides for the consequences of a 
+termination of APCS membership. Any member who resigns or whose 
+membership is terminated is not entitled to effect exchanges in accordance 
+with the APCS regulations and procedures.   
+ 
+Clause 11.11, Financial Claims Scheme Processing Requirements: 
+provides for automatic suspension of APCS membership for any member 
+which is subject to a declaration made by the Minister under section 16AD 
+of the Banking Act 1959. This provision relates to claims made under the 
+Financial Claims Scheme, designed to protect depositors of authorised 
+deposit-taking institutions (banks, building societies and credit unions) and 
+policyholders of general insurance companies from some potential losses 
+due to the failure of these institutions.1 
+ 
+Clause 12.5, Failure to Settle – Suspension: provides for the automatic 
+suspension of APCS membership if a member fails to settle. 
+Other payments systems managed by APCA 
+22. APCA is also currently responsible for four other payment clearing systems. These 
+are:  
+ 
+the Bulk Electronic Clearing System (BECS) relating to bulk direct entry low 
+value transactions, allowing businesses (such as for example utility 
+companies) to make arrangements to direct debit and/or credit large 
+numbers of customers’ accounts on a regular basis 
+ 
+the Consumer Electronic Clearing System (CECS) which provides minimum 
+standards to protect and enhance the security, integrity and efficiency of 
+ATM and EFTPOS interchanges 
+                                                            
+1  http://www.apra.gov.au/crossindustry/fcs/Pages/default.aspx 
+
+
+Determination A91464 & A91465 
+5 
+ 
+the High Value Clearing System (HVCS) relating to the exchange of high 
+value payments between financial institutions, providing an efficient and 
+secure electronic payments mechanism for the finance industry, and 
+ 
+the Australian Cash Distribution and Exchange System (ACDES) which 
+governs the exchange and distribution of wholesale cash.   
+Consultation 
+23. The ACCC tests the claims made by an applicant in support of its application for 
+authorisation through an open and transparent public consultation process. 
+24. Before the draft determination, the ACCC invited submissions from a range of 
+potentially interested parties including members of APCS, other Australian payment 
+system participants, Choice and regulators. Submissions in support of the 
+application were received from the Commonwealth Bank of Australia (CBA) and 
+Australian Securities and Investments Commission (ASIC). No submissions were 
+received that object to the re-authorisation. No submissions were received in 
+response to the draft determination.  
+25. The views of APCA and the interested parties are discussed in the ACCC’s 
+assessment of the arrangements. Copies of public submissions may be obtained 
+from the ACCC’s website www.accc.gov.au/authorisationsregister. 
+ACCC assessment 
+26. The ACCC’s assessment of the re-authorisation of the suspension and termination 
+provisions is in accordance with the relevant net public benefit tests2 contained in 
+the Competition and Consumer Act 2010 (the CCA). 
+27. In its evaluation of the application the ACCC has taken into account: 
+ 
+the application and submissions received from interested parties 
+ 
+the information available to the ACCC from consideration of previous 
+matters3 
+ 
+the likely future without the conduct for which authorisation in sought.4 In 
+particular, the ACCC considers that absent the conduct for which 
+authorisation has been sought APCS members could continue to 
+collectively set minimum standards to protect and facilitate the clearing and 
+settling of paper transactions, but without the suspension and termination 
+provisions. This is due to the risk that these provisions may breach the 
+CCA, and 
+ 
+the relevant areas of competition likely to be affected by the provisions. 
+APCA seeks re-authorisation for provisions of the APCS regulations 
+concerning termination and suspension of APCS membership. On this basis 
+the ACCC has confined its assessment of the applications to the clearing 
+and settlement of paper transactions.   
+                                                            
+2  Subsections 90(6), 90(7), 90(5A) and 90(5B), 90(8).  
+3  See previous applications for authorisation of the APCS arrangements A91203 & A91213 (2009), 
+A90932 & A90933 (2004) and A90550, A90551 & A90552 (1993). 
+4  For more discussion see paragraphs 5.16-5.23 of the ACCC’s Authorisation Guide. 
+
+
+Determination A91464 & A91465 
+6 
+Public benefit 
+28. APCA submits that the suspension and termination provisions of the APCS 
+regulations result in a benefit to the public by contributing to the system’s integrity 
+and efficacy. 
+29. APCA argues that to function well, the economy requires the secure and efficient 
+processing of paper transactions between financial institutions through a clearing 
+framework of the kind constituted by the regulations and procedures for APCS. This 
+clearing framework contributes towards protecting and enhancing the integrity of 
+payments clearance and settlement, and reducing risk within the payments system. 
+APCA submits that it also contributes towards the efficiency with which payment 
+instructions are cleared, and the timeliness and certainty with which value is 
+provided to customers.  
+30. APCA contends that it can only play its part effectively if its members operate in 
+accordance with APCA’s regulations and procedures for APCS and that 
+suspension and termination provide “last resort” sanctions to ensure compliance. 
+APCA argues that without these sanctions, the efficacy and integrity of APCS 
+would be diminished and the confidence of its participants would be reduced.  
+31. ASIC and the CBA similarly submit that the existing authorisations have proven 
+beneficial through the preservation of security, efficiency and integrity in the 
+processing of paper transactions and that the suspension and termination 
+provisions are an integral part of the broader APCS regulations. ASIC further 
+submits that the collective setting of rules governing the APCS reduces transaction 
+costs as these agreements would otherwise be negotiated bilaterally.  
+32. The ACCC considers that the suspension and termination provisions are likely to 
+continue to result in public benefits through the protection of the security, efficiency 
+and integrity of APCS. In particular, the ACCC accepts that without the ability of 
+APCS members to self-enforce compliance with the standards established by 
+APCA (through the ability to suspend or terminate membership for non-compliance) 
+the operational efficiency of APCS could be undermined. At the extreme, this could 
+compromise the industry’s ability to centrally coordinate the clearing and settlement 
+of paper transactions.  
+33. The ACCC also considers that, to the extent that the collective setting of clearing 
+and settlement requirements for paper transactions results in lower transaction 
+costs than bilateral negotiation of these requirements, such transaction cost 
+savings are likely to constitute a public benefit. 
+Public detriment 
+34. APCA submits that the suspension and termination provisions and the APCS 
+system in general are unlikely to lead to significant public detriment, in particular 
+because: 
+ 
+nothing in the APCS regulations and manual restricts APCS members in 
+competing for the business of end users of paper payments services; and 
+ 
+the existence of APCS does not preclude institutions from establishing other 
+clearing arrangements outside the scope of the APCS regulatory 
+infrastructure.  
+
+
+Determination A91464 & A91465 
+7 
+35. APCA further submits that access to APCS is and will continue to be available to 
+potential members on reasonable and clearly understood terms. APCA contends 
+that APCS does not discriminate between different institutional types: banks, non-
+bank financial institutions and other bodies corporate can participate provided they 
+meet the specified eligibility criteria and comply with applicable terms and 
+conditions.  
+36. ASIC submits that the suspension and termination provisions do not place 
+unreasonable requirements on members and there are a number of checks and 
+balances in place to mitigate against any potential anti-competitive misuse. 
+37. The ACCC notes that exclusion from the APCS system would not preclude an 
+institution from establishing other direct clearing and settling arrangements outside 
+the APCS arrangements. However, the institution would likely need to negotiate 
+bilateral agreements with other participants outside of the APCS arrangements to 
+do so. Given that members operate under the APCS system, it would likely be 
+significantly more difficult for institutions excluded from the APCS to negotiate such 
+agreements outside of the APCS in the future. In addition, such bilateral negotiation 
+is likely to be more costly for the institution to negotiate and more difficult to 
+manage than participating in the APCS. 
+38. Therefore, the ACCC considers that exclusion from the APCS would have an 
+adverse effect on the financial institution concerned and potentially could make it 
+very difficult for the institution to directly clear and settle paper transactions. Absent 
+appropriate checks and balances on the use of the suspension and termination 
+provisions this has the potential to result in anti-competitive detriment.  
+39. However, the ACCC considers that the suspension and termination provisions do 
+not place unreasonable requirements on members and that there are adequate 
+checks and balances on the manner in which they are employed, including: 
+ 
+if a member is subject to prudential supervision, the prudential supervisor 
+must be consulted prior to the APCA Board terminating the member’s APCS 
+membership 
+ 
+the representation of the RBA on the APCA Board and the right for the RBA 
+to be represented on the APCS Management Committee responsible for 
+managing the day-to-day operations of APCS 
+ 
+the suspension and termination provisions can only be invoked in limited 
+circumstances, namely: 
+o for suspension - if requested by any relevant prudential supervisor; 
+by agreement with the member; if the member no longer satisfies 
+the membership requirements; for insolvency; or for breach of 
+obligations without satisfactory explanation or rectification 
+o for termination - on resignation of the member, the member 
+becoming insolvent, being wound-up or ceasing to be engaged in 
+interchange activities, or if the member has been suspended and the 
+event leading to suspension has not been remedied by the member 
+ 
+the ability of the APCS Management Committee to impose conditions on a 
+member (including changing the capacity in which that member may 
+participate in the APCS, or varying any provision of the procedures relating 
+to the exchange of items addressed to or drawn on that member) in lieu of 
+suspension.  
+
+
+Determination A91464 & A91465 
+8 
+40. The ACCC notes that since the suspension and termination provisions of the APCS 
+regulations were introduced and first authorised in 1993, they have never been 
+used and no concerns with the arrangements have been raised with the ACCC 
+during this time.  
+41. The ACCC also considers that even if used, to the extent that suspension or 
+termination may adversely affect the APCS member concerned, given the number 
+of competing service providers this may not significantly affect competition more 
+generally.  
+Balance of public benefit and detriment  
+42. For the reasons outlined in this determination the ACCC is satisfied that the likely 
+benefit to the public would outweigh the likely detriment to the public including the 
+detriment constituted by any lessening of competition. Accordingly, the ACCC is 
+satisfied that the relevant net public benefit tests are met. 
+Length of authorisation 
+43. APCA is seeking re-authorisation for ten years. The ACCC previously granted  
+re-authorisation to the relevant APCS regulations for periods of five years, after 
+initially granting authorisation in 1993 without imposing a time limit. Where 
+arrangements have already been in place for a period of time the ACCC may 
+consider it appropriate to grant authorisation for a longer period.5 Given the 
+ACCC’s conclusion on the balance of public benefits and public detriments and the 
+fact that the ACCC (previously the TPC) has authorised similar APCS related 
+regulations since 1993, the ACCC is granting authorisation for ten years. 
+Determination 
+The application 
+44. On 29 October 2014, the Australian Payments Clearing Association (APCA) lodged 
+with the ACCC applications for the revocation of authorisations A91203 & A91213 
+and the substitution of authorisations A91464 & A91465 for the ones revoked. The 
+applications were made using Form FC Schedule 1 of the Competition and 
+Consumer Regulations 2010. The applications were made under subsection 91C of 
+the CCA, for authorisation of the following provisions of its regulations in relation to 
+its Australian Paper Clearing System (APCS):  
+ 
+4.14 - Suspension 
+ 
+4.15 – 4.19  - Effect of Suspension 
+ 
+4.20 - Termination 
+ 
+4.21 - Effect of Termination 
+ 
+11.11- Financial Claims Scheme Processing Requirements 
+ 
+12.5 - Failure to Settle – Suspension 
+                                                            
+5  See for example, Australian Payments Clearing Association Limited - Revocation and 
+Substitution - A91434 & A91435, in which authorisation in relation to the Consumer Electronic 
+Clearing System was granted for ten years, and Australian Payments Clearing Association 
+Limited – Revocation and Substitution – A91281, A91282 & A91283, in which authorisation in 
+relation to the High Value Clearing System was granted for ten years.  
+
+
+Determination A91464 & A91465 
+9 
+The net public benefit test 
+45. For the reasons outlined in this determination, the ACCC considers, pursuant to 
+subsections 90(6), 90(7), 90(5A) and 90(5B), that in all the circumstances the 
+proposed suspension and termination provisions for which re-authorisation is 
+sought are likely to result in a public benefit that would outweigh the detriment to 
+the public constituted by any lessening of competition arising from the conduct. The 
+ACCC is also satisfied, pursuant to subsection 90(8), that the proposed suspension 
+and termination provisions for which re-authorisation is sought are likely to result in 
+such a benefit to the public that the conduct should be allowed to take place. 
+Conduct for which the ACCC grants authorisation 
+46. The ACCC revokes authorisations A91203 & A91213 and substitutes 
+authorisations A91464 & A91465 for the ones revoked. The re-authorisation is for 
+APCA’s suspension and termination provisions listed in paragraph 44. The 
+authorisations are in respect of the suspension and termination provisions as they 
+stand at the time authorisation is granted. Any changes to the suspension and 
+termination provisions during the term of the authorisations would not be covered 
+by the authorisations. 
+47. Authorisation is granted until 6 March 2025.  
+Date authorisation comes into effect 
+48. This determination is made on 12 February 2015. If no application for review of the 
+determination is made to the Australian Competition Tribunal, the determination will 
+come into force on 6 March 2015. 
+ 
+
+
+Determination A91464 & A91465 
+10 
+Attachment A – Current APCS members 
+AMP Bank Limited 
+JPMorgan Chase Bank, National Association 
+Arab Bank Australia Limited 
+Macquarie Bank Limited 
+Australia and New Zealand Banking Group Limited 
+Maitland Mutual Building Society Limited 
+Australian Settlements Limited 
+Mecu Limited 
+B&E Ltd 
+Mega International Commercial Bank Co, Ltd 
+Bananacoast Community Credit Union Ltd 
+Members Equity Bank Pty Limited 
+Bank of America, National Association 
+Mizuho Corporate Bank, Ltd 
+Bank of China 
+National Australia Bank Limited 
+Bank of China (Australia) Limited 
+New England Credit Union Ltd 
+Bank of Queensland Limited 
+Newcastle Permanent Building Society Ltd 
+Bank of Sydney Ltd 
+Oversea-Chinese Banking Corporation Limited 
+Bank of Tokyo-Mitsubishi UFJ, Ltd (The) 
+Police Bank Ltd 
+Bendigo and Adelaide Bank Limited 
+Police Financial Services Limited, Trading as BankVic 
+BNP Paribas 
+Police & Nurses Limited 
+BNP Paribas Securities Services 
+QT Mutual Bank Ltd 
+Capricornia Ltd (The) 
+Queensland Police Credit Union Limited 
+Citigroup Pty Limited 
+Queensland Professional Credit Union Limited 
+Commonwealth Bank of Australia 
+Rabobank Australia Limited 
+Community First Credit Union Limited 
+Railways Credit Union Limited 
+Community Mutual Ltd 
+Reserve Bank of Australia 
+Credit Union Australia Limited 
+Royal Bank of Scotland plc. (Australia Branch) (The) 
+Cuscal Limited 
+SGE Credit Union Limited 
+Deutsche Bank AG 
+Southern Cross Credit Union Limited 
+ECU Australia Ltd 
+State Street Bank and Trust Company 
+Greater Building Society Ltd 
+Summerland Credit Union Limited 
+Heritage Building Society Limited 
+Suncorp-Metway Limited 
+Hongkong and Shanghai Banking Corporation Limited, Australia 
+Taiwan Business Bank, Sydney Branch 
+HSBC Bank Australia Limited 
+Teachers Mutual Bank Limited 
+
+
+Determination A91464 & A91465 
+11 
+Hume Building Society Limited 
+United Overseas Bank Limited 
+IMB Ltd 
+Uniting Financial Services 
+Indue Ltd 
+Victoria Teachers Limited, Trading As Victoria Teachers Mutual 
+Bank 
+Industrial and Commercial Bank of China Limited 
+Warwick Credit Union Ltd 
+ING Bank (Australia) Limited 
+Westpac Banking Corporation 
+ING Bank NV (Sydney Branch) 
+Wide Bay Australia Ltd 
+ 

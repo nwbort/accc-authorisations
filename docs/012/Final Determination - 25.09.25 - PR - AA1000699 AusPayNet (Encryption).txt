@@ -1,0 +1,1030 @@
+ 
+ 
+ 
+ 
+ 
+ 
+Determination  
+ 
+Application for authorisation AA1000699 
+lodged by 
+Australian Payments Network Limited 
+in respect of 
+the migration of the Australian card payments system to Advanced 
+Encryption Standard  
+Authorisation number: AA1000699 
+ 
+25 September 2025 
+ 
+ 
+ 
+
+
+ 
+1 
+Summary 
+The ACCC has decided to grant authorisation to enable Australian Payments Network 
+Limited (AusPayNet) and members of the Issuers and Acquirers Community to make and 
+give effect to agreements and share information on certain aspects of a program of work 
+to migrate the Australian card payments system from the Triple Data Encryption 
+Standard (TDES), which is an encryption standard currently widely used in the Australian 
+payments ecosystem, to the Advanced Encryption Standard (AES). AES is considered to 
+be a more secure encryption standard than TDES. 
+The ACCC considers that AusPayNet and its members coordinating in relation to a 
+program of work to migrate from TDES to AES is likely to result in public benefits by 
+supporting:  
+• 
+a more timely and efficient process for migration  
+• 
+the associated increase in security of card payments data being realised more 
+quickly than would otherwise be the case.  
+The ACCC considers that industry stakeholders coordinating in relation to moving to the 
+new encryption standard is not likely to result in any material public detriments.  
+The ACCC has decided to grant authorisation until 24 September 2033.  
+1. The application for 
+authorisation  
+1.1. On 7 May 2025, Australian Payments Network Limited (AusPayNet) lodged application 
+for authorisation AA1000699 with the Australian Competition and Consumer 
+Commission (the ACCC). AusPayNet is seeking authorisation for 8 years for itself and 
+current and future members of the Issuers and Acquirers Community (IAC Members) 
+to make and give effect to agreements and share information on certain aspects of a 
+program of work to migrate the Australian card payments system from Triple Data 
+Encryption Standard (TDES), which is an encryption standard currently widely used in 
+the Australian payments ecosystem, to the more secure Advanced Encryption 
+Standard (AES).  
+1.2. This application for authorisation was made under subsection 88(1) of the 
+Competition and Consumer Act 2010 (Cth) (the Act). If granted, an authorisation 
+provides the relevant parties with protection from legal action under the specified 
+provisions in Part IV of the Act in respect of the specified conduct. The ACCC has a 
+discretion to grant authorisation, but must not do so unless it is satisfied in all the 
+circumstances that the conduct would result, or be likely to result, in a benefit to the 
+public and that benefit would outweigh the detriment to the public that would result, or 
+be likely to result, from the conduct (ss 90(7) and 90(8) of the Act (the authorisation 
+test)). 
+
+
+ 
+2 
+AusPayNet and IAC Members 
+1.3. AusPayNet is the industry association and self-regulatory body for the Australian 
+payments industry. AusPayNet manages and develops regulations, procedures, 
+policies and standards governing various payments clearing and settlement systems 
+in Australia including the Issuers and Acquirers Framework (the IAC Framework).1  
+1.4. The IAC Framework is a payment clearing and settlement system created by 
+AusPayNet to set minimum standards for conduct and settlement procedures for 
+transactions between banks carried across ATM and card payment networks 
+(including Visa, Mastercard, American Express and eftpos).   
+1.5. Membership of AusPayNet is open to participants in (and operators of) Australian 
+payment systems. It has over 150 members and participants, including financial 
+institutions, card schemes, merchants, and other payments industry stakeholders. 
+1.6. The IAC Framework is comprised of the Issuers and Acquirers Community Regulations 
+and Code Set which set out the governance structure and rights and obligations of IAC 
+Members as well as the minimum security standards (including encryption standards), 
+interoperability standards, value-added services and operational provisions that apply 
+to all card payments within the Issuers and Acquirers Community (the IAC). The 
+minimum standards are intended to protect and enhance the security, integrity and 
+efficiency of Australian card payments. 
+1.7. There are 4 types of IAC Members: 
+• 
+IA participants which include issuers (financial institutions such as banks and 
+credit unions which supply account holders with payment cards), acquirers 
+(businesses including banks and other financial institutions that process card 
+transactions on behalf of their merchant clients to collect payments from 
+consumers), and institutions representing one or more other issuers and 
+acquirers 
+• 
+the Reserve Bank of Australia (the Reserve Bank) 
+• 
+operator members which are businesses that operate or administer an approved 
+card payment system 
+• 
+affiliate members which are constitutional corporations that are engaged in the 
+business of providing goods or services to, or other significant participation in, 
+the Australian card payments industry but which are not directly involved in the 
+making of, or giving effect to, ATM and eftpos transactions.  
+1.8. All acquirers in Australia are represented in the IAC, and AusPayNet estimates that 
+over 90% of issuers are members of the IAC. The 2 primary issuers that are not 
+members of the IAC are HSBC Bank Australia Limited (HSBC) and ING Bank (Australia) 
+Limited (ING). However, both HSBC and ING are members of other AusPayNet 
+frameworks and therefore, are members of AusPayNet. 
+ 
+1  
+Other systems AusPayNet governs include: the Australian Paper Clearing System, the Bulk Electronic Clearing System, the 
+High Value Clearing System and the Australian Cash Distribution and Exchange System. 
+
+
+ 
+3 
+1.9. In response to an information request from the ACCC about what consultation 
+AusPayNet had undertaken, or intended to undertake, with issuers and acquirers who 
+are not IAC Members,2 AusPayNet submitted that: 
+• 
+As AusPayNet members, both HSBC and ING have access to member-only 
+publications which contain updates on the AES migration program, have quarterly 
+one to one meetings with AusPayNet’s membership engagement team to discuss 
+matters of interest including the AES migration program, and have access to 
+webinars prepared by AusPayNet’s AES project team prepared to inform 
+AusPayNet’s members on the AES migration program. 
+• 
+Most non-IAC members in the card industry would have existing relationships 
+with schemes and IAC Members for their issuing, acquiring and related activities 
+and therefore, would have insights into the AES migration program from those 
+relationships. 
+The Proposed Conduct  
+1.10. AusPayNet is seeking authorisation on behalf of itself and current and future IAC 
+Members to engage in the following conduct, for 8 years: 
+a) making and giving effect to agreements comprising provisions with respect to: 
+i. 
+key milestones for the delivery of the migration to AES, namely: 
+• 
+sunrise dates by which all new equipment, devices and components 
+must meet the level of AES enablement required by the project  
+• 
+sunset dates by which TDES will no longer be accepted 
+ii. 
+agreement between card scheme IAC Members to waive penalties for 
+members that do not comply with rules to implement Key Blocks by a 
+particular date  
+iii. 
+a process of industry testing for IA participants’ migration to AES 
+(including an industry pilot involving a subset of IA participants) 
+b) sharing information to monitor progress, report issues and develop solutions to 
+issues pertaining to the above provisions for the sole purpose of facilitating the 
+migration to AES 
+(together, the Proposed Conduct).  
+1.11. In response to an information request from the ACCC about the proposed agreement 
+between card scheme IAC Members to waive penalties (paragraph a(ii) of the 
+Proposed Conduct), AusPayNet clarified that the reference to ‘members that do not 
+comply’ is intended to include all issuers and acquirers who are members of card 
+ 
+2  
+AusPayNet response to ACCC information request, 20 June 2025, available at: https://www.accc.gov.au/public-
+registers/authorisations-and-notifications-registers/authorisations-register/australian-payments-network-limited-1.  
+
+
+ 
+4 
+scheme IAC Members, irrespective of whether those issuers and acquirers are IAC 
+Members themselves.3 
+2. Background 
+2.1. 
+In Australia, card payments have demonstrated substantial growth, with debit and 
+credit cards being the most common method of retail payment. AusPayNet submits 
+that over 15 billion card payments were made in 2024, up 5.8% from 2023, while the 
+total value of card payments increased 6.8% to almost $1 trillion.4 
+ 
+Source: Australian Payments Network, Annual Review 2024: Making it Happen (Report, 
+2024), page 8.5   
+2.2. 
+Concurrently, AusPayNet submits that the power of computer processing has 
+increased significantly due to technological advances in classical and quantum 
+computing, leading to the possibility of bad actors having the ability to harness more 
+powerful computer processing to carry out cyberattacks, including on payments data. 
+AusPayNet submits that itself, the industry and the Federal Government recognise 
+the material risks to card payments posed by advances in technology and consider it 
+critical to address those risks and improve encryption standards to safeguard the 
+security and reliability of the Australian card payments system. 
+ 
+3  
+AusPayNet response to ACCC information request, 28 August 2025, available at https://www.accc.gov.au/public-
+registers/authorisations-and-notifications-registers/authorisations-register/australian-payments-network-limited-1.  
+4  
+Australian Payments Network, Annual Review 2024: Making it Happen (Report, 2024), page 8 at 
+ 
+https://www.auspaynet.com.au/sites/default/files/2024-10/AusPayNet_2024_Annual_Review_1.pdf.  
+5  
+Australian Payments Network, Annual Review 2024: Making it Happen (Report, 2024), at 
+https://www.auspaynet.com.au/sites/default/files/2024-10/AusPayNet_2024_Annual_Review_1.pdf.  
+
+
+ 
+5 
+TDES and AES 
+2.3. 
+Card payments between financial institutions require the exchange and storage of 
+information, including sensitive card payment data. The predominant method for 
+encrypting sensitive card payment data in Australia is TDES.6 TDES has been 
+commonly used to encrypt payments data since the late 1990s and remains in use. 
+AusPayNet submits that TDES is vulnerable to cybersecurity attacks because the 
+underlying encryption algorithm is not especially long and complex. It submits TDES 
+is considered at risk by at least 2031 to cryptoanalysis on classical computers and 
+known to be vulnerable to quantum computing which can perform tasks beyond the 
+capabilities of classical computers.  
+2.4. 
+By contrast, AusPayNet submits that AES is widely recognised as a more secure 
+quantum resistant and quantum safe cryptographic algorithm that is resistant to the 
+fastest currently identified quantum algorithms. AES was established by the United 
+States National Institute of Standards and Technology (United States NIST) in 2001 
+to replace TDES and be a much more secure and efficient algorithm.    
+2.5. 
+AusPayNet submits that key differences between AES and TDES include: 
+• 
+AES includes multiple and longer key lengths. TDES uses 3 56-bit keys (effectively 
+112 bits), while AES supports key sizes of 128, 192 and 256 bits. Longer key 
+lengths contribute to stronger security protection. For example, AES-256 has 2 to 
+the power of 256 possible combinations, a number that would take modern 
+classical computers longer than the universe’s age to guess or reverse engineer 
+through brute-force attacks. 
+• 
+AES employs a more elegant encryption process with a more complex set of 
+operations which makes it significantly more resistant to cryptographic attacks. 
+• 
+AES is generally faster and more efficient than TDES, which is important for 
+processing a large volume of payments quickly. 
+International developments 
+2.6. 
+AusPayNet submits that internationally, some countries and government bodies have 
+already adopted arrangements to defend against the threats facing TDES. For 
+example: 
+• 
+In the United States, TDES has not been allowed for encryption of government 
+data since 2023. 
+• 
+The European Union Agency for Cybersecurity classified TDES as a legacy 
+standard in 2013, recommending the use of more secure encryption methods 
+such as AES.  
+• 
+In Germany, migration to AES has been completed following regulatory 
+requirements to do so.7 
+ 
+6  
+TDES is also known as Triple DES or 3DES. 
+7  
+See AusPayNet, The Quantum Leap – Q3 2025, at https://auspaynet.com.au/insights/AES_Migration/QuantumLeap/QL01.  
+
+
+ 
+6 
+• 
+In France and India, payment system operators are phasing out TDES. In France, 
+Cartes Bancaires is leading the migration to AES, with the interbank network 
+migration completed and over 80% of payment terminals AES ready.8 
+2.7. 
+The Payment Card Industry Security Standards Council is a global forum responsible 
+for managing and promoting standards that increase payment data security. It 
+developed the PCI Data Security Standard to provide a baseline of technical and 
+operational requirements designed to protect account data.9 The Standard requires 
+the use of strong cryptography for protecting sensitive authentication and cardholder 
+data and provides guidance on acceptable algorithms, identifying AES as a suitable 
+option.10 The Payment Card Industry Security Standards Council encourages entities 
+to continue their migration efforts from TDES to AES.11 
+The Key Blocks Mandate 
+2.8. 
+As noted at paragraphs 1.10 to 1.11, one aspect of the Proposed Conduct is an 
+agreement between card scheme IAC Members to waive penalties for members that 
+do not comply with rules to implement key blocks by a particular date.  
+2.9. 
+Key blocks are standardised structures designed to protect encryption keys. They 
+protect encryption keys by preventing their misuse in security attacks by binding the 
+key’s purpose to the key. AusPayNet submits that in a typical attack scenario, the 
+attacker attempts to fool the ATM or terminal into using the PIN encryption key to 
+encrypt data known to the attacker, which then allows the attacker to reverse 
+engineer the value of the key so they can then decrypt the PIN. A key block prevents 
+this by binding the purpose to the key, so the ATM/terminal will check the use of the 
+key every time it needs to use it and will not use it to encrypt anything other than a 
+PIN. Key blocks can be used to protect both AES keys and TDES keys.  
+2.10. In 2019, the Payment Card Industry Security Standards Council updated its PCI PIN 
+Security Requirements to mandate the use of key blocks for managing cryptographic 
+keys (the Key Blocks Mandate).12 AusPayNet submits that in technical terms, the Key 
+Blocks Mandate required implementation of key blocks (for TDES) by June 2023. 
+Penalties for non-compliance with the Key Blocks Mandate can be imposed by 
+international card schemes on IA participants and AusPayNet submits that it would 
+be up to each card scheme IAC Member to determine how penalties would apply to 
+members within their schemes.13  
+ 
+8  
+See AusPayNet, The Quantum Leap – Q3 2025, at https://auspaynet.com.au/insights/AES_Migration/QuantumLeap/QL01.  
+9  
+Payment Card Industry Security Standards Council, Payment Card Industry Data Security Standard: Requirements and 
+Testing Procedures, version 4.0.1 (June 2024), page 1. 
+10  
+Payment Card Industry Security Standards Council, Payment Card Industry Data Security Standard: Requirements and 
+Testing Procedures, version 4.0.1 (June 2024), Requirement 3 (Protect Stored Account Data) and Requirement 4 (Protect 
+Cardholder Data with Strong Cryptography During Transmission over Open, Public Networks). See also Appendix G – PCI 
+DSS Glossary of Terms - “Strong Cryptography” and “AES”.  
+11  
+See for example the PCI Security Standards Bulletin dated 11 March 2021 at 
+https://listings.pcisecuritystandards.org/pdfs/PCI_ISO_Format_4_PIN_Blocks_Support_Date_Suspension_Bulletin.pdf and 
+PCI Security Standards Blog at https://blog.pcisecuritystandards.org/key-blocks-104. 
+12  
+Payment Card Industry Security Standards Council, Information Supplement - PIN Security Requirement 18-3 - Key Blocks 
+(June 2019) at https://listings.pcisecuritystandards.org/documents/PIN_Security_Rqmt_18-3_Key_Blocks_2019.pdf.  
+13  
+AusPayNet submits that the international card scheme rules that govern compliance with the Key Blocks Mandate are 
+specific to each scheme and are confidential to each scheme and its members. See Application for authorisation 
+AA1000699, page 7, and AusPayNet response to ACCC information request, 28 August 2025, both available at 
+https://www.accc.gov.au/public-registers/authorisations-and-notifications-registers/authorisations-register/australian-
+payments-network-limited-1.  
+
+
+ 
+7 
+2.11. AusPayNet submits that despite the Key Blocks Mandate, its understanding is that 
+very few participants in the Australian payments industry have implemented key 
+blocks for TDES. AusPayNet submits that waiving penalties for issuer and acquirer 
+members of IAC Member card schemes that do not comply with the rules to 
+implement key blocks for TDES will incentivise them to instead focus on migrating to 
+AES with key blocks. In response to an information request, AusPayNet also clarified 
+that 3 card schemes are not IAC Members: JCB which utilises American Express 
+infrastructure, UnionPay which is not an IAC Member but is an AusPayNet Operator 
+Member, and Discover/Diners Club which ceased operating in Australia in 2024.14 
+The Reserve Bank and payment systems 
+2.12. The Reserve Bank is the primary payments system regulator. It is required to control 
+risk and promote efficiency and competition in the payments system. The Reserve 
+Bank has a presumption in favour of self-regulation and it only intervenes where the 
+industry is unable to address a public interest concern.15 The Reserve Bank’s payment 
+system policy is determined by the Payments System Board. 
+2.13. The Reserve Bank’s role is to oversee the safety and stability of payment systems that 
+are systemically important since they handle high-value payments for key financial 
+market infrastructures. There are only 2 ‘systemically important’ payment systems in 
+Australia.16 In 2023, the Reserve Bank’s oversight was extended to include prominent 
+payment systems, where an outage could cause significant economic disruption and 
+damage confidence in the financial system. The Bulk Electronic Clearing System, the 
+New Payments Platform, eftpos, Mastercard and Visa are all prominent payment 
+systems. 
+2.14. Under the Payment Systems (Regulation) Act 1998 (Cth), the Reserve Bank can 
+designate a payment system as subject to the Reserve Bank’s regulation.17 Amongst 
+other things this means the Reserve Bank can impose an access regime or establish 
+standards to be complied with by participants in the payment system. The IAC 
+Framework is not a designated system and is essentially self-regulated by AusPayNet. 
+Government and Reserve Bank support for an 
+industry-led migration to AES 
+2.15. AusPayNet submits that migrating the card payments system to AES is in line with, 
+and supported by, the Australian Government’s Strategic Plan for Australia’s Payment 
+System (the Strategic Plan).18 One of the 5 priorities identified in the Strategic Plan is 
+to promote a safe and resilient payments system. A key supporting initiative for this 
+priority involves strengthening defences against cyber-attacks, including by uplifting 
+ 
+14  
+AusPayNet response to ACCC information request, 28 August 2025. 
+15  
+Reserve Bank of Australia, Approach to regulation at https://www.rba.gov.au/payments-and-infrastructure/payments-
+system-regulation/approach-to-regulation.html.  
+16  
+The Reserve Bank has designated 2 payment systems as systemically important: the Reserve Bank Information and 
+Transfer System (RITS) and CLS Bank International (CLS). Reserve Bank of Australia, Payments System Board Annual 
+Report 2024, page 17.  
+17  
+Payment Systems (Regulation) Act 1998 (Cth), section 11.  
+18   The Australian Government, The Treasury, A Strategic Plan for Australia’s Payments System, June 2023. 
+
+
+ 
+8 
+system-wide security standards and practices relating to encryption methods for card 
+payment systems.  
+2.16. The Strategic Plan identifies migrating to the AES as one of the next steps in 
+strengthening defences against cyber-attacks and notes: 
+• 
+Industry has a role to play in ensuring payment systems are safe and secure. 
+• 
+Industry will begin migration to AES in 2025 in line with AusPayNet’s industry-
+wide program. 
+• 
+Migration to AES will be a large-scale industry effort taking an estimated 6-7 
+years to complete. 
+2.17. The Reserve Bank’s Payment Systems Board has also expressed support for industry 
+efforts to ensure encryption standards meet high safety standards for card payments 
+expected by the public. The Board has stated that consistent with the Government’s 
+Strategic Plan, it supports the proposal to commence migration to AES in 2025 and 
+has encouraged industry to proceed with sufficient urgency to enable the transition to 
+be completed within industry’s estimated timeframe of 5-7 years.19 
+2.18. The Australian Government’s Australian Signals Directorate (ASD) leads the 
+Australian Government’s efforts to improve cyber security. The ASD’s Information 
+Security Manual – Guidelines for Cryptography were updated in June 2025. The 
+Information Security Manual represents the advice of the ASD and is a cybersecurity 
+framework that an organisation can apply, using their risk management framework, to 
+protect their information technology and operational technology systems, 
+applications and data from cyberthreats.20 The Information Security Manual sets out 
+a list of ASD-approved cryptographic algorithms that have been extensively tested by 
+industry and academic communities in practical and theoretical settings. The only 
+symmetric cryptographic algorithm approved in the Manual is AES.21  
+3. Consultation 
+3.1. The ACCC invited submissions from a range of potentially interested parties including 
+major IAC members and relevant regulatory bodies.  
+3.2. The ACCC received one submission from the Reserve Bank. The Reserve Bank 
+supports the application for authorisation because a coherent and timely industry 
+migration to AES will require increased coordination and sharing of relevant 
+information.  
+3.3. The Reserve Bank submits that while TDES is viewed as fit for purpose in the short 
+term, it is broadly accepted across the payments industry and in the broader security 
+ 
+19  
+Reserve Bank of Australia, Payments System Board Update: February 2024 Meeting, at https://www.rba.gov.au/media-
+releases/2024/mr-24-03.html  
+20  
+The Australian Government, Australian Signals Directorate, Using the Information Security Manual, at 
+https://www.cyber.gov.au/resources-business-and-government/essential-cybersecurity/ism/using-information-security-
+manual.  
+21  
+The Australian Government, Australian Signals Directorate, Information Security Manual – Guidelines for cryptography, June 
+2025, at https://www.cyber.gov.au/resources-business-and-government/essential-cybersecurity/ism/cybersecurity-
+guidelines/guidelines-cryptography.  
+
+
+ 
+9 
+industry that TDES is unlikely to remain secure over the medium to long term. The 
+Reserve Bank states that migration from TDES to AES is occurring domestically and 
+internationally, as AES is viewed as a quantum safe solution. 
+3.4. Further relevant details of the Reserve Bank’s submission are provided in the ACCC’s 
+assessment of the Proposed Conduct in section 4.   
+3.5. Public submissions by AusPayNet and interested parties are on the public register for 
+this matter.  
+3.6. On 14 August 2025, the ACCC issued a draft determination proposing to grant 
+authorisation for 8 years. A pre-decision conference was not requested, and no 
+submissions from interested parties were received following the draft determination. 
+4. ACCC assessment 
+4.1. AusPayNet has sought authorisation for the Proposed Conduct in relation to Division 1 
+of Part IV of the Act (cartel conduct) and section 45 of the Act (contracts, 
+arrangements or understandings that restrict dealings or affect competition).  
+4.2. Consistent with subsections 90(7) and 90(8) of the Act, the ACCC must not make a 
+determination granting authorisation unless it is satisfied, in all the circumstances, 
+that the conduct would result, or be likely to result, in a benefit to the public and that 
+benefit would outweigh the detriment to the public that would result, or be likely to 
+result, from the conduct. 
+Relevant areas of competition 
+4.3. To assess the likely effect of the Proposed Conduct, the ACCC identifies the relevant 
+areas of competition likely to be impacted.   
+4.4. AusPayNet submits that while the IAC provides minimum standards to protect and 
+enhance the security, integrity and efficiency of Australian card payments, card 
+payments are part of a much broader payments market consisting of all payment 
+options made available by financial institutions. AusPayNet submits the payments 
+ecosystem is undergoing considerable change, with new technologies and new 
+participants providing more payment options than ever before.  
+4.5. AusPayNet is seeking authorisation for agreements and information sharing between 
+issuers and acquirers who clear and settle consumer electronic card payments in 
+relation to upgrading the existing encryption standard used to protect sensitive card 
+payment during transmission and storage.  
+4.6. On this basis the ACCC considers that the relevant areas of competition are: 
+• 
+the clearing and settlement of electronic card payments 
+• 
+the supply and acquisition of encryption services. 
+4.7. Clearing and settlement of electronic card payments and encryption services are 
+necessary functions in the supply of card payment services. Accordingly, the ACCC 
+
+
+ 
+10 
+considers that downstream markets in which IAC Members operate to supply card 
+payment services are relevant to the assessment of the Proposed Conduct. 
+Future with and without the Proposed Conduct 
+4.8. In applying the authorisation test, the ACCC compares the likely future with the 
+Proposed Conduct that is the subject of the authorisation to the likely future in which 
+the Proposed Conduct does not occur.  
+4.9. AusPayNet submits that, in a future without the Proposed Conduct, AusPayNet would 
+continue to execute its AES migration program absent the elements that constitute the 
+Proposed Conduct. Each IAC Member would have its own AES migration plan with 
+differing milestones and completion dates driven by their respective commercial 
+interests. As such, in a future without the Proposed Conduct, AusPayNet submits the 
+migration to AES would occur in a piecemeal fashion with different parts of the card 
+payments system being covered by TDES for longer periods than others.  
+4.10. Further, AusPayNet submits that without an agreement between card scheme IAC 
+Members to waive penalties for their issuer and acquirer members that do not comply 
+with the Key Blocks Mandate, IA participants may be forced to contemplate upgrading 
+their systems to TDES with key blocks first, delaying AES migration to avoid penalties. 
+IAC Members would face uncertainty about which upgrades to adopt and the timing of 
+the upgrades. 
+4.11. The ACCC considers that, given the broad industry and stakeholder consensus, 
+including the Australian Government and Reserve Bank’s support for an industry-led 
+program to migrate the Australian card payments system to AES, this migration is 
+likely to occur with or without the Proposed Conduct. However, the ACCC considers 
+that in a future without the Proposed Conduct, the migration is likely to occur in a more 
+fragmented and uncoordinated fashion with IAC Members independently taking steps 
+to migrate to AES driven by their respective commercial interests.  
+4.12. Further, in a future without the Proposed Conduct, the ACCC considers that it is more 
+likely that IAC Members may prioritise complying with the Key Blocks Mandate over 
+the AES migration to avoid penalties, delaying AES upgrades until after their TDES with 
+key blocks upgrades have been completed.  
+Public benefits 
+4.13. The Act does not define what constitutes a public benefit. The ACCC adopts a broad 
+approach. This is consistent with the Australian Competition Tribunal (the Tribunal) 
+which has stated that in considering public benefits:  
+…we would not wish to rule out of consideration any argument coming within the 
+widest possible conception of public benefit. This we see as anything of value to the 
+community generally, any contribution to the aims pursued by the society including as 
+one of its principal elements … the achievement of the economic goals of efficiency 
+and progress.22 
+ 
+22  
+Re Queensland Co-operative Milling Association Ltd (1976) ATPR 40-012 at 17,242; cited with approval in Re 7-Eleven 
+Stores Pty Limited (1994) ATPR 41-357 at 42,677. 
+
+
+ 
+11 
+4.14. AusPayNet submits that the Proposed Conduct will result in the following public 
+benefits: 
+• 
+increased security of card payments data 
+• 
+a more timely implementation of the migration to AES 
+• 
+a more effective implementation of the migration to AES 
+• 
+a more efficient transition away from TDES. 
+4.15. For the reasons outlined below, the ACCC considers that the public benefits claimed 
+fall into the following broader categories of public benefit:  
+• 
+a more timely and efficient migration to AES  
+• 
+improved security of card payments data. 
+A more timely and efficient migration to AES 
+4.16. AusPayNet submits that each aspect of the Proposed Conduct is critical to facilitating 
+a timely, orderly and effective migration to AES. It submits that an industry-wide 
+program of the scale contemplated by the Proposed Conduct is a complex endeavour 
+between various participants with different commercial interests and with multiple 
+workstreams that need to be coordinated to achieve maximum efficiency.  
+4.17. AusPayNet submits that the Proposed Conduct will: 
+• 
+result in a more timely migration to AES as: 
+- Agreements on the key milestones and industry testing program will 
+provide IAC Members with an impetus and common milestones to work 
+towards, without which each IAC Member would have its own milestones 
+and completion dates. In a future without the Proposed Conduct, IAC 
+Members may also be inclined to wait and observe other IAC Members’ 
+migrations to mitigate the added risks of being an early mover.  
+- Delays to certain upgrades such as upgrades by ATM and terminal 
+manufacturers would cause flow-on delays given such upgrades are 
+prerequisites to other upgrades needed for the migration. 
+- Agreements with card scheme IAC Members to waive penalties for their 
+members that do not comply with the Key Blocks Mandate will incentivise 
+IAC Members to instead focus on migrating to AES with key blocks.  
+• 
+increase the effectiveness of the migration to AES as: 
+- It reduces the complexity of the migration through common milestones 
+and industry-wide testing, reducing the risk of service interruptions and 
+outages.  
+- Industry-wide testing will be more thorough and streamlined relative to the 
+future without the Proposed Conduct where unilateral testing by IA 
+
+
+ 
+12 
+participants would be limited in scope or by budgetary/commercial 
+constraints, and misalignment or potentially insufficient upgrades/testing 
+may result in the need for subsequent remediation.  
+- Information sharing will enable more effective identification and 
+mitigation of risks and issues. 
+- The interconnected nature of the card payments system means that 
+unless and until all stakeholders and functions have upgraded to a level of 
+encryption that is secure enough to protect payments data in the age of 
+quantum computing, there will be pockets of the network that remain 
+vulnerable to attack and the security of the whole network will be 
+compromised.  
+• 
+result in a more efficient migration to AES by ensuring the migration occurs in the 
+most cost-effective manner: 
+- Without agreement by card scheme IAC Members to waive penalties for 
+their members that have not complied with the Key Blocks Mandate, IAC 
+Members may make duplicative investments in testing, building and 
+implementing multiple upgrades (to TDES with key blocks first followed by 
+AES with key blocks later). 
+- The Proposed Conduct will minimise costs for individual IAC Members 
+who will be able to rely on AusPayNet to coordinate an otherwise 
+resource-intensive program. Conversely, in a future without the Proposed 
+Conduct, individual IAC Members would need to engage and negotiate 
+bilaterally with a vast number of other industry participants.  
+- AusPayNet will be able to collaborate and engage multilaterally with 
+industry experts across organisations and IAC Members will be able to 
+share learnings and access collective insights that would not be available 
+or shareable bilaterally without the Proposed Conduct. Shared learnings 
+and insights will be applied in a way that minimises compliance costs to 
+IAC Members. 
+4.18. The Reserve Bank submits that the Australian card payments system is a complex 
+interconnected network of over 970,000 point of sale terminals and 25,000 ATMs, 
+across dozens of card issuers and acquirers. Given this complexity, the Reserve Bank 
+submits that coordination and information sharing among the relevant parties involved 
+in the Australian card payments system will be required to implement an effective and 
+timely migration to AES.  
+4.19. The Reserve Bank also submits that without effective coordination, there is an 
+increased risk that the migration to AES for card payments will not occur in a timely 
+fashion or with sufficient market coverage, resulting in end users being exposed to 
+increased risk of fraud.  
+ACCC view 
+4.20. The ACCC considers that the Proposed Conduct is likely to result in a public benefit in 
+the form of a more timely and efficient process for migration to AES to which the 
+efficiencies identified above by AusPayNet and the Reserve Bank will contribute.  
+
+
+ 
+13 
+4.21. The ACCC considers that this public benefit is likely to be achieved by facilitating a 
+more timely migration through: 
+• 
+a coordinated, industry-wide approach with agreed timeframes 
+• 
+reducing delays likely to arise if industry participants were to go it alone in their 
+approach to migrating to AES  
+• 
+reducing delays likely to arise if industry participants were to focus on upgrading 
+to TDES with key blocks (to avoid penalties for not complying with the Key Blocks 
+Mandate) first before proceeding to AES upgrades.  
+4.22. The ACCC notes that there are 2 non-IAC Member card schemes currently operating in 
+Australia – JCB and Union Pay. The ACCC considers that JCB’s and Union Pay’s 
+exclusion from any agreement under the Proposed Conduct regarding penalties under 
+the Key Blocks Mandate is unlikely to materially impact this public benefit on the basis 
+that: 
+• 
+JCB and Union Pay are much smaller relative to the other card scheme IAC 
+Members (who would participate in any agreement to waive penalties under the 
+Proposed Conduct).23  
+• 
+JCB and Union Pay will likely have access to information about the Proposed 
+Conduct to make their own informed decisions regarding whether or not to 
+enforce penalties on their members while the industry migration to AES is 
+underway (further discussed at paragraph 4.38). 
+• 
+The industry-wide migration to AES is expected to occur over the following 5-7 
+years, so TDES will not continue to be accepted in the long term. 
+• 
+Issuers and acquirers can make their own decisions regarding whether or not to 
+support any given card scheme.  
+4.23. The ACCC also considers that the public benefit of a more timely and efficient process 
+for migration to AES is likely to be achieved by reducing the transaction costs to 
+individual IAC Members through: 
+• 
+industry-wide testing and information sharing which will enable more effective 
+mitigation of risks and will assist in reducing individual compliance and testing 
+costs   
+• 
+reducing cost duplication amongst industry participants involved in formulating 
+separate migration plans and conducting unilateral testing  
+• 
+reducing cost duplication involved if industry participants were required to 
+upgrade to TDES with key blocks first, and AES with key blocks later, to comply 
+with the Key Blocks Mandate 
+ 
+23  
+Source: IBISWorld. See also the RBA’s Trends in Payments, Clearing and Settlement Systems.  
+ 
+
+
+ 
+14 
+4.24. The ACCC also considers that this public benefit is likely to be achieved by facilitating 
+a more effective migration to AES through industry wide testing and information 
+sharing to mitigate risks and reduce the likelihood of service disruptions.  
+Improved security of card payments data 
+4.25. AusPayNet submits that the Proposed Conduct will enable AusPaynet and IAC 
+Members to effectively implement the migration to AES, which will generate 
+substantial public benefit through the continued security and integrity of the card 
+payments system. It submits that adoption of AES by IA participants would 
+substantially reduce the likelihood of an attack on payments data, which would 
+increase the security and integrity of the card payments system as well as minimise 
+the risks and costs to industry participants of attacks on card payments data. Further, 
+AusPayNet submits that delays in Australia’s payment system’s migration to AES will 
+put Australia at a relative disadvantage to its international counterparts that have 
+already started to move away from a reliance on TDES and potentially make Australia’s 
+payment system a more attractive target for bad actors internationally. 
+4.26. AusPayNet also submits that due to the interconnected nature of the card payments 
+system, a comprehensive, coordinated migration will bolster the overall level of 
+security of the system to a much greater degree than if the migration to AES were to 
+occur as a result of piecemeal and delayed unilateral upgrades.  
+4.27. As noted at paragraph 4.19, the Reserve Bank submits that without effective 
+coordination, there is increased risk that the migration to AES for card payments will 
+not occur in a timely fashion, or with sufficient market coverage, resulting in end users 
+being exposed to an increased risk of fraud. 
+4.28. The ACCC understands that it is generally accepted by industry participants and 
+stakeholders that migrating the Australian card payments system from TDES to AES 
+will uplift the security of card payments data.  
+4.29. As discussed at paragraph 4.11, the ACCC considers that the Australian card 
+payments industry is likely to migrate to AES with or without the Proposed Conduct. 
+AusPayNet also submits that this migration will occur with and without the Proposed 
+Conduct. Accordingly, the ACCC considers that the associated improvement to 
+security of card payments data is also likely to be realised with and without the 
+Proposed Conduct.  
+4.30. However, as noted above, the ACCC does consider that the Proposed Conduct will 
+result in a more timely and efficient migration to AES. The ACCC considers that this is 
+likely to result in increased security of card payments data being realised more quickly, 
+and with potentially greater market coverage, which is an additional public benefit 
+likely to result from the Proposed Conduct.  
+Public detriments 
+4.31. The Act does not define what constitutes a public detriment. The ACCC adopts a 
+broad approach. This is consistent with the Tribunal which has defined it as: 
+
+
+ 
+15 
+…any impairment to the community generally, any harm or damage to the aims 
+pursued by the society including as one of its principal elements the achievement of 
+the goal of economic efficiency.24 
+4.32. AusPayNet submits that industry members will face costs when undertaking 
+necessary upgrades for AES migration, in particular ATM manufacturers and 
+operators. Notwithstanding this, it submits that the Proposed Conduct is unlikely to 
+result in any material public detriments. 
+4.33. The ACCC has considered the following public detriments: 
+• 
+reduced competition between providers of card payment services 
+• 
+lower security for card payments data in the short-term 
+• 
+reduced competition in the supply of security and encryption services 
+• 
+risk of coordinated or collusive conduct beyond that authorised. 
+Reduced competition between providers of card payment services 
+4.34. As a general proposition, the ACCC considers that coordination, collaboration and 
+information sharing between competitors has the potential to reduce competition 
+between them.  
+4.35. AusPayNet submits there is unlikely to be material public detriment in the form of a 
+reduction in competition resulting from the Proposed Conduct because: 
+• 
+Security standards for card payments are to a large degree standardised across 
+the industry due to compliance with the IAC Framework and existing domestic 
+and international standards. There is no material competition between different 
+entities with respect to security standards. 
+• 
+The AES migration program will occur in stages. In initial stages, participation in 
+the Proposed Conduct will be voluntary for IAC Members and will not become 
+mandatory until AusPayNet amends the relevant provisions of the Code Set. In 
+other words, there will be sufficient time for industry stakeholders to prepare for 
+the change and develop plans that minimise negative impacts. 
+• 
+Entities that are not members of the IAC Framework are able to join the IAC 
+Framework and adopt the processes proposed to support the AES migration 
+program, so long as they satisfy the IAC eligibility requirements. 
+• 
+To the extent there is a detriment associated with the expenditure in security 
+upgrades, the detriment is mainly associated with the timing of such expenditure 
+as expenditure in security upgrades is likely to be needed with or without the 
+Proposed Conduct. 
+ 
+24  
+Re 7-Eleven Stores Pty Limited (1994) ATPR 41-357 at 42,683. 
+
+
+ 
+16 
+• 
+Any costs to merchants associated with upgrading point of sale solutions are 
+expected to be minimal. Most upgrades of point-of-sale terminals should occur 
+as part of their natural replacement cycle. 
+• 
+The AES migration will not necessitate the reissuing of payment cards to 
+customers or changes in the customer experience of making card payments. 
+4.36. The ACCC considers that the Proposed Conduct is unlikely to result in any material 
+public detriment in the form of reduced competition between providers of card 
+payment services. In particular, the ACCC considers that the potential for any material 
+competitive detriment is limited by the following: 
+• 
+The Australian card payments system is likely to migrate to AES with or without 
+the Proposed Conduct. As such, investment in upgrades by card payment service 
+providers is likely to be needed with or without the Proposed Conduct and any 
+impact that incurring these costs could have on competition between industry 
+participants is also likely to occur with or without the Proposed Conduct. Further, 
+for the reasons discussed at paragraph 4.23, the ACCC considers that the 
+Proposed Conduct is likely to reduce the costs of migration. 
+• 
+The Proposed Conduct is limited to agreements and information sharing for the 
+purpose of facilitating the migration to AES. Encryption standards are largely 
+standardised across the industry and are not an input into the provision of card 
+payment services in relation to which industry participants typically compete. IAC 
+Members having greater visibility about their competitors’ plans for migration to 
+AES is unlikely to materially impact the way they compete in these other markets. 
+• 
+The card payments industry has had notice to prepare for the migration. Further, 
+the Proposed Conduct contemplates a transitional pathway involving sunrise and 
+sunset dates for the migration with a staged approach, as opposed to an 
+immediate compliance date. 
+• 
+All acquirers and over 90% of issuers in Australia are IAC Members. The 2 primary 
+issuers that are not IAC Members (HSBC and ING) are substantial banking 
+organisations that are members of AusPayNet through its other frameworks, and 
+therefore: 
+- are likely to have access to their own resources for the migration to AES  
+- have access to regular member-only updates on the Proposed Conduct 
+from AusPayNet 
+- have the option to join the IAC Framework, provided they meet IAC 
+eligibility requirements.  
+• 
+IAC Members can opt out and adopt independent measures to migrate to AES.  
+• 
+Entities that are not IAC Members but which meet the IAC eligibility requirements 
+can become IAC Members to participate in the Proposed Conduct. 
+
+
+ 
+17 
+Reduced competition between card schemes 
+4.37. The ACCC acknowledges that the proposed agreement between card scheme IAC 
+Members to waive penalties under the Key Blocks Mandate extends only to card 
+schemes that are IAC Members.  
+4.38. The ACCC considers that the card schemes currently operating in Australia that are 
+not IAC Members, JCB and UnionPay, would likely have: 
+• 
+access to information and insights into the Proposed Conduct through their 
+relationships with AusPayNet and/or other IAC Members 
+• 
+the option available to them to make independent decisions about their 
+approaches to penalties for their members who have not complied with the Key 
+Blocks Mandate 
+• 
+the option to join the IAC Framework to participate in any agreement regarding 
+penalties reached by other IAC Member card schemes, provided they meet IAC 
+eligibility requirements. 
+4.39. As such, the ACCC considers that card schemes that are not IAC Members are unlikely 
+to suffer any material competitive detriment as a result of the Proposed Conduct. 
+Lower security for card payments data in the short term 
+4.40. The ACCC notes that the proposed agreement between card scheme IAC Members to 
+waive penalties for their issuer and acquirer members that have not complied with the 
+Key Blocks Mandate is intended to incentivise card scheme members to focus on 
+migrating to AES with key blocks. In the future without the Proposed Conduct (without 
+this waiver), the risk of penalisation from card scheme IAC Members for non-
+compliance with the Key Blocks Mandate would continue so issuers and acquirers 
+may be more incentivised to upgrade current TDES-protected systems to TDES with 
+key blocks in the short-term. As such, the Proposed Conduct may result in industry 
+participants delaying their adoption of key blocks in the short-term while they focus 
+their resources on the more substantive upgrades from TDES to AES (with key blocks). 
+4.41. However, the ACCC considers that any such delay in the adoption of key blocks is 
+unlikely to result in any material public detriment in the form of lower security for card 
+payments data in the short term. The ACCC is not aware of any imminent concerns 
+about security levels in the status quo and notes the Reserve Bank’s submission that 
+TDES is viewed as fit-for-purpose in the short term (but is broadly accepted across the 
+payments industry as unlikely to remain secure over the medium to long term). 
+4.42. Further, as discussed in the ACCC’s assessment of the public benefits likely to result 
+from the Proposed Conduct, while waiving penalties for non-compliance with the Key 
+Blocks Mandate may reduce incentives to upgrade to TDES with key blocks in the 
+short term, it is likely to support a quicker migration to AES with key blocks, which is 
+overall a more secure standard. 
+
+
+ 
+18 
+Reduced competition in the supply of security and encryption 
+services 
+4.43. The ACCC has considered whether the adoption of a single common standard (AES) 
+across the Australian card payments industry under the Proposed Conduct is likely to 
+reduce competition for the supply of security and encryption services, for example, by 
+stifling innovation.    
+4.44. The ACCC’s view is that reduced competition in the supply of security and encryption 
+services is unlikely to result from the Proposed Conduct for the following reasons: 
+• 
+The Australian cards payments industry is likely to adopt AES with or without the 
+Proposed Conduct. 
+• 
+Requirements and demand for security and encryption services are international, 
+and innovation appears to occur globally.  
+• 
+Innovations in quantum computing are likely to continue to support continued 
+investment in security and encryption services internationally. For example, 
+United States NIST recently released 3 new post-quantum standards in 2024 
+designed for general encryption (used to protect information exchanged across 
+public networks) and digital signatures (used for identity verification).25 While 
+such standards may not currently have practical usage for the Australian 
+payments ecosystem,26 the ACCC does not expect the Proposed Conduct will 
+stymy continued innovation and research, including with respect to standards 
+which may be applicable to the payments ecosystem in the future. 
+Risk of coordinated or collusive conduct beyond that authorised 
+4.45. The ACCC considers that public detriments may arise if contracts, arrangements or 
+understandings between competitors create or enhance the potential for coordinated 
+(rather than competitive) conduct on other matters that are beyond the scope of the 
+authorised conduct.  
+4.46. The ACCC considers that discussions and agreements between industry participants 
+and the sharing of information pursuant to the Proposed Conduct could potentially 
+increase the likelihood of IAC Members discussing and coordinating on other matters 
+that do not fall within the scope of the Proposed Conduct, which could affect 
+competition in the supply of card payment services more broadly. Such conduct would 
+not be authorised and could constitute a breach of the Act. 
+4.47. The ACCC’s view is that this public detriment is unlikely to result from the Proposed 
+Conduct because the Proposed Conduct is narrow in scope and only relates to 
+agreements on key milestones and industry testing for the delivery of the migration to 
+AES, agreement between card scheme IAC Members to waive penalties with respect to 
+ 
+25  
+See https://www.nist.gov/news-events/news/2024/08/nist-releases-first-3-finalized-post-quantum-encryption-standards.  
+26  
+AusPayNet states that post-quantum standards have been under development for years, primarily through United States 
+NIST, and have limited practical usage to date. It states that compared to AES, these standards are less well established 
+and supported by technology providers, meaning that an upgrade to AES would be a simpler and better understood task. 
+See AusPayNet, The Quantum Leap – Q3 2025, at https://auspaynet.com.au/insights/AES_Migration/QuantumLeap/QL01.  
+
+
+ 
+19 
+the Key Blocks Mandate, and the sharing of information for the sole purpose of 
+facilitating the migration to AES.  
+4.48. Encryption standards are a discrete, technical element of the IAC Members’ 
+businesses and the ACCC understands that IAC Members do not materially compete 
+with respect to them. Having regard to the nature of the information sharing and 
+agreements intended to be reached under the Proposed Conduct, the ACCC considers 
+that discussions between IAC Members about encryption standards are unlikely to be 
+a conduit to broader discussions in relation to other aspects of their operations where 
+they do compete.  
+Balance of public benefit and detriment  
+4.49. The ACCC considers that the Proposed Conduct is likely to result in public benefit in 
+the form of: 
+• 
+a more timely and efficient migration to AES  
+• 
+improved security of card payments data sooner than would be the case absent 
+the Proposed Conduct. 
+4.50. The ACCC considers that the Proposed Conduct is unlikely to result in any material 
+public detriment. 
+4.51. Therefore, for the reasons outlined in this determination, the ACCC is satisfied that the 
+Proposed Conduct is likely to result in public benefit and that this public benefit would 
+outweigh any likely detriment to the public from the Proposed Conduct.  
+Length of authorisation 
+4.52. The Act allows the ACCC to grant authorisation for a limited period of time.27  This 
+enables the ACCC to be in a position to be satisfied that the likely public benefits will 
+outweigh the detriment for the period of authorisation. It also enables the ACCC to 
+review the authorisation, and the public benefits and detriments that have resulted, 
+after an appropriate period. 
+4.53. In this instance, AusPayNet seeks authorisation for 8 years, which it submits is the 
+length of time required for the successful migration to AES plus a reasonable buffer 
+period of 2 years. AusPayNet submits that if, during this period, it considers that the 
+need to engage in the Proposed Conduct no longer exists (because the AES migration 
+is fully completed), then it will apply for a revocation of the authorisation.  
+4.54. The Australian Government’s Strategic Plan states that AusPayNet’s AES migration 
+program would be a large-scale industry effort requiring an estimated 6 to 7 years to 
+complete.28 The Reserve Bank’s Payments System Board has also acknowledged the 
+industry’s estimated timeframe for the migration of 5 to 7 years.29  
+ 
+27  
+Subsection 91(1) 
+28  
+The Australian Government, Treasury, A Strategic Plan for Australia’s Payments System June 2023, page 13. 
+29  
+Reserve Bank of Australia, Payments System Board Update: February 2024 Meeting, at https://www.rba.gov.au/media-
+releases/2024/mr-24-03.html  
+
+
+ 
+20 
+4.55. Having regard to the information provided by AusPayNet and the Reserve Bank as well 
+as the Government’s Strategic Plan, the ACCC considers that the length of 
+authorisation sought in the current application is appropriate. Although this timeframe 
+extends one year beyond the industry’s estimated timeframe for migration, this period 
+will likely accommodate any delays and ensure the card payments industry has 
+sufficient time to implement the migration to AES.  
+5. Determination 
+The application 
+5.1. On 7 May 2025, AusPayNet lodged application AA1000699 with the ACCC, seeking 
+authorisation under subsection 88(1) of the Act.  
+5.2. AusPayNet is seeking authorisation on behalf of itself and current and future IAC 
+Members to engage in the following conduct, for 8 years: 
+a) making and giving effect to agreements comprising provisions with respect to: 
+i. 
+key milestones for the delivery of the migration to AES, namely: 
+• 
+sunrise dates by which all new equipment, devices and components 
+must meet the level of AES enablement required by the project  
+• 
+sunset dates by which TDES will no longer be accepted 
+ii. 
+agreement between card scheme IAC Members to waive penalties for 
+members that do not comply with rules to implement Key Blocks by a 
+particular date  
+iii. 
+a process of industry testing for IA participants’ migration to AES (including 
+an industry pilot involving a subset of IA participants) 
+b) sharing information to monitor progress, report issues and develop solutions to 
+issues pertaining to the above provisions for the sole purpose of facilitating the 
+migration to AES. 
+5.3. AusPayNet is seeking authorisation in relation to Division 1 of Part IV of the Act (cartel 
+conduct) and section 45 of the Act (contracts, arrangements or understandings that 
+restrict dealings or affect competition).  
+The authorisation test  
+5.4. Under subsections 90(7) and 90(8) of the Act, the ACCC must not make a 
+determination granting an authorisation unless it is satisfied in all the circumstances 
+that the Proposed Conduct would result, or be likely to result in a benefit to the public 
+and the benefit would outweigh the detriment to the public that would result, or be 
+likely to result, from the Proposed Conduct.  
+
+
+ 
+21 
+5.5. For the reasons outlined in this determination, the ACCC is satisfied, in all the 
+circumstances that the Proposed Conduct would be likely to result in a benefit to the 
+public and the benefit to the public would outweigh the detriment to the public that 
+would result or be likely to result from the Proposed Conduct, including any lessening 
+of competition.  
+5.6. Accordingly, the ACCC has decided to grant authorisation. 
+Conduct which the ACCC has decided to authorise  
+5.7. The ACCC has decided to grant authorisation AA1000699 to AusPayNet and current 
+and future IAC Members to engage in the following conduct: 
+a) making agreements containing, and giving effect to, provisions setting: 
+i. 
+key milestones for the delivery of the migration to AES, namely: 
+• 
+sunrise dates by which all new equipment, devices and components must 
+meet the level of AES enablement required by the project, and 
+• 
+sunset dates by which TDES will no longer be accepted 
+ii. a process of industry testing for IA participants’ migration to AES (including 
+an industry pilot involving a subset of IA participants) 
+b) making and giving effect to agreements between card scheme IAC Members to 
+waive penalties for their members (whether they are IAC Members or not) that do not 
+comply with rules to implement key blocks by a particular date 
+c) sharing information to monitor progress, report issues and develop solutions to 
+issues pertaining to the above provisions for the sole purpose of facilitating the 
+migration to AES 
+(together, the Authorised Conduct). 
+5.8. The ACCC grants authorisation in relation to Division 1 of Part IV of the Act, and 
+section 45 of the Act.  
+5.9. The ACCC grants authorisation AA1000699 until 24 September 2033. 
+6. Date authorisation comes 
+into effect 
+6.1. This determination is made on 25 September 2025. If no application for review of the 
+determination is made to the Australian Competition Tribunal, it will come into force on 
+17 October 2025. 
